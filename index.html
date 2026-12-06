@@ -366,6 +366,13 @@ li.move .it .pl{font-weight:400;color:var(--muted);font-size:14px}
 .neriver span,.nesea span{position:absolute;transform:translate(-50%,-50%);font:italic 600 12px/1 system-ui,sans-serif;color:#3F86AD;white-space:nowrap;text-shadow:0 0 3px #fff}
 .nesea span{font-size:14px;letter-spacing:.2em}
 .vnote{display:none;font-size:12px;color:var(--muted)}.rmapw.vec .vnote{display:block}
+.mtabs{display:flex;flex-direction:column;gap:8px}
+.mtbar{display:flex;gap:6px;flex-wrap:wrap}
+.mtbar button{font-family:inherit;font-size:13px;font-weight:800;padding:8px 14px;min-height:38px;border-radius:999px;border:2px solid #2F5DA8;background:#fff;color:#2F5DA8;cursor:pointer}
+.mtabs[data-on=google] .mtbar button[data-t=google],.mtabs[data-on=num] .mtbar button[data-t=num]{background:#2F5DA8;color:#fff}
+.mtabs[data-on=google] .tnum,.mtabs[data-on=num] .tgoogle{display:none}
+.gframe{width:100%;height:clamp(320px,62vw,460px);border:0;border-radius:14px;background:#EEF2F5;display:block}
+.gnote{font-size:12px;color:var(--muted)}
 .mleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted)}
 .mleg span{display:inline-flex;align-items:center;gap:5px}
 .lg{display:inline-block;width:22px;height:0;border-top:3px solid #2F5DA8}
@@ -1363,6 +1370,21 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     map.setMinZoom(8); map.setMaxBounds(L.latLngBounds([11.9,99.0],[15.1,101.5]));
     map.attributionControl.addAttribution("底圖：Natural Earth（簡化）");
   }
+
+  var MAPTAB="google"; try{ if(/claude/.test(location.hostname)) MAPTAB="num"; }catch(e){}
+  function gEmbed(stops){
+    var a=[]; stops.forEach(function(s){ if(s.rq===null||s.rq===undefined) return;
+      var v=GQ[s.q]||(/^-?\d+\.\d+,-?\d+\.\d+$/.test(s.rq)?s.q:s.rq); if(a[a.length-1]!==v) a.push(v); });
+    if(a.length<2) return "";
+    return "https://maps.google.com/maps?saddr="+encodeURIComponent(a[0])+"&daddr="+a.slice(1).map(encodeURIComponent).join("+to:")+"&hl=zh-TW&output=embed";
+  }
+  var GQ={"Platinum POP Bangkok":"The Platinum Fashion Mall","Scholl Shoes Terminal 21 Asok":"Terminal 21 Asok","Pier 21 food court Terminal 21":"Terminal 21 Asok","Song Wat Road Bangkok":"Song Wat Road, Bangkok","restaurants Song Wat Road Bangkok":"Song Wat Road, Bangkok"};
+  document.addEventListener("click",function(ev){ var b=ev.target.closest&&ev.target.closest(".mtbar button"); if(b) setMapTab(b.getAttribute("data-t")); });
+  function setMapTab(t){
+    MAPTAB=t;
+    document.querySelectorAll(".mtabs").forEach(function(b){ b.setAttribute("data-on",t); });
+    setTimeout(initRealMaps,60);
+  }
   function initRealMaps(){
     document.querySelectorAll(".rmapw").forEach(function(w){
       if(w.getAttribute("data-init")||!w.offsetParent) return;
@@ -1456,7 +1478,11 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     }).join("");
     return '<div class="routebox"><div class="rh"><span class="en" aria-hidden="true">ROUTE</span><span class="ttl">今日路線</span>'+
       '<a class="btn solid" target="_blank" rel="noopener" href="'+url+'">在 Google 地圖開啟今日路線 ↗</a></div>'+
-      mapSVG(stops)+
+      (function(){ var g=gEmbed(stops), m=mapSVG(stops); if(!g) return m;
+        return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num" >編號路線圖</button></div>'+
+          '<div class="tgoogle"><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe>'+
+          '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（Omo Maru、自助洗衣這類查不到的站不在內）。看不到地圖的話請切到「編號路線圖」。</div></div>'+
+          '<div class="tnum">'+m+'</div></div>'; })()+
       '<ol class="rt">'+li+'</ol>'+
       '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店、Omo Maru（新開的民宿，Google 上查不到確切位置）不放進整天路線。</p></div>';
   }
