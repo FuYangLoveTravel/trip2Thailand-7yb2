@@ -1424,7 +1424,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     }else{
       var el=mt.querySelector(".lmap");
       if(el&&el._lmap&&el._d){ var i=-1; el._d.p.forEach(function(p,j){ if(i<0&&(","+p[6]+",").indexOf(","+k+",")>=0) i=j; });
-        if(i>=0){ el._lmap.flyTo([el._d.p[i][0],el._d.p[i][1]],16,{duration:.8}); el._mk[i].openPopup(); } tgt=el; }
+        if(i>=0){ el._focus=i; el._lmap.flyTo([el._d.p[i][0],el._d.p[i][1]],16,{duration:.8}); } tgt=el; }
       else tgt=mt;
     }
     if(tgt){ var r=tgt.getBoundingClientRect(); if(r.top<60||r.bottom>window.innerHeight) tgt.scrollIntoView({behavior:"smooth",block:"center"}); }
@@ -1592,7 +1592,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
         var cls="lp2"+(p[4]===1?" first":(p[4]===2?" last":""))+(p[5]?" ap":"");
         var nm=p[3].length>16?p[3].slice(0,15)+"…":p[3];
         var m0=L.marker(ll[i],{icon:L.divIcon({className:"lpin",iconSize:[0,0],html:'<div class="'+cls+'">'+esc(p[2])+'</div><div class="lcard"><i>'+(p[7]||"📍")+'</i><b>'+esc(nm)+'</b><small>'+esc(p[8]||"")+'</small></div>'}),
-          zIndexOffset:1000-i}).bindPopup('<b>第 '+esc(p[2])+' 站</b><br>'+esc(p[3])).addTo(map);
+          zIndexOffset:1000-i}).on("click",function(){ el._focus=i; declutter(); }).addTo(map);
         mk.push(m0);
         el._mk=mk; el._d=d;
       });
@@ -1602,7 +1602,8 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
         function bad(r){ if(r.left<box.left+4||r.right>box.right-4||r.top<box.top+4||r.bottom>box.bottom-4) return true;
           return placed.some(function(q){ return !(r.right<q.left||r.left>q.right||r.bottom<q.top||r.top>q.bottom); }); }
         mk.forEach(function(m){ var e=m.getElement(); if(!e) return; var p=e.querySelector(".lp2"); if(p) placed.push(p.getBoundingClientRect()); });
-        mk.forEach(function(m){ var e=m.getElement(); if(!e) return; var n=e.querySelector(".lcard"); if(!n) return;
+        var order=mk.slice(); if(el._focus!=null&&mk[el._focus]){ order.splice(el._focus,1); order.unshift(mk[el._focus]); }
+        order.forEach(function(m){ var e=m.getElement(); if(!e) return; var n=e.querySelector(".lcard"); if(!n) return;
           n.style.visibility="visible"; var ok=false;
           ["r","l","b","t"].some(function(pos){ n.className="lcard "+pos; var r=n.getBoundingClientRect(); if(!bad(r)){ placed.push(r); ok=true; return true; } return false; });
           if(!ok) n.style.visibility="hidden"; });
