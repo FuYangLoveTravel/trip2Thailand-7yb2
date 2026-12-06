@@ -1377,8 +1377,8 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       if(typeof L==="undefined"||!el){ fail(); return; }
       var d; try{ d=JSON.parse(w.getAttribute("data-real")); }catch(e){ fail(); return; }
       var map=L.map(el,{scrollWheelZoom:false,zoomControl:true,attributionControl:true}); el._lmap=map;
-      var tl=L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
-        {subdomains:"abcd",maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/">CARTO</a>'});
+      var tl=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});
       el._tl=tl; var loaded=0, errs=0;
       tl.on("tileload",function(){ if(!loaded){ loaded=1; w.classList.add("real"); } });
       tl.on("tileerror",function(){ errs++; if(!loaded&&errs>=3) fail(); });
