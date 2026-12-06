@@ -376,6 +376,19 @@ li.move .it .pl{font-weight:400;color:var(--muted);font-size:14px}
 .gsel{display:none;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:800;color:#2F5DA8}.tgoogle.sel .gsel{display:flex}
 .gback{font-family:inherit;font-size:13px;font-weight:800;padding:7px 12px;min-height:36px;border-radius:999px;border:2px solid #2F5DA8;background:#fff;color:#2F5DA8;cursor:pointer}
 a.rs.on{outline:3px solid #F6C431;outline-offset:2px}
+.ilw{display:grid;gap:6px}
+.ilmap{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}
+.ilmap .ilday{font:800 14px system-ui,sans-serif;fill:#fff;text-anchor:middle}
+.ilmap .ilttl{font:800 15px system-ui,sans-serif;fill:#5A4632}
+.ilmap .ilt{font:800 13.5px system-ui,sans-serif;fill:#4A3A28}
+.ilmap .ils{font:600 11.5px system-ui,sans-serif;fill:#8A7660}
+.ilmap .ilic{font:20px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;text-anchor:middle}
+.ilmap .ilnum{font:800 13px system-ui,sans-serif;fill:#fff;text-anchor:middle}
+.ilmap .ilmode{font:700 11px system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif;fill:#6B5540;text-anchor:middle}
+.ilmap .ilcity{font:800 26px system-ui,sans-serif;fill:#BFB194;letter-spacing:.15em}
+.ilmap .ilsea{font:italic 700 13px system-ui,sans-serif;fill:#6FA7BE;text-anchor:middle;writing-mode:vertical-rl;letter-spacing:.3em}
+.ilmap .ilN{font:800 10px system-ui,sans-serif;fill:#8A7660;text-anchor:middle}
+.ilnote{font-size:12px;color:var(--muted);text-align:center}
 .mleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted)}
 .mleg span{display:inline-flex;align-items:center;gap:5px}
 .lg{display:inline-block;width:22px;height:0;border-top:3px solid #2F5DA8}
@@ -1413,6 +1426,121 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     document.querySelectorAll(".mtabs").forEach(function(b){ b.setAttribute("data-on",t); });
     setTimeout(initRealMaps,60);
   }
+
+  /* ===== 插畫風路線圖 ===== */
+  var ICONS=[
+    [/機場|Airport/i,"✈️","機場"],[/火車站|Railway/i,"🚉","火車站"],[/巴士|Bus|Sombat/i,"🚌","巴士站"],[/碼頭|Pier/i,"⛴️","搭船"],
+    [/貓貓船/,"🛶","夕陽貓貓船"],[/洗衣|Wash/i,"🫧","自助洗衣"],[/四面佛|Erawan/i,"🙏","祈福"],[/吉祥天女|Lakshmi/i,"🌸","祈福・穿粉紅"],
+    [/SuperRich/i,"💱","換錢"],[/韓/,"🍲","韓式午餐"],[/Scholl/i,"👟","買鞋"],[/穴|Khao Luang/i,"⛰️","洞穴佛光"],[/宮|Palace/i,"🏛️","海邊宮殿"],
+    [/古蹟|Prasat/i,"🏯","古蹟"],[/寺|Wat /i,"🛕","古寺巡禮"],[/捲餅|Roti/i,"🫓","糖絲捲餅"],[/船麵|Noodle/i,"🍜","船麵午餐"],[/蝦|Kung/i,"🦐","河蝦大餐"],
+    [/Jek Pia/i,"🥘","小陶鍋"],[/Kafak/i,"🍮","甜點"],[/MITR/i,"🍷","晚餐約會"],[/崧越|Song Wat/i,"📸","老街散步"],[/王朗|Wang Lang/i,"🍢","市場小吃"],
+    [/市集|市場|Market(?! Village)/i,"🧺","逛市場"],[/Mayura|Chaplu|Air Space|Skoop|Cafe|咖啡/i,"☕","咖啡廳"],
+    [/Hotel|Kunst|Moment|Jace|Kiang|Omo|GO /i,"🏨","住宿"],
+    [/Big C|TOFU|CentralWorld|Terminal|Robinson|Market Village|Siam|商場/i,"🛍️","逛街"]];
+  function iconOf(s){ var ts=[s.name,s.p,s.q]; for(var j=0;j<3;j++) for(var i=0;i<ICONS.length;i++) if(ICONS[i][0].test(ts[j]||"")) return ICONS[i]; return [null,"📍","景點"]; }
+  var MODEICON={car:"🚗",walk:"🚶",rail:"🚆",boat:"⛴️"};
+  function tw(t,px){ var w=0; for(var i=0;i<t.length;i++) w+=t.charCodeAt(i)>255?px:px*0.56; return w; }
+  function illusSVG(stops,d){
+    var nodes=[],seq=[];
+    stops.forEach(function(s,k){
+      var ll=LL[s.q]; if(!ll) return;
+      var hit=-1, kx0=111.32*Math.cos(ll[0]*Math.PI/180);
+      nodes.forEach(function(n,i){ var dx=(n.lng-ll[1])*kx0, dy=(n.lat-ll[0])*110.57; if(hit<0&&n.name===s.name) hit=i; });
+      if(hit<0){ hit=nodes.length; var ic=iconOf(s); nodes.push({lat:ll[0],lng:ll[1],nums:[],times:[],name:s.name,ic:ic[1],cat:ic[2]}); }
+      var n=nodes[hit]; n.nums.push(k+1); if(s.t&&n.times.indexOf(s.t)<0) n.times.push(s.t);
+      var m=s.mode||"", cls=/船/.test(m)?"boat":(/火車|巴士/.test(m)?"rail":(/步行/.test(m)&&!/車|Grab/.test(m)?"walk":"car"));
+      seq.push({i:hit,mode:m,cls:cls});
+    });
+    if(nodes.length<2) return "";
+    var W=440, top=78, pad=58;
+    var lat0=nodes.reduce(function(a,n){return a+n.lat;},0)/nodes.length, kx=111.32*Math.cos(lat0*Math.PI/180);
+    nodes.forEach(function(n){ n.gx=n.lng*kx; n.gy=-n.lat*110.57; });
+    var xs=nodes.map(function(n){return n.gx;}), ys=nodes.map(function(n){return n.gy;});
+    var minx=Math.min.apply(0,xs),maxx=Math.max.apply(0,xs),miny=Math.min.apply(0,ys),maxy=Math.max.apply(0,ys);
+    var dx=Math.max(maxx-minx,0.3), dy=Math.max(maxy-miny,0.3);
+    var H=Math.round(Math.min(Math.max((W-2*pad)*dy/dx+top+2*pad, 520), 820));
+    var iw=W-2*pad, ih=H-top-2*pad;
+    /* 用名次（rank）混合真實比例，避免擠成一團，但保留東西南北的相對位置 */
+    function rank(arr){ var idx=arr.map(function(v,i){return i;}).sort(function(a,b){return arr[a]-arr[b];}), r=[]; idx.forEach(function(i,j){ r[i]=arr.length>1?j/(arr.length-1):0.5; }); return r; }
+    var rx=rank(xs), ry=rank(ys);
+    nodes.forEach(function(n,i){
+      var fx=(n.gx-minx)/dx, fy=(n.gy-miny)/dy;
+      n.ox=pad+iw*(0.45*fx+0.55*rx[i]); n.oy=top+pad+ih*(0.45*fy+0.55*ry[i]); n.x=n.ox; n.y=n.oy;
+    });
+    var D=118;
+    for(var it=0;it<400;it++){
+      for(var a=0;a<nodes.length;a++) for(var b=a+1;b<nodes.length;b++){
+        var A=nodes[a],B=nodes[b],vx=B.x-A.x,vy=B.y-A.y,L=Math.sqrt(vx*vx+vy*vy)||0.01;
+        if(L<D){ var f=(D-L)/2/L; A.x-=vx*f; A.y-=vy*f; B.x+=vx*f; B.y+=vy*f; }
+      }
+      nodes.forEach(function(n){ n.x+=(n.ox-n.x)*0.02; n.y+=(n.oy-n.y)*0.02;
+        n.x=Math.max(pad-20,Math.min(W-pad+20,n.x)); n.y=Math.max(top+pad-20,Math.min(H-pad+10,n.y)); });
+    }
+    var o=[], hh=d.city==="hh", city={ayu:"大城",bkk:"曼谷",bkkair:"曼谷・機場周邊",hh:"華欣"}[d.city]||"";
+    var multi=nodes.some(function(n){return n.lng<100.2;})&&nodes.some(function(n){return n.lng>100.3;});
+    o.push('<rect x="0" y="0" width="'+W+'" height="'+H+'" rx="26" fill="#F5EFE0"/>');
+    /* 水域裝飾：華欣在海邊（東側是泰國灣）；其他天放河流 */
+    if(hh){ o.push('<path d="M'+(W-70)+' 0 C'+(W-30)+' '+H*0.25+' '+(W-95)+' '+H*0.5+' '+(W-45)+' '+H*0.78+' S'+(W-70)+' '+H+' '+(W-60)+' '+H+' L'+W+' '+H+' L'+W+' 0Z" fill="#CFE5EE"/>');
+      o.push('<text x="'+(W-34)+'" y="'+(H*0.42)+'" class="ilsea">泰國灣</text>'); }
+    else { o.push('<path d="M-10 '+H*0.12+' C'+W*0.25+' '+H*0.2+' '+W*0.1+' '+H*0.45+' '+W*0.3+' '+H*0.6+' S'+W*0.15+' '+H*0.9+' '+W*0.35+' '+(H+10)+'" fill="none" stroke="#D3E7EF" stroke-width="26" stroke-linecap="round"/>');
+      o.push('<path d="M'+(W+10)+' '+H*0.05+' C'+W*0.85+' '+H*0.2+' '+(W*0.95)+' '+H*0.35+' '+(W+10)+' '+H*0.5+'" fill="none" stroke="#D3E7EF" stroke-width="40" stroke-linecap="round"/>'); }
+    o.push('<path d="M20 '+H*0.68+' C'+W*0.3+' '+H*0.62+' '+W*0.6+' '+H*0.75+' '+(W-20)+' '+H*0.66+'" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".75"/>');
+    o.push('<path d="M'+W*0.55+' '+(top-10)+' C'+W*0.5+' '+H*0.35+' '+W*0.7+' '+H*0.55+' '+W*0.62+' '+(H-10)+'" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".7"/>');
+    var cityAt=o.length; if(city) o.push('<text x="'+(hh?24:W-24)+'" y="'+(H-22)+'" class="ilcity" text-anchor="'+(hh?"start":"end")+'">'+esc(city)+'</text>');
+    /* 標題 */
+    var dn=DAYS.indexOf(d)+1, ttl=d.title||"";
+    o.push('<rect x="20" y="18" width="70" height="30" rx="15" fill="#3E8E8A"/><text x="55" y="38.5" class="ilday">Day '+dn+'</text>');
+    o.push('<text x="102" y="39" class="ilttl">'+esc(ttl)+'</text>');
+    /* 路線 */
+    var COL={car:"#B07A45",walk:"#B07A45",rail:"#8A6BBE",boat:"#3C9BB5"}, DASH={car:"",walk:"2 9",rail:"10 7",boat:"9 7"};
+    var labels=[], used={};
+    for(var k=1;k<seq.length;k++){
+      var A=nodes[seq[k-1].i],B=nodes[seq[k].i]; if(A===B) continue;
+      var vx=B.x-A.x,vy=B.y-A.y,L=Math.sqrt(vx*vx+vy*vy), key=seq[k-1].i+">"+seq[k].i;
+      used[key]=(used[key]||0)+1;
+      var sg=(k%2?1:-1)*(used[key]>1?1.8:1), bend=Math.min(L*0.2,46)*sg;
+      var cx=(A.x+B.x)/2-vy/L*bend, cy=(A.y+B.y)/2+vx/L*bend, c=seq[k].cls;
+      o.push('<path d="M'+A.x.toFixed(1)+' '+A.y.toFixed(1)+' Q'+cx.toFixed(1)+' '+cy.toFixed(1)+' '+B.x.toFixed(1)+' '+B.y.toFixed(1)+'" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".9"/>');
+      o.push('<path d="M'+A.x.toFixed(1)+' '+A.y.toFixed(1)+' Q'+cx.toFixed(1)+' '+cy.toFixed(1)+' '+B.x.toFixed(1)+' '+B.y.toFixed(1)+'" fill="none" stroke="'+COL[c]+'" stroke-width="4" stroke-linecap="round" stroke-dasharray="'+DASH[c]+'"/>');
+      var mx=.25*A.x+.5*cx+.25*B.x, my=.25*A.y+.5*cy+.25*B.y, ang=Math.atan2(B.y-A.y,B.x-A.x)*180/Math.PI;
+      o.push('<path d="M-6 -5 L5 0 L-6 5" transform="translate('+mx.toFixed(1)+' '+my.toFixed(1)+') rotate('+ang.toFixed(0)+')" fill="none" stroke="'+COL[c]+'" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>');
+      var mt=(seq[k].mode||"").replace(/約/g,"").replace(/／車/g,"").slice(0,10).replace(/[／＋]$/,"");
+      if(mt) labels.push({x:mx,y:my,t:MODEICON[c]+" "+mt,c:COL[c]});
+    }
+    /* 卡片 */
+    nodes.forEach(function(n){ var t=numTxt(n.nums); n.pw=t.length>2?12+t.length*7.2:28; n.x=Math.max(n.pw/2+8,Math.min(W-n.pw/2-8,n.x)); });
+    var boxes=nodes.map(function(n){ return [n.x-n.pw/2-3,n.y-17,n.x+n.pw/2+3,n.y+17]; });
+    function ov(r){ var s=0; boxes.forEach(function(q){ var w=Math.min(r[2],q[2])-Math.max(r[0],q[0]), h=Math.min(r[3],q[3])-Math.max(r[1],q[1]); if(w>0&&h>0) s+=w*h; });
+      if(r[0]<8) s+=(8-r[0])*60; if(r[2]>W-8) s+=(r[2]-W+8)*60; if(r[1]<top-14) s+=(top-14-r[1])*60; if(r[3]>H-8) s+=(r[3]-H+8)*60; return s; }
+    var cards=[];
+    nodes.forEach(function(n){
+      var title=n.name.length>13?n.name.slice(0,12)+"…":n.name, sub=(n.times.length?n.times.join("・")+"｜":"")+n.cat;
+      var cw=Math.max(tw(title,13.5),tw(sub,11.5))+56, ch=48;
+      var hp=n.pw/2+6, cand=[[hp,-ch/2],[-hp-cw,-ch/2],[-cw/2,20],[-cw/2,-20-ch],[14,6],[14,-ch-6],[-14-cw,6],[-14-cw,-ch-6]], best=null, bs=1e12;
+      cand.forEach(function(c){ var r=[n.x+c[0],n.y+c[1],n.x+c[0]+cw,n.y+c[1]+ch], s=ov(r); if(s<bs){bs=s;best=r;} });
+      boxes.push(best); cards.push({r:best,n:n,title:title,sub:sub});
+    });
+    /* 交通標籤（放不下就省略） */
+    labels.forEach(function(l){ var w=tw(l.t,11)+14, r=[l.x-w/2,l.y+8,l.x+w/2,l.y+28];
+      if(ov(r)>0){ r=[l.x-w/2,l.y-28,l.x+w/2,l.y-8]; if(ov(r)>0) return; }
+      boxes.push(r); o.push('<rect x="'+r[0].toFixed(1)+'" y="'+r[1].toFixed(1)+'" width="'+w.toFixed(1)+'" height="20" rx="10" fill="#FFFDF7" stroke="'+l.c+'" stroke-width="1" opacity=".95"/><text x="'+l.x.toFixed(1)+'" y="'+(r[1]+14).toFixed(1)+'" class="ilmode">'+esc(l.t)+'</text>'); });
+    if(city){ var cwid=tw(city,26)*1.15, cr=hh?[16,H-50,16+cwid,H-12]:[W-16-cwid,H-50,W-16,H-12]; if(ov(cr)>0) o[cityAt]=""; }
+    cards.forEach(function(c){ var r=c.r, n=c.n;
+      o.push('<g class="ilcard"><rect x="'+(r[0]+1.5).toFixed(1)+'" y="'+(r[1]+3).toFixed(1)+'" width="'+(r[2]-r[0]).toFixed(1)+'" height="48" rx="14" fill="#E6DCC6"/>'+
+        '<rect x="'+r[0].toFixed(1)+'" y="'+r[1].toFixed(1)+'" width="'+(r[2]-r[0]).toFixed(1)+'" height="48" rx="14" fill="#FFFDF8"/>'+
+        '<text x="'+(r[0]+24).toFixed(1)+'" y="'+(r[1]+32).toFixed(1)+'" class="ilic">'+n.ic+'</text>'+
+        '<text x="'+(r[0]+46).toFixed(1)+'" y="'+(r[1]+21).toFixed(1)+'" class="ilt">'+esc(c.title)+'</text>'+
+        '<text x="'+(r[0]+46).toFixed(1)+'" y="'+(r[1]+38).toFixed(1)+'" class="ils">'+esc(c.sub)+'</text></g>'); });
+    nodes.forEach(function(n){
+      var t=numTxt(n.nums), w=t.length>2?12+t.length*7.2:28, first=n.nums.indexOf(1)>=0, last=n.nums.indexOf(stops.length)>=0;
+      var f=first?"#E9B949":(last?"#E78FA6":"#B07A45");
+      o.push('<rect x="'+(n.x-w/2).toFixed(1)+'" y="'+(n.y-14).toFixed(1)+'" width="'+w.toFixed(1)+'" height="28" rx="14" fill="'+f+'" stroke="#FFFFFF" stroke-width="3"/><text x="'+n.x.toFixed(1)+'" y="'+(n.y+5).toFixed(1)+'" class="ilnum">'+t+'</text>');
+    });
+    o.push('<g transform="translate('+(W-34)+' 34)"><circle r="15" fill="#FFFDF8" stroke="#D8CBB0"/><path d="M0 -10 L5 4 L0 1 L-5 4Z" fill="#B07A45"/><text y="-17" class="ilN">N</text></g>');
+    var miss=[]; stops.forEach(function(st){ if(!LL[st.q]&&miss.indexOf(st.name)<0) miss.push(st.name); });
+    return '<div class="ilw"><svg class="ilmap" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Day '+dn+' 插畫路線圖，數字是順序">'+o.join("")+'</svg>'+
+      '<div class="ilnote">插畫示意圖：東西南北的相對位置照真實地圖，距離不是實際比例；黃色是起點、粉紅色是終點。'+(miss.length?'未畫在圖上：'+esc(miss.join("、"))+'。':'')+'</div></div>';
+  }
   function initRealMaps(){
     document.querySelectorAll(".rmapw").forEach(function(w){
       if(w.getAttribute("data-init")||!w.offsetParent) return;
@@ -1487,7 +1615,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       var name=RNAME[it.q]||shortName(it.p);
       if(name===last){ if(m) pend=m; return; }
       var mode=pend&&m&&m!==pend?pend+"＋"+m:(pend||m);
-      stops.push({q:it.q,rq:(it.q in RQ)?RQ[it.q]:it.q,name:name,mode:mode}); last=name; pend="";
+      stops.push({q:it.q,rq:(it.q in RQ)?RQ[it.q]:it.q,name:name,mode:mode,t:it.t,p:it.p||""}); last=name; pend="";
     });
     if(stops.length<2) return "";
     var rs=[];
@@ -1507,10 +1635,10 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     }).join("");
     return '<div class="routebox"><div class="rh"><span class="en" aria-hidden="true">ROUTE</span><span class="ttl">今日路線</span>'+
       '<a class="btn solid" target="_blank" rel="noopener" href="'+url+'">在 Google 地圖開啟今日路線 ↗</a></div>'+
-      (function(){ var g=gEmbed(stops), m=mapSVG(stops); if(!g) return m;
-        return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num" >編號路線圖</button></div>'+
+      (function(){ var g=gEmbed(stops), m=illusSVG(stops,d); if(!g) return m;
+        return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num">插畫路線圖</button></div>'+
           '<div class="tgoogle"><div class="gsel"><span class="gselt"></span><button type="button" class="gback">↩ 回到整天路線</button></div><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe>'+
-          '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（Omo Maru、自助洗衣這類查不到的站不在內）。點下方的站名，地圖會跳到那一站並插上標記。看不到地圖的話請切到「編號路線圖」。</div></div>'+
+          '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（Omo Maru、自助洗衣這類查不到的站不在內）。點下方的站名，地圖會跳到那一站並插上標記。看不到地圖的話請切到「插畫路線圖」。</div></div>'+
           '<div class="tnum">'+m+'</div></div>'; })()+
       '<ol class="rt">'+li+'</ol>'+
       '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店、Omo Maru（新開的民宿，Google 上查不到確切位置）不放進整天路線。</p></div>';
