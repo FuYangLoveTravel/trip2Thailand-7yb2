@@ -872,7 +872,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"15:30",p:"鱷魚頭百年市場 Hua Takhe Old Market",q:"Hua Takhe Old Market",tr:"Grab 約 20～25 分",tip:"老市場店家傍晚陸續收攤，先逛再划船"},
      {t:"17:00",p:"Si Yaek Huatakhe Cafe & Guesthouse 報到",q:"Si Yaek Huatakhe Cafe & Guesthouse",tr:"步行",tip:"貓貓船在這裡報到"},
      {t:"17:20",p:"夕陽貓貓船（已訂，約 40 分）",q:"Si Yaek Huatakhe Cafe & Guesthouse",tr:"—",tip:"12/25 曼谷日落約 17:55，船上剛好看夕陽",key:1},
-     {t:"18:30",p:"回 GO Hotel，附近商場覓食",q:"shopping mall near GO Hotel Bangkok Suvarnabhumi Airport",tr:"Grab 約 20～25 分",tip:"想逛 outlet 可以去 Central Village，營業到約 22:00"}
+     {t:"18:30",p:"回 GO Hotel，隔壁 Robinson Lifestyle 拉卡邦商場覓食",q:"Robinson Lifestyle Lat Krabang",tr:"Grab 約 15～20 分",tip:"GO Hotel 跟 Robinson Lifestyle 直接相連，餐廳、超市、藥妝都在裡面，吃完走回房間就好"}
     ],
     notes:["06:00 從板橋出發，機捷直達車搭 06:52 或 07:07 都可以。","聖誕節週五入境人潮多，入境時間多抓一點。","Hua Takhe 傍晚收攤，逛市場要排在划船之前。"],
     hotel:"go"},
@@ -881,7 +881,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     leave:{time:"09:00",what:"GO Hotel 退房，包車出發大城",extra:"08:00 開始收拾行李"},
     items:[
      {t:"08:00",p:"收拾行李",tr:"—"},
-     {t:"09:00",p:"GO Hotel 退房 → 包車出發",tr:"行李直接放車上",key:1},
+     {t:"09:00",p:"GO Hotel 退房 → 包車出發",q:"GO Hotel Bangkok Suvarnabhumi Airport",tr:"行李直接放車上",key:1},
      {t:"09:00",e:"10:00",p:"前往大城彎腰市集",tr:"車程約 60～75 分（市集在挽巴茵附近，大城南邊）",move:1},
      {t:"10:00",e:"10:45",p:"彎腰市集 Talat Kong Khong：吃在地小吃、逛市集",q:"Talat Kong Khong Bang Pa-In Ayutthaya",tr:"停留 45 分",tip:"週四至週日 09:00 開市（12/26 週六有開）；「彎腰」是指商品擺在地上要彎腰挑"},
      {t:"10:45",e:"11:15",p:"前往崖差蒙空寺",tr:"車程約 30 分",move:1},
@@ -1156,7 +1156,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   /* ---------- 今日路線 ---------- */
   var RNAME={"Suvarnabhumi Airport":"素萬那普機場","Suvarnabhumi Airport Grab pick up Level 1 Gate 4":"素萬那普機場",
     "GO Hotel Bangkok Suvarnabhumi Airport":"GO Hotel","Hua Takhe Old Market":"Hua Takhe 老市場","Si Yaek Huatakhe Cafe & Guesthouse":"貓貓船報到處",
-    "shopping mall near GO Hotel Bangkok Suvarnabhumi Airport":"機場附近商場","Talat Kong Khong Bang Pa-In Ayutthaya":"彎腰市集",
+    "Robinson Lifestyle Lat Krabang":"Robinson 商場","Talat Kong Khong Bang Pa-In Ayutthaya":"彎腰市集",
     "Wat Yai Chai Mongkhon":"崖差蒙空寺","Kung Phuean Praew Ayutthaya":"Kung Phuean Praew","Prasat Nakhon Luang":"那空鑾古蹟",
     "Kunst Ayutthaya":"Kunst","Wat Chaiwatthanaram":"柴瓦塔那蘭寺","Mayura's House Ayutthaya":"Mayura's House",
     "Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya":"糖絲捲餅","Wat Mahathat Ayutthaya":"瑪哈泰寺","Wat Ratchaburana Ayutthaya":"拉嘉布拉那寺",
@@ -1177,7 +1177,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     "Suvarnabhumi Airport":"13.6900,100.7501","Suvarnabhumi Airport Grab pick up Level 1 Gate 4":"13.6900,100.7501",
     "GO Hotel Bangkok Suvarnabhumi Airport":"GO Hotel Bangkok Suvarnabhumi Airport",
     "Hua Takhe Old Market":"13.7239,100.7883",
-    "shopping mall near GO Hotel Bangkok Suvarnabhumi Airport":"Central Village Bangkok Luxury Outlet",
+    "Robinson Lifestyle Lat Krabang":"Robinson Lifestyle Lat Krabang",
     "Talat Kong Khong Bang Pa-In Ayutthaya":"ตลาดโก้งโค้ง บ้านแสงโสม",
     "Wat Yai Chai Mongkhon":"14.3453,100.5925",
     "Kung Phuean Praew Ayutthaya":"กุ้งเพื่อนแพรว ตลาดกลางอยุธยา",
@@ -1234,7 +1234,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   /* 地圖示意用的經緯度；第三個值 1 = 位置約略 */
   var LL={"Suvarnabhumi Airport":[13.6900,100.7501],"Suvarnabhumi Airport Grab pick up Level 1 Gate 4":[13.6900,100.7501],
     "GO Hotel Bangkok Suvarnabhumi Airport":[13.7262,100.7297],"Hua Takhe Old Market":[13.7239,100.7883],
-    "Si Yaek Huatakhe Cafe & Guesthouse":[13.7246,100.7896,1],"shopping mall near GO Hotel Bangkok Suvarnabhumi Airport":[13.6505,100.7470],
+    "Si Yaek Huatakhe Cafe & Guesthouse":[13.7246,100.7896,1],"Robinson Lifestyle Lat Krabang":[13.7256,100.7300,1],
     "Talat Kong Khong Bang Pa-In Ayutthaya":[14.2826,100.5766],"Wat Yai Chai Mongkhon":[14.3453,100.5925],
     "Kung Phuean Praew Ayutthaya":[14.3704,100.6104],"Prasat Nakhon Luang":[14.4653,100.6115],"Kunst Ayutthaya":[14.3425,100.5612],
     "Wat Chaiwatthanaram":[14.3430,100.5418],"Mayura's House Ayutthaya":[14.3437,100.5433,1],
