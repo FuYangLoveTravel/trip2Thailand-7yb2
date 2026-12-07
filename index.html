@@ -6,6 +6,11 @@
 <meta name="robots" content="noindex,nofollow">
 <title>曼谷大城華欣旅遊手冊</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#8A5A33">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="泰國手冊">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+Thai:wght@400;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
@@ -433,6 +438,83 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   .bk .act{grid-column:2}
   .bar .pno{display:none}
 }
+
+/* ---- now card / timeline tags / filters ---- */
+.nowcard{background:#FFFFFF;border:3px solid var(--yellow);border-radius:var(--r);padding:12px 16px;margin:0 0 16px;box-shadow:0 4px 14px rgba(80,60,30,.08);display:grid;gap:8px}
+.nowcard[hidden]{display:none}
+.nowcard.toc{margin:16px 0 0}
+.nowcard .nh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.nowcard .nt{font-weight:900;font-size:18px}
+.nowcard .nh small{color:var(--muted);font-size:12.5px}
+.nrow{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-items:baseline}
+.nrow .nl{grid-row:span 3;font-size:12px;font-weight:700;border-radius:999px;padding:1px 10px;background:var(--saffron);color:#FFFFFF;white-space:nowrap}
+.nrow.nx .nl{background:var(--blue)}
+.nrow b{font-size:15px}
+.nrow small{grid-column:2;color:var(--muted);font-size:12.5px}
+.nrow.done{display:block;color:var(--muted);font-size:14px}
+.nact{display:flex;gap:8px;flex-wrap:wrap}
+.nowcard .prog{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.nowcard .prog i{display:block;height:100%;background:var(--yellow)}
+ol.tl li[hidden]{display:none}
+ol.tl li.now{background:var(--saffron-soft);box-shadow:-10px 0 0 var(--saffron-soft),10px 0 0 var(--saffron-soft);border-radius:4px}
+ol.tl li.now .tm::after,ol.tl li.next .tm::after{content:"進行中";display:inline-block;margin-top:4px;font-family:var(--f-body);font-size:11px;font-weight:700;color:#FFFFFF;background:var(--saffron);border-radius:999px;padding:0 8px}
+ol.tl li.next .tm::after{content:"下一站";background:var(--blue)}
+.tm .tz{display:block;font-size:10.5px;color:var(--muted);font-family:var(--f-body)}
+.pl .must{display:inline-block;margin-left:6px;font-size:11px;font-weight:900;background:var(--pink);color:#FFFFFF;border-radius:6px;padding:0 6px;vertical-align:2px;white-space:nowrap}
+.tr .mode{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:0 8px;margin-right:6px;color:#FFFFFF;white-space:nowrap;vertical-align:1px}
+.mode.m-car{background:#2F5DA8}.mode.m-walk{background:#4E8A5E}.mode.m-rail{background:#8A5A33}.mode.m-bus{background:#B5664A}
+.mode.m-boat{background:#2A7FA6}.mode.m-metro{background:#6E54A8}.mode.m-fly{background:#C8557A}.mode.m-van{background:#C8701A}.mode.m-stay{background:#8C8174}
+.it .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.it .acts .story{margin-top:0}
+.it .mapb{display:inline-block;font-size:12.5px;font-weight:700;color:var(--saffron);text-decoration:none;border:2px solid var(--saffron-soft);border-radius:999px;padding:1px 10px;background:#FFFFFF}
+.it .mapb:hover{background:var(--saffron-soft)}
+.tlf{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.tlf button{font:inherit;font-size:13px;font-weight:700;border:2px solid var(--line);background:#FFFFFF;color:var(--ink);border-radius:999px;padding:3px 12px;cursor:pointer}
+.tlf button small{font-weight:400;color:var(--muted)}
+.tlf button[aria-pressed="true"]{background:var(--brown);border-color:var(--brown);color:#FFFFFF}
+.tlf button[aria-pressed="true"] small{color:#FFFFFF}
+/* ---- prep steps / app / privacy ---- */
+.prep,.appcard,.privcard{margin-top:18px;background:var(--card);border-radius:var(--r);padding:16px;box-shadow:0 4px 14px rgba(80,60,30,.08)}
+.prep h3,.appcard h3,.privcard h3{margin:0 0 8px;font-size:18px}
+.pbar{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--yellow);transition:width .3s}
+.pcount{font-size:13px;color:var(--muted);margin-top:4px}
+ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.step{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:start;border:2px dashed var(--line);border-radius:14px;padding:10px 12px}
+.step.done{border-style:solid;border-color:var(--yellow);background:#FFFBEA}
+.step .sn{width:32px;height:32px;border-radius:50%;background:var(--blue);color:#FFFFFF;font-weight:900;display:grid;place-items:center}
+.step.done .sn{background:var(--yellow);color:var(--ink)}
+.step h4{margin:4px 0 4px;font-size:16px}
+.step p{margin:0 0 6px;font-size:14px}
+.step .warnbox{background:#FDE2E2;border-radius:10px;padding:6px 10px;font-size:13px;margin:6px 0}
+.slinks{display:flex;gap:6px;flex-wrap:wrap}
+.chk{display:flex;align-items:center;gap:4px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;padding-top:4px}
+.chk input{width:20px;height:20px;accent-color:var(--blue);margin:0}
+.howto{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:8px 0}
+.howto>div{background:var(--sky2);border-radius:12px;padding:8px 12px}
+.howto ol{margin:4px 0 0;padding-left:1.3em;font-size:14px}
+.appcard p,.privcard li{font-size:14px}
+.privcard ul{margin:0;padding-left:1.2em;display:grid;gap:4px}
+.appcard small{color:var(--muted)}
+@media (max-width:520px){.step{grid-template-columns:32px 1fr}.step .chk{grid-column:2;padding-top:0}}
+/* ---- spot stories ---- */
+.spot h4{font-size:12.5px;color:var(--brown);margin:8px 0 0;letter-spacing:.08em}
+.spot .see{margin:0;padding-left:1.2em;font-size:14px}
+.spot .see li{margin:2px 0}
+.spot .tip.warn{background:#FDE2E2}
+.spot .src{font-size:12px;color:var(--muted);padding-top:6px;border-top:1px dashed var(--line);margin-top:4px}
+.spot .src a{color:var(--blue);margin-right:10px;white-space:nowrap}
+/* ---- gentle motion (only when the device allows animation) ---- */
+@media (prefers-reduced-motion:no-preference){
+  .chead{animation:cloudy 12s ease-in-out infinite alternate}
+  @keyframes cloudy{from{background-position:0 0}to{background-position:16px 0}}
+  .ill [fill="var(--i-sun)"]{animation:bob 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  .ill [fill="var(--i-water)"]{animation:shimmer 6s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  @keyframes shimmer{0%,100%{opacity:1}50%{opacity:.82}}
+  ol.tl li.now .tm::after{animation:pulse 2s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.55}}
+}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -470,7 +552,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     </svg>
     <div class="cap">OUR ROUTE</div>
   </div>
-</header><div class="tochead"><span class="en" aria-hidden="true">CONTENTS</span><p>點標題翻到該頁，每頁底下也可以翻上一頁、下一頁。</p></div><div class="toc" id="tocGrid"></div></section>
+</header><div class="nowcard toc" id="nowToc" hidden></div><div class="tochead"><span class="en" aria-hidden="true">CONTENTS</span><p>點標題翻到該頁，每頁底下也可以翻上一頁、下一頁。</p></div><div class="toc" id="tocGrid"></div></section>
 <section class="page" id="pg-todo" data-view="todo" hidden><div class="chead"><span class="en" aria-hidden="true">FLIGHT <span class="b">INFO</span></span><h2>航班與訂位</h2><p>星宇航空來回機票，以及住宿、交通、餐廳的預訂進度。打勾會記在這台裝置的瀏覽器裡。</p></div><div class="pass">
     <div class="ticket">
       <div class="lab">去程・星宇航空 JX741・12/25（五）</div>
@@ -515,25 +597,30 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   </table></div>
 </section>
 <section class="page" id="pg-help" data-view="help" hidden>
-  <div class="chead"><span class="en" aria-hidden="true">HELP <span class="b">INFO</span></span><h2>入境與緊急資訊</h2><p>出發前截圖存在手機裡，沒有網路也看得到。</p></div>
+  <div class="chead"><span class="en" aria-hidden="true">HELP <span class="b">INFO</span></span><h2>入境與緊急資訊</h2><p>緊急電話在最上面；往下是出發前準備步驟、加到主畫面和隱私說明。</p></div>
   <div class="em">
     <div class="ecard"><div class="lab">泰國觀光警察（可說英文）</div><div class="row"><span class="num">1155</span><button class="btn" type="button" data-copy="1155">複製</button></div></div>
     <div class="ecard"><div class="lab">泰國救護車</div><div class="row"><span class="num">1669</span><button class="btn" type="button" data-copy="1669">複製</button></div></div>
     <div class="ecard"><div class="lab">駐泰國台北經濟文化辦事處・急難救助</div><div class="row"><span class="num">081-666-4006</span><button class="btn" type="button" data-copy="0816664006">複製</button></div><small>泰國境內直撥；從國外撥打 +66 81-666-4006。僅限緊急危難使用，一般護照問題請於上班時間撥 +66-2-119-3555。</small></div>
     <div class="ecard"><div class="lab">外交部旅外國人急難救助專線</div><div class="row"><span class="num">0800-085-095</span><button class="btn" type="button" data-copy="0800085095">複製</button></div><small>出發前也可以在外交部網站做出國登錄。</small></div>
   </div>
-  <div class="entry">
-    <h3>入境泰國前要做的事</h3>
-    <ul>
-      <li><b>填寫 TDAC 數位入境卡</b>：抵達前 3 天內（含抵達當天）上官網 <a target="_blank" rel="noopener" href="https://tdac.immigration.go.th/">tdac.immigration.go.th ↗</a> 填寫，免費。12/25 抵達，<b>12/22 起</b>就能填，完成後截圖 QR code。要求付費的網站都是詐騙。</li>
-      <li><b>免簽停留天數</b>：泰國政府在 2026 年 5 月通過修正，台灣護照的免簽停留縮短為最多 30 天，本次 10 天行程不受影響。出發前再到外交部領事事務局網頁確認最新規定。</li>
-      <li><b>護照效期</b>：建議剩 6 個月以上。</li>
-    </ul>
-  </div>
+  <div class="prep" id="prep"><h3>🛂 出發前準備・一步一步來</h3><div class="pbar"><i id="prepBar"></i></div><div class="pcount" id="prepCount">已完成 0 / 6</div><ol class="steps"><li class="step" data-s="passport"><div class="sn">1</div><div class="sb"><h4>確認護照效期</h4><p>入境泰國時，護照要剩 <b>6 個月以上</b>效期。12/25 入境，兩個人的護照最好都到 <b>2027/6/25 之後</b>才到期。</p><div class="slinks"><a class="btn" target="_blank" rel="noopener" href="https://www.boca.gov.tw/sp-foof-countrycp-01-24-dec45-02-1.html">外交部領事局・泰國入境須知 ↗</a></div></div><label class="chk"><input type="checkbox" aria-label="確認護照效期 完成"><span>完成</span></label></li><li class="step" data-s="visa"><div class="sn">2</div><div class="sb"><h4>免簽 30 天，不用辦簽證</h4><p>泰國皇家公報公告：<b>2026/9/15 起</b>，台灣護照免簽入境，每次最多停留 <b>30 天</b>。我們 12/25～1/3 共 10 天，不用辦簽證。</p><div class="slinks"><a class="btn" target="_blank" rel="noopener" href="https://www.boca.gov.tw/sp-foof-countrycp-01-24-dec45-02-1.html">外交部領事局・泰國入境須知 ↗</a></div></div><label class="chk"><input type="checkbox" aria-label="免簽 30 天，不用辦簽證 完成"><span>完成</span></label></li><li class="step" data-s="docs"><div class="sn">3</div><div class="sb"><h4>備好入境可能被抽查的東西</h4><p>移民官可能會問：① 回程機票（JX746 電子機票截圖）② 飯店訂房紀錄 ③ 足夠的錢：<b>每人至少 2 萬泰銖現金</b>或等值外幣（信用卡不算）。</p><div class="slinks"><a class="btn" target="_blank" rel="noopener" href="https://www.boca.gov.tw/sp-foof-countrycp-01-24-dec45-02-1.html">外交部領事局・應準備項目 ↗</a></div></div><label class="chk"><input type="checkbox" aria-label="備好入境可能被抽查的東西 完成"><span>完成</span></label></li><li class="step" data-s="tdac"><div class="sn">4</div><div class="sb"><h4>12/22 起填 TDAC 數位入境卡</h4><p>抵達前 3 天內（含抵達當天）才開放：12/25 抵達 → <b>12/22～12/25</b> 填。<b>只用官網，完全免費</b>；兩人各填一份，或用團體申請一次填完。航班填 JX741，住址填 GO Hotel。</p><div class="warnbox">⚠ 搜尋結果裡的付費代辦網站都不是官方的，看到要收錢就關掉。泰國移民局新的 THIM App 還在試行，外交部提醒目前仍要先填 TDAC。</div><div class="slinks"><a class="btn" target="_blank" rel="noopener" href="https://tdac.immigration.go.th/arrival-card/#/home">TDAC 官網 ↗</a><a class="btn" target="_blank" rel="noopener" href="https://tdac.immigration.go.th/manual/en/">官方填寫教學 ↗</a></div></div><label class="chk"><input type="checkbox" aria-label="12/22 起填 TDAC 數位入境卡 完成"><span>完成</span></label></li><li class="step" data-s="qr"><div class="sn">5</div><div class="sb"><h4>截圖 QR code，兩人互傳備份</h4><p>送出後會收到確認信和 QR code。截圖存進相簿、互傳一份給對方；入境時連同護照給移民官看，沒網路也拿得出來。</p></div><label class="chk"><input type="checkbox" aria-label="截圖 QR code，兩人互傳備份 完成"><span>完成</span></label></li><li class="step" data-s="recheck"><div class="sn">6</div><div class="sb"><h4>出發前一週再看一次最新公告</h4><p>入境規定可能隨時調整，12/18 左右再點開這兩個官方頁面確認一次。</p><div class="slinks"><a class="btn" target="_blank" rel="noopener" href="https://www.boca.gov.tw/sp-foof-countrycp-01-24-dec45-02-1.html">外交部領事局 ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.immigration.go.th/?p=34127">泰國移民局公告 ↗</a></div></div><label class="chk"><input type="checkbox" aria-label="出發前一週再看一次最新公告 完成"><span>完成</span></label></li></ol></div>
+  <div class="appcard" id="appcard"><h3>📱 加到手機主畫面</h3>
+    <p>像 App 一樣一點就開，不用下載。用手機打開過一次之後，沒網路也能翻手冊（地圖和天氣要有網路）。</p>
+    <button class="btn solid" id="installBtn" type="button" hidden>一鍵安裝到主畫面</button>
+    <div class="howto"><div><b>iPhone（Safari）</b><ol><li>用 Safari 打開手冊網址</li><li>點下方的「分享」按鈕</li><li>選「加入主畫面」→「新增」</li></ol></div>
+    <div><b>Android（Chrome）</b><ol><li>用 Chrome 打開手冊網址</li><li>點右上角「⋮」</li><li>選「加到主畫面」或「安裝應用程式」</li></ol></div></div>
+    <small id="appNote">要從 GitHub Pages 的網址打開才能加到主畫面（在 Claude 的預覽裡不行）。</small></div>
+  <div class="privcard"><h3>🔒 隱私優先</h3><ul>
+    <li><b>隨機網址</b>：網址裡有一串隨機字元，沒拿到連結的人很難猜到。</li>
+    <li><b>不被搜尋引擎收錄</b>：每一頁都有 noindex 標記，網站也放了 robots.txt，請搜尋引擎不要收錄。</li>
+    <li><b>護照號碼、密碼、訂位代碼一律不放</b>：需要時看航空公司 App 或訂房確認信。</li>
+    <li><b>要知道的事</b>：免費版 GitHub Pages 和存放它的專案都是公開的，拿到網址的人都看得到，所以連結只傳給一起去的人；回國後可以把網站關掉或刪除。</li>
+  </ul></div>
 </section>
 <div id="dayPages"></div>
 <section class="page" id="pg-spots" data-view="spots" hidden>
-  <div class="chead"><span class="en" aria-hidden="true">SPOTS</span><h2>特色景點</h2><p>插圖為示意，點「看照片」可以用 Google 圖片看實景。</p></div>
+  <div class="chead"><span class="en" aria-hidden="true">SPOTS</span><h2>特色景點</h2><p>每張卡片有由來、必看重點、怎麼玩和資料來源；插圖為示意，點「看照片」看實景。</p></div>
 
   <div class="region">大城・古都兩日</div>
   <div class="spots">
@@ -552,9 +639,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/26（六）上午</div>
         <h3>彎腰市集<small>Talat Kong Khong・ตลาดโก้งโค้ง</small></h3>
-        <p>位在挽巴茵夏宮附近的主要道路旁，仿大城時期的泰式建築打造。名字來自古時候商人把貨品擺在地上，客人得彎腰挑選。賣傳統點心、竹籃、陶盆和庭園小物。</p>
-        <div class="tip">只在週四至週日營業，09:00 開市。不是每一攤每天都會出來。</div>
+        <h4>由來</h4><p>位在挽巴茵夏宮附近的主要道路旁，仿大城時期的泰式建築打造。名字來自古時候商人把貨品擺在地上，客人得彎腰挑選。賣傳統點心、竹籃、陶盆和庭園小物。</p><h4>必看重點</h4><ul class="see"><li>仿大城時期的木造高腳屋，攤販多穿傳統服裝</li><li>傳統點心、竹編、陶盆和庭園小物</li><li>停車、廁所免費，也不收門票</li></ul><h4>怎麼玩</h4><div class="tip">週四至週日和國定假日 09:00～16:00 營業（12/26 週六有開）。不是每一攤每天都會出來，看到想吃的先買。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Talat+Kong+Khong+Ayutthaya">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Talat+Kong+Khong+Bang+Pa-In">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://go.ayutthaya.go.th/tourist-attraction/no-temple-touring/talat-konk-khong-kong-khong-market-or-bowing-market/">大城府觀光網 ↗</a><a target="_blank" rel="noopener" href="https://www.lovethailand.org/travel/en/16-Phranakhon-Si-Ayutthaya/1370-Gong-Khong-Market.html">LoveThailand ↗</a></div>
       </div>
     </article>
 
@@ -573,9 +660,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/26（六）11:15</div>
         <h3>崖差蒙空寺<small>Wat Yai Chai Mongkhon</small></h3>
-        <p>14 世紀建立的寺院。中央大佛塔一般認為是納黎萱大帝擊敗緬甸軍後所建，用來紀念勝利。佛塔四周一整排披著黃袍的坐佛是這裡最經典的畫面，另有一尊臥佛。</p>
-        <div class="tip">至今仍是在使用的寺廟，要遮肩、遮膝；門票約 40 泰銖。</div>
+        <h4>由來</h4><p>14 世紀建立的寺院。中央大佛塔一般認為是納黎萱大帝擊敗緬甸軍後所建，用來紀念勝利。佛塔四周一整排披著黃袍的坐佛是這裡最經典的畫面，另有一尊臥佛。</p><h4>必看重點</h4><ul class="see"><li>中央大佛塔：可以爬上階梯，從上面看整座寺院</li><li>圍著佛塔、披著黃袍的一整排坐佛</li><li>戶外的臥佛</li><li>至今仍有僧侶住在這裡的寺院</li></ul><h4>怎麼玩</h4><div class="tip">至今仍是在使用的寺廟，要遮肩、遮膝；門票約 40 泰銖。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Wat+Yai+Chai+Mongkhon">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Wat+Yai+Chai+Mongkhon">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://go.ayutthaya.go.th/?p=1875">大城府觀光網 ↗</a><a target="_blank" rel="noopener" href="https://www.renown-travel.com/historicalsites/ayutthaya/wat-yai-chai-mongkhon.html">Renown Travel ↗</a></div>
       </div>
     </article>
 
@@ -593,9 +680,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/26（六）14:00</div>
         <h3>Prasat Nakhon Luang<small>ปราสาทนครหลวง</small></h3>
-        <p>17 世紀由巴塞通王下令興建，是國王前往北邊佛足寺朝聖途中的行宮，建築參考了柬埔寨吳哥的風格。位在巴塞河畔，遊客比主島古蹟少很多。</p>
-        <div class="tip">在大城主島北方約 30 分車程，若午餐延誤可以先刪這站。</div>
+        <h4>由來</h4><p>1631 年巴塞通王下令興建，是國王前往北邊佛足寺朝聖途中歇腳的行宮。王室編年史記載國王派工匠去臨摹吳哥的建築；近年學者研究認為，它最像的其實是吳哥城裡的巴普昂寺（Baphuon）。位在巴塞河畔，遊客比主島古蹟少很多。</p><h4>必看重點</h4><ul class="see"><li>層層往上收的高棉式台基和迴廊</li><li>跟柴瓦塔那蘭寺同一位國王、同一時期，傍晚可以對照著看</li><li>巴塞河畔的安靜風景</li></ul><h4>怎麼玩</h4><div class="tip">免費參觀，約 06:00～18:00 開放。在大城主島北方約 30 分車程，若午餐延誤可以先刪這站。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Prasat+Nakhon+Luang">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Prasat+Nakhon+Luang">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://www.ayutthaya-history.com/Royal_Residences_PrasatNakhonLuang.html">Ayutthaya Historical Research ↗</a><a target="_blank" rel="noopener" href="https://bangkokpost.com/travel/2050779/a-giant-in-size-and-importance">Bangkok Post ↗</a><a target="_blank" rel="noopener" href="https://so04.tci-thaijo.org/index.php/NAJUA-Arch/article/view/150764">建築學術論文 ↗</a></div>
       </div>
     </article>
 
@@ -615,9 +702,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/26（六）16:15</div>
         <h3>柴瓦塔那蘭寺<small>Wat Chaiwatthanaram</small></h3>
-        <p>1630 年巴塞通王為紀念母親所建，中央高聳的高棉式主塔象徵宇宙中心的須彌山，四周環繞小塔。寺院面向昭披耶河，是大城看夕陽最有名的地方。</p>
-        <div class="tip">園區約 18:00 關門；日落約 17:50，之後到 Mayura's House 接著看夕陽。</div>
+        <h4>由來</h4><p>1630 年巴塞通王為紀念母親所建，中央高聳的高棉式主塔象徵宇宙中心的須彌山，四周環繞小塔。寺院面向昭披耶河，是大城看夕陽最有名的地方。</p><h4>必看重點</h4><ul class="see"><li>中央高棉式主塔（象徵須彌山）和四周的小塔</li><li>迴廊上一整排坐佛遺跡</li><li>面向昭披耶河，夕陽從塔後面落下</li></ul><h4>怎麼玩</h4><div class="tip">園區約 18:00 關門；日落約 17:50，之後到 Mayura's House 接著看夕陽。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Wat+Chaiwatthanaram+sunset">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Wat+Chaiwatthanaram">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Wat_Chaiwatthanaram">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://www.ayutthaya-history.com/Temples_Ruins_ChaiWatthanaram.html">Ayutthaya Historical Research ↗</a></div>
       </div>
     </article>
 
@@ -637,9 +724,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/27（日）10:00</div>
         <h3>瑪哈泰寺<small>Wat Mahathat・樹中佛頭</small></h3>
-        <p>建於 14 世紀，曾是大城最重要的寺院之一，1767 年遭緬甸軍焚毀。最出名的是被菩提樹根層層包住的佛頭，據說是佛像毀壞後落地，多年來被樹根慢慢抱起。</p>
-        <div class="tip">與佛頭合照時要蹲低，頭不能高過佛頭；早上 8 點開放，越早人越少。</div>
+        <h4>由來</h4><p>建於 14 世紀，曾是大城最重要的寺院之一，1767 年遭緬甸軍焚毀。最出名的是被菩提樹根層層包住的佛頭，據說是佛像毀壞後落地，多年來被樹根慢慢抱起。</p><h4>必看重點</h4><ul class="see"><li>被菩提樹根包住的佛頭</li><li>倒塌主塔留下的巨大地基</li><li>一排排沒有頭的佛像，見證 1767 年的戰火</li></ul><h4>怎麼玩</h4><div class="tip">與佛頭合照時要蹲低，頭不能高過佛頭；早上 8 點開放，越早人越少。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Wat+Mahathat+Ayutthaya+Buddha+head+tree">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Wat+Mahathat+Ayutthaya">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Wat_Mahathat_(Ayutthaya)">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://ayutthaya-history.com/Temples_Ruins_MahaThat.html">Ayutthaya Historical Research ↗</a></div>
       </div>
     </article>
 
@@ -658,9 +745,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/27（日）10:45</div>
         <h3>Wat Ratchaburana<small>วัดราชบูรณะ</small></h3>
-        <p>1424 年由博隆摩拉嘉二世興建，地點是兩位兄長為爭王位決鬥而雙雙身亡的火化處。主塔的地下室曾出土大批黃金寶物，現在收藏在附近的昭善帕雅國家博物館。</p>
-        <div class="tip">就在瑪哈泰寺對面，步行 5 分。主塔可以爬上去，階梯陡，穿好走的鞋。</div>
+        <h4>由來</h4><p>1424 年由博隆摩拉嘉二世興建，地點是兩位兄長為爭王位決鬥而雙雙身亡的火化處。主塔的地下室曾出土大批黃金寶物，現在收藏在附近的昭善帕雅國家博物館。</p><h4>必看重點</h4><ul class="see"><li>保存得很完整的高棉式主塔</li><li>主塔地下室的古老壁畫</li><li>想看出土的黃金：昭善帕雅國家博物館的黃金寶物館展出 2,000 多件</li></ul><h4>怎麼玩</h4><div class="tip">就在瑪哈泰寺對面，步行 5 分。主塔可以爬上去，階梯陡，穿好走的鞋。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Wat+Ratchaburana+Ayutthaya">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Wat+Ratchaburana+Ayutthaya">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Wat_Ratchaburana,_Ayutthaya">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://bangkokpost.com/travel/2513256/treasures-of-the-past">Bangkok Post ↗</a></div>
       </div>
     </article>
   </div>
@@ -683,9 +770,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/25（五）15:30</div>
         <h3>Hua Takhe 老市場<small>ตลาดหัวตะเข้・拉卡邦</small></h3>
-        <p>位在機場西邊的運河旁，是保存下來的百年木造老街，兩側有咖啡店、藝術小店和在地小吃，步調很慢，很適合抵達日暖身。17:20 接著搭已預訂的貓咪划船。</p>
-        <div class="tip">店家傍晚陸續收攤，先逛市場再去划船。</div>
+        <h4>由來</h4><p>位在機場西邊、三條運河交會處的老社區，從前沒有馬路，大家靠船進出。保存下來的百年木造店屋，近年陸續改成咖啡店、藝廊和小店，步調很慢，很適合抵達日暖身。17:20 接著搭已預訂的貓咪划船。</p><h4>必看重點</h4><ul class="see"><li>老街入口的高橋，站上去看整條運河</li><li>Si Yaek Huatakhe：百年老屋改成的咖啡民宿（貓貓船在這裡報到）</li><li>兩層樓的木造店屋和偶爾經過的長尾船</li></ul><h4>怎麼玩</h4><div class="tip">店家傍晚陸續收攤，先逛市場再去划船。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Hua+Takhe+Old+Market">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hua+Takhe+Old+Market">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Hua_Takhe">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://www.bangkokpost.com/travel/1881955/sleepy-community-wakes-up">Bangkok Post ↗</a><a target="_blank" rel="noopener" href="https://sawasdee.thaiairways.com/hua-takhe/">泰航 Sawasdee ↗</a></div>
       </div>
     </article>
 
@@ -703,9 +790,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">備選・目前不在行程中</div>
         <h3>水門寺<small>Wat Paknam Phasi Charoen</small></h3>
-        <p>河西岸的大寺院，白色大佛塔的頂樓供著一座綠色玻璃小塔，天花板畫滿佛教宇宙觀的圖案，是近年曼谷最熱門的拍照點之一。寺外還有一尊巨大的金色坐佛。</p>
-        <div class="tip">玻璃塔在 5 樓；要遮肩、遮膝，進殿脫鞋。</div>
+        <h4>由來</h4><p>河西岸的大寺院，白色大佛塔的頂樓供著一座綠色玻璃小塔，天花板畫滿佛教宇宙觀的圖案，是近年曼谷最熱門的拍照點之一。寺外還有一尊巨大的金色坐佛。</p><h4>必看重點</h4><ul class="see"><li>5 樓的綠色玻璃佛塔和畫滿宇宙圖案的天花板</li><li>寺外巨大的金色坐佛</li></ul><h4>怎麼玩</h4><div class="tip">玻璃塔在 5 樓；要遮肩、遮膝，進殿脫鞋。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Wat+Paknam+glass+stupa">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Wat+Paknam+Bhasicharoen">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Wat_Paknam_Bhasicharoen">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://www.bangkokpost.com/life/travel/2122375/a-place-of-temples-and-kings">Bangkok Post ↗</a></div>
       </div>
     </article>
 
@@ -725,9 +812,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">備選・目前不在行程中</div>
         <h3>安樂園<small>On Lok Yun・ออน ล๊อก หยุ่น</small></h3>
-        <p>1933 年開業的老派早餐店，店內陳設幾十年沒變。招牌是荷包蛋配香腸火腿的泰式西餐早餐，還有咖椰吐司和熱奶茶，搭配免費續杯的茉莉花茶。</p>
-        <div class="tip">每天 06:00～14:30；離 MRT Sam Yot 站很近，早到不用排隊。</div>
+        <h4>由來</h4><p>1933 年開業的老派早餐店，店內陳設幾十年沒變。招牌是荷包蛋配香腸火腿的泰式西餐早餐，還有咖椰吐司和熱奶茶，搭配免費續杯的茉莉花茶。</p><h4>必看重點</h4><ul class="see"><li>荷包蛋配香腸火腿的泰式西餐早餐</li><li>咖椰吐司和熱奶茶</li></ul><h4>怎麼玩</h4><div class="tip">每天 06:00～14:30；離 MRT Sam Yot 站很近，早到不用排隊。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=On+Lok+Yun+Bangkok">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=On+Lok+Yun+Bangkok">地圖 ↗</a></div>
+        <div class="src">備選景點，目前沒放資料來源。</div>
       </div>
     </article>
 
@@ -743,9 +830,31 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/28（一）下午</div>
         <h3>Song Wat 街區<small>ถนนทรงวาด</small></h3>
-        <p>中國城旁的老街，從前是河港貿易的倉庫與商行，近年老建築陸續改成咖啡廳、選物店和小展間，新舊並存，很適合慢慢散步。</p>
-        <div class="tip">店家約 10～11 點才開，週一不少店休息；照興趣選逛就好。</div>
+        <h4>由來</h4><p>1906 年三聘一帶大火後，拉瑪五世提議在河港旁開一條新路，就是崧越路。這裡從前是米和香料的倉庫與商行，貨櫃港出現後沒落；近年老建築陸續改成咖啡廳、選物店和小展間，新舊並存，很適合慢慢散步。</p><h4>必看重點</h4><ul class="see"><li>百年老店和新咖啡廳比鄰的街景</li><li>Song Wat Lane：舊倉庫巷子裡的小店和咖啡</li><li>街頭藝術：比利時藝術家 ROA 畫的大象</li><li>全長約 1.2 公里，慢慢逛要好幾個小時</li></ul><h4>怎麼玩</h4><div class="tip">我們在 Ratchawong 碼頭下船，從北往南逛向 Talat Noi。店家約 10～11 點才開，週一不少店休息；照興趣選逛就好。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Song+Wat+Road+Bangkok">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Song+Wat+Road+Bangkok">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Song_Wat">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://nationthailand.com/the-journey/cityscape/40039158">Nation Thailand ↗</a><a target="_blank" rel="noopener" href="https://bangkokpost.com/travel/1876714/a-lesser-known-side-of-chinatown">Bangkok Post ↗</a></div>
+      </div>
+    </article>
+
+    <article class="spot" id="spot-erawan">
+      <div class="pic"><svg class="ill" viewBox="0 0 320 170" role="img" aria-label="金色神壇與花環插圖">
+        <rect width="320" height="170" fill="var(--i-sky)"/>
+        <g fill="var(--i-stone)" opacity=".5"><rect x="0" y="20" width="60" height="150"/><rect x="250" y="10" width="70" height="160"/></g>
+        <rect x="110" y="120" width="100" height="40" fill="var(--i-cream)"/>
+        <rect x="128" y="64" width="64" height="58" fill="var(--i-gold)"/>
+        <path d="M120 64L160 20L200 64Z" fill="var(--i-gold)"/>
+        <rect x="156" y="8" width="8" height="16" fill="var(--i-gold)"/>
+        <rect x="146" y="80" width="28" height="40" fill="var(--i-dark)" opacity=".4"/>
+        <g fill="var(--i-sun)"><circle cx="160" cy="92" r="9"/></g>
+        <g fill="none" stroke-width="5"><path d="M86 120Q96 150 106 120" stroke="var(--i-sun)"/><path d="M214 120Q224 150 234 120" stroke="var(--i-red)"/></g>
+        <g fill="var(--i-cream)"><circle cx="96" cy="143" r="4"/><circle cx="224" cy="143" r="4"/></g>
+      </svg></div>
+      <div class="body">
+        <div class="day">12/29（二）12:00–13:30</div>
+        <h3>眾神路口<small>四面佛・吉祥天女・象神・愛神｜Ratchaprasong</small></h3>
+        <h4>由來</h4><p>Ratchaprasong 路口一帶，幾乎每棟大樓前都有一座守護神壇。最有名的四面佛供奉印度教的梵天，1956 年跟著 Erawan 飯店一起興建：當年工程意外不斷，占星師建議建神壇化解，之後成為曼谷香火最旺的神壇。</p><h4>必看重點</h4><ul class="see"><li>吉祥天女（Lakshmi）：Gaysorn 4 樓露台，掌管財富與幸福</li><li>四面佛（Erawan）：Grand Hyatt Erawan 飯店前</li><li>象神（Ganesha）：CentralWorld 前廣場，掌管智慧與事業</li><li>愛神（Trimurti）：就在象神旁邊，求姻緣可以獻紅玫瑰</li></ul><h4>怎麼玩</h4><div class="tip">照行程順序走一圈約 1.5 小時。四面佛常見的還願方式是獻花串、木雕大象，或請壇邊的舞者跳舞答謝；花串在旁邊攤位買。</div>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Erawan+Shrine+Bangkok">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Erawan+Shrine">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Erawan_Shrine">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://bangkokpost.com/travel/2190079/the-gods-of-ratchaprasong">Bangkok Post ↗</a><a target="_blank" rel="noopener" href="https://www.timeout.com/bangkok/attractions/erawan-shrine">Time Out ↗</a></div>
       </div>
     </article>
   </div>
@@ -766,9 +875,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/30（三）10:30</div>
         <h3>拷龍穴<small>Tham Khao Luang・ถ้ำเขาหลวง</small></h3>
-        <p>佛丕府的大型鐘乳石洞，洞內供奉許多佛像。洞頂有天然開口，晴天時陽光從頂端灑下，形成一道道光束照在佛像上，是這天包車的重點。</p>
-        <div class="tip">上午到中午光束最漂亮；洞口有很多猴子，食物和塑膠袋收好。</div>
+        <h4>由來</h4><p>佛丕府的大型鐘乳石洞，洞內供奉一百多尊佛像，據說是拉瑪四世出家時很喜歡的地方。洞頂有天然開口，晴天時陽光從頂端灑下，形成一道道光束照在佛像上，是這天包車的重點。</p><h4>必看重點</h4><ul class="see"><li>洞頂天窗灑下的光束</li><li>洞裡成排的佛像和臥佛</li><li>鐘乳石與石筍</li></ul><h4>怎麼玩</h4><div class="tip">上午到中午光束最漂亮；平日 08:00～16:00、週末到 17:00。洞口猴子很多，食物和塑膠袋收好；是佛教聖地，肩膀和膝蓋要遮。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Tham+Khao+Luang+cave+Phetchaburi">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tham+Khao+Luang+Phetchaburi">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://www.lovethailand.org/travel/en/11-Phetchaburi/1167-Tham-Khao-Luang-Cave.html">LoveThailand ↗</a><a target="_blank" rel="noopener" href="https://www.lonelyplanet.com/pois/1243060">Lonely Planet ↗</a></div>
       </div>
     </article>
 
@@ -783,11 +892,11 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
         <g fill="var(--i-wood)"><circle cx="70" cy="146" r="6"/><ellipse cx="80" cy="152" rx="10" ry="7"/><path d="M88 152Q100 150 98 140" stroke="var(--i-wood)" stroke-width="3" fill="none"/></g>
       </svg></div>
       <div class="body">
-        <div class="day">12/30（三）15:30</div>
+        <div class="day">12/30（三）12:45–15:30</div>
         <h3>筷子山與山邊佛像<small>Khao Takiab・เขาตะเกียบ</small></h3>
-        <p>華欣海灘最南端的小山，山腰立著一尊面向大海的金色立佛，是華欣的地標。山上有寺廟，山腳一帶聚集了 Air Space、Skoop Beach Café 等海邊咖啡店。</p>
-        <div class="tip">猴子很多，別拿著食物走；日落約 18:00，可以把最靠海的一站排在傍晚。</div>
+        <h4>由來</h4><p>華欣海灘最南端的小山（筷子山），山腳海邊立著一尊約 20 公尺高、面向大海的金色立佛，是華欣的地標。山頂有寺廟，山腳一帶聚集了 Air Space、Skoop Beach Café 等海邊咖啡店。</p><h4>必看重點</h4><ul class="see"><li>面海的金色立佛</li><li>山頂 Wat Khao Lad 的觀景點，天氣好看得到七岩</li><li>華欣最漂亮的一段沙灘</li></ul><h4>怎麼玩</h4><div class="tip">猴子很多，別拿著食物走；想上山看風景可以叫車上去，不用爬很陡的階梯。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Khao+Takiab+standing+Buddha">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Khao+Takiab+Hua+Hin">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://www.lonelyplanet.com/thailand/hua-hin/attractions/khao-takiab/a/poi-sig/1583340/357806">Lonely Planet ↗</a><a target="_blank" rel="noopener" href="https://renown-travel.com/daytripshuahin/huahinmonkeymountain.html">Renown Travel ↗</a></div>
       </div>
     </article>
 
@@ -806,31 +915,28 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       <div class="body">
         <div class="day">12/31（四）10:30</div>
         <h3>華欣百年火車站<small>Hua Hin Railway Station</small></h3>
-        <p>泰國最漂亮的車站之一，紅白相間的木造建築很好認。月台旁的皇家候車亭原本建於拉瑪六世時期，後來遷到這裡，見證華欣作為王室避暑地的歷史。</p>
-        <div class="tip">包車版拿掉了這站；想去可插在寄放行李之後，拍照 20 分鐘就夠。</div>
+        <h4>由來</h4><p>泰國最漂亮的車站之一，紅白相間的木造建築很好認。月台旁的皇家候車亭原本建於拉瑪六世時期，後來遷到這裡，見證華欣作為王室避暑地的歷史。</p><h4>必看重點</h4><ul class="see"><li>紅白相間的木造站房</li><li>皇家候車亭（原本在佛統府的 Sanam Chandra 宮，後來搬來這裡）</li><li>對面展示的退役蒸汽火車頭</li></ul><h4>怎麼玩</h4><div class="tip">Day 7 退房、寄放行李後，10:30 來拍照，20～30 分鐘就夠。皇家候車亭一般只能從外面拍。</div>
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Hua+Hin+Railway+Station">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hua+Hin+Railway+Station">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Hua_Hin_railway_station">Wikipedia ↗</a><a target="_blank" rel="noopener" href="https://renown-travel.com/daytripshuahin/trainstation.html">Renown Travel ↗</a><a target="_blank" rel="noopener" href="https://www.lonelyplanet.com/points-of-interest/hua-hin-train-station/1243223">Lonely Planet ↗</a></div>
       </div>
     </article>
-
-    <article class="spot" id="spot-erawan">
-      <div class="pic"><svg class="ill" viewBox="0 0 320 170" role="img" aria-label="金色神壇與花環插圖">
+    <article class="spot" id="spot-palace">
+      <div class="pic"><svg class="ill" viewBox="0 0 320 170" role="img" aria-label="海邊高腳木造宮殿與長廊插圖">
         <rect width="320" height="170" fill="var(--i-sky)"/>
-        <g fill="var(--i-stone)" opacity=".5"><rect x="0" y="20" width="60" height="150"/><rect x="250" y="10" width="70" height="160"/></g>
-        <rect x="110" y="120" width="100" height="40" fill="var(--i-cream)"/>
-        <rect x="128" y="64" width="64" height="58" fill="var(--i-gold)"/>
-        <path d="M120 64L160 20L200 64Z" fill="var(--i-gold)"/>
-        <rect x="156" y="8" width="8" height="16" fill="var(--i-gold)"/>
-        <rect x="146" y="80" width="28" height="40" fill="var(--i-dark)" opacity=".4"/>
-        <g fill="var(--i-sun)"><circle cx="160" cy="92" r="9"/></g>
-        <g fill="none" stroke-width="5"><path d="M86 120Q96 150 106 120" stroke="var(--i-sun)"/><path d="M214 120Q224 150 234 120" stroke="var(--i-red)"/></g>
-        <g fill="var(--i-cream)"><circle cx="96" cy="143" r="4"/><circle cx="224" cy="143" r="4"/></g>
+        <circle cx="272" cy="36" r="17" fill="var(--i-sun)"/>
+        <rect y="122" width="320" height="48" fill="var(--i-water)"/>
+        <g fill="var(--i-wood)"><rect x="38" y="92" width="5" height="36"/><rect x="62" y="92" width="5" height="36"/><rect x="86" y="92" width="5" height="36"/><rect x="110" y="92" width="5" height="36"/><rect x="134" y="92" width="5" height="36"/><rect x="158" y="92" width="5" height="36"/><rect x="182" y="92" width="5" height="36"/><rect x="206" y="92" width="5" height="36"/><rect x="230" y="92" width="5" height="36"/><rect x="254" y="92" width="5" height="36"/><rect x="278" y="92" width="5" height="36"/></g>
+        <rect x="30" y="70" width="260" height="24" fill="var(--i-cream)"/>
+        <rect x="30" y="92" width="260" height="5" fill="var(--i-wood)"/>
+        <path d="M22 72L58 50L94 72Z M108 72L160 40L212 72Z M226 72L262 50L298 72Z" fill="var(--i-red)"/>
+        <g fill="var(--i-dark)" opacity=".55"><rect x="44" y="76" width="10" height="12"/><rect x="64" y="76" width="10" height="12"/><rect x="132" y="76" width="10" height="12"/><rect x="154" y="76" width="12" height="14"/><rect x="178" y="76" width="10" height="12"/><rect x="246" y="76" width="10" height="12"/><rect x="266" y="76" width="10" height="12"/></g>
       </svg></div>
       <div class="body">
-        <div class="day">12/29（二）11:45</div>
-        <h3>四面佛與吉祥天女<small>Erawan Shrine・Lakshmi Shrine</small></h3>
-        <p>四面佛供奉的是印度教的梵天，1956 年興建，起因是當年隔壁飯店工程意外不斷，建神壇祈求平安，之後成為曼谷香火最旺的神壇。吉祥天女位在 Gaysorn 4 樓露台，掌管財富與幸福。</p>
-        <div class="tip">還願常見的方式是獻花串、木雕大象，或請壇邊的舞者跳舞答謝；花串在旁邊攤位買。</div>
-        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Erawan+Shrine+Bangkok">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Erawan+Shrine">地圖 ↗</a></div>
+        <div class="day">01/01（五）15:00</div>
+        <h3>愛與希望之宮<small>Mrigadayavan Palace・พระราชนิเวศน์มฤคทายวัน</small></h3>
+        <h4>由來</h4><p>1923 年拉瑪六世下令興建的海邊夏宮，位在華欣和七岩之間。整組建築架在成排的柱子上，用長長的有頂走廊串起來，讓海風穿過、通風涼爽；泰文名字的意思是「鹿園」，因為從前這一帶有很多鹿。</p><h4>必看重點</h4><ul class="see"><li>架在柱子上、用長廊串起來的木造宮殿</li><li>面海的寢宮和海邊步道</li><li>介紹考古和建造技術的展示館</li></ul><h4>怎麼玩</h4><div class="tip warn">開放日各家資料說法不一：多數寫週三休、08:30～16:30；華欣當地媒體寫只開週五至週日 09:00～16:00。1/1 是週五又是元旦，出發前一週再查一次；如果 16:00 就關門，15:00 到只剩一小時，可以考慮提早出發。王室場所要遮肩、遮膝，門口可以借或租紗籠。</div>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q=Mrigadayavan+Palace">看照片 ↗</a><a class="btn warm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mrigadayavan+Palace">地圖 ↗</a></div>
+        <div class="src">資料來源：<a target="_blank" rel="noopener" href="https://huahintoday.com/?p=76048">Hua Hin Today ↗</a><a target="_blank" rel="noopener" href="https://www.lonelyplanet.com/thailand/hua-hin/attractions/mrigadayavan-palace/a/poi-sig/497242/357806">Lonely Planet ↗</a><a target="_blank" rel="noopener" href="https://daytrip.com/discover/location/mrigadayavan-palace">Daytrip ↗</a></div>
       </div>
     </article>
   </div>
@@ -890,10 +996,10 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     leave:{time:"06:00",what:"從板橋出發，前往機場捷運 A8",extra:"07:25 要到桃園機場第二航廈"},
     slogan:"搭上貓貓船，一起探險去！",side:"Watsons、Let's Relax 按摩",sideT:"19:30",
     items:[
-     {t:"06:00",p:"板橋出發 → 機場捷運 A8",tr:"—",tip:"前一晚把護照、TDAC 截圖和行李準備好"},
-     {t:"07:07",e:"07:24",p:"機場捷運直達車 A8 → A13（機場第二航廈）",q:"Taoyuan Airport MRT Airport Terminal 2 Station",tr:"直達車約 17 分；前一班 06:52 → 07:09",tip:"兩班都來得及，搭 06:52 那班可以多一點緩衝"},
-     {t:"07:25",p:"桃園機場第二航廈・星宇航空 JX741 報到",q:"Taoyuan International Airport Terminal 2",tr:"—",tip:"起飛前 2 小時到；可以先線上報到，現場只托運行李",key:1},
-     {t:"09:25",e:"12:35",p:"JX741 TPE → BKK",q:"Suvarnabhumi Airport",tr:"飛行約 4 小時（泰國比台灣慢 1 小時）",key:1},
+     {t:"06:00",tz:8,p:"板橋出發 → 機場捷運 A8",tr:"—",tip:"前一晚把護照、TDAC 截圖和行李準備好"},
+     {t:"07:07",e:"07:24",tz:8,p:"機場捷運直達車 A8 → A13（機場第二航廈）",q:"Taoyuan Airport MRT Airport Terminal 2 Station",tr:"直達車約 17 分；前一班 06:52 → 07:09",tip:"兩班都來得及，搭 06:52 那班可以多一點緩衝"},
+     {t:"07:25",tz:8,p:"桃園機場第二航廈・星宇航空 JX741 報到",q:"Taoyuan International Airport Terminal 2",tr:"—",tip:"起飛前 2 小時到；可以先線上報到，現場只托運行李",key:1},
+     {t:"09:25",e:"12:35",tz:8,p:"JX741 TPE → BKK",q:"Suvarnabhumi Airport",tr:"飛行約 4 小時（泰國比台灣慢 1 小時）",key:1},
      {t:"12:35",p:"抵達 BKK：入境、領行李",q:"Suvarnabhumi Airport",tr:"預估約 60 分",tip:"TDAC 入境卡 QR code 先截圖；聖誕節週五人多"},
      {t:"13:35",p:"KBank 換匯 → Grab（1 樓 4 號出口）",q:"Suvarnabhumi Airport Grab pick up Level 1 Gate 4",tr:"Grab 到 GO Hotel 約 10～15 分",tip:"叫車時把上車點設在 1 樓 4 號門"},
      {t:"14:15",p:"GO Hotel 入住、放行李",q:"GO Hotel Bangkok Suvarnabhumi Airport",tr:"—",tip:"輕裝出門"},
@@ -1068,7 +1174,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"13:40",p:"Grab → 素萬那普機場",q:"Suvarnabhumi Airport",tr:"約 45～60 分",tip:"週日下午車多，13:40 一定要出發",warn:1,key:1},
      {t:"14:40",p:"素萬那普機場・星宇航空 JX746 報到",q:"Suvarnabhumi Airport",tr:"—",tip:"有退稅單的話先辦退稅再報到"},
      {t:"17:40",p:"JX746 BKK 起飛",tr:"返台",key:1},
-     {t:"22:30",p:"抵達桃園機場 TPE",q:"Taoyuan International Airport Terminal 1",tr:"—",tip:"十日泰國旅行・圓滿完成！"}
+     {t:"22:30",tz:8,p:"抵達桃園機場 TPE",q:"Taoyuan International Airport Terminal 1",tr:"—",tip:"十日泰國旅行・圓滿完成！"}
     ],
     notes:["行李寄在 Big C，買完東西、吃完午餐再回來拿，不用回飯店。","有退稅的店記得索取退稅單，在機場辦理。","目標 14:40 前抵達 BKK。"],
     hotel:null}
@@ -1076,7 +1182,15 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
 
   /* ---------- helpers ---------- */
   function parseDate(s){ var p=s.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
-  function today0(){ var n=new Date(); return new Date(n.getFullYear(),n.getMonth(),n.getDate()); }
+  /* Bangkok time (UTC+7). ?now=2026-12-27T14:05 overrides it for testing. */
+  function bkkNow(){
+    var q=/[?&]now=(\d{4})-(\d\d)-(\d\d)(?:T(\d\d):(\d\d))?/.exec(location.search);
+    if(q) return {y:+q[1],mo:+q[2]-1,d:+q[3],h:+(q[4]||9),mi:+(q[5]||0)};
+    var n=new Date(Date.now()+7*3600000);
+    return {y:n.getUTCFullYear(),mo:n.getUTCMonth(),d:n.getUTCDate(),h:n.getUTCHours(),mi:n.getUTCMinutes()};
+  }
+  function today0(){ var b=bkkNow(); return new Date(b.y,b.mo,b.d); }
+  var RM=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   function md(s){ var p=s.split("-"); return p[1]+"/"+p[2]; }
   function store(k,v){ try{ if(v===undefined) return localStorage.getItem(k); localStorage.setItem(k,v);}catch(e){ return null; } }
 
@@ -1182,7 +1296,8 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     "Hua Takhe Old Market":"spot-huatakhe","Wat Paknam Bhasicharoen":"spot-paknam",
     "On Lok Yun Bangkok":"spot-onlokyun","Song Wat Road Bangkok":"spot-songwat",
     "Tham Khao Luang Phetchaburi":"spot-khaoluang","Skoop Beach Cafe Hua Hin":"spot-khaotakiab",
-    "Erawan Shrine":"spot-erawan"
+    "Erawan Shrine":"spot-erawan","Lakshmi Shrine Gaysorn Village":"spot-erawan",
+    "Ganesha Shrine CentralWorld":"spot-erawan","Trimurti Shrine CentralWorld":"spot-erawan","Mrigadayavan Palace":"spot-palace"
   };
 
   /* ---------- day pages ---------- */
@@ -1436,10 +1551,10 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     }else{
       var el=mt.querySelector(".lmap");
       if(el&&el._lmap&&el._d){ var i=-1; el._d.p.forEach(function(p,j){ if(i<0&&(","+p[6]+",").indexOf(","+k+",")>=0) i=j; });
-        if(i>=0){ el._focus=i; el._lmap.flyTo([el._d.p[i][0],el._d.p[i][1]],16,{duration:.8}); } tgt=el; }
+        if(i>=0){ el._focus=i; if(RM) el._lmap.setView([el._d.p[i][0],el._d.p[i][1]],16,{animate:false}); else el._lmap.flyTo([el._d.p[i][0],el._d.p[i][1]],16,{duration:.8}); } tgt=el; }
       else tgt=mt;
     }
-    if(tgt){ var r=tgt.getBoundingClientRect(); if(r.top<60||r.bottom>window.innerHeight) tgt.scrollIntoView({behavior:"smooth",block:"center"}); }
+    if(tgt){ var r=tgt.getBoundingClientRect(); if(r.top<60||r.bottom>window.innerHeight) tgt.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"}); }
   });
   function setMapTab(t){
     MAPTAB=t;
@@ -1671,21 +1786,52 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店、Omo Maru（新開的民宿，Google 上查不到確切位置）不放進整天路線。</p></div>';
   }
 
+  var CATS=[["all","全部"],["spot","📸 景點"],["food","🍜 美食"],["shop","🛍️ 購物"],["move","🚕 交通"],["stay","🛏️ 住宿・休息"]];
+  function catOf(it){
+    var p=it.p||"";
+    if(/^前往|^Grab →|→ ?Grab|包車出發|JX\d|火車出發|巴士 →|巴士站|機場捷運|搭船前往|^抵達|^板橋|MuvMi/.test(p)) return "move";
+    if(/寺|古蹟|穴|Shrine|宮|Palace|Railway Station|貓貓船|天王|鱷魚頭|Song Wat|MITR|市集/.test(p)) return "spot";
+    if(/早餐|午餐|吃|麵|捲餅|蝦|咖啡|Cafe|Kafak|Jek Pia|甜點|Korea|Air Space|陶鍋|覓食/.test(p)) return "food";
+    if(/Big C|TOFU|CentralWorld|Terminal 21|Scholl|Market Village|SuperRich|市場|Siam/.test(p)) return "shop";
+    if(/入住|退房|行李|梳妝|梳洗|休息|重新出發|泳池玩耍|Z Wash|收拾/.test(p)) return "stay";
+    return "spot";
+  }
+  function trTag(tr){
+    tr=tr||""; if(!tr||tr==="—") return null;
+    if(/下船就到|過馬路/.test(tr)) return ["walk","🚶 步行"];
+    if(/快船|搭船|碼頭/.test(tr)) return ["boat","🚤 搭船"];
+    if(/飛行|返台/.test(tr)) return ["fly","✈️ 飛機"];
+    if(/火車/.test(tr)) return ["rail","🚆 火車"];
+    if(/巴士/.test(tr)) return ["bus","🚌 巴士"];
+    if(/BTS|MRT|直達車/.test(tr)) return ["metro","🚇 捷運"];
+    if(/車程|包車|放車上/.test(tr)) return ["van","🚐 包車"];
+    if(/Grab|計程車|嘟嘟車|MuvMi/.test(tr)) return ["car","🚕 叫車"];
+    if(/步行/.test(tr)) return ["walk","🚶 步行"];
+    if(/停留/.test(tr)) return ["stay","⏳ 停留"];
+    return null;
+  }
   function dayPage(d,i){
     var o=OOTD[i], n=i+1, isToday=parseDate(d.date).getTime()===t0.getTime(), seen={};
-    var li=d.items.map(function(it){
-      var cls=it.move?"move":(it.key?"key":"");
+    var cnt={};
+    var li=d.items.map(function(it,ii){
+      var cls=it.move?"move":(it.key?"key":""), cat=catOf(it), tg=trTag(it.tr);
+      cnt[cat]=(cnt[cat]||0)+1;
       var place=it.q?'<a target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">'+esc(it.p)+'</a>':esc(it.p);
       var ph=PHOTO[it.p], sp=(it.q&&SPOTQ[it.q]&&!seen[SPOTQ[it.q]])?SPOTQ[it.q]:null;
       if(sp) seen[sp]=1;
-      return '<li'+(cls?' class="'+cls+'"':'')+'><div class="tm">'+esc(it.t)+(it.e?'<small>– '+esc(it.e)+'</small>':'')+'</div>'+
-        '<div class="it"><div class="pl">'+place+'</div>'+
-        (it.tr?'<div class="tr">'+esc(it.tr)+'</div>':'')+
+      var trs=(it.tr&&it.tr!=="—")?esc(it.tr):"";
+      return '<li'+(cls?' class="'+cls+'"':'')+' data-i="'+ii+'" data-cat="'+cat+'"><div class="tm">'+esc(it.t)+(it.e?'<small>– '+esc(it.e)+'</small>':'')+(it.tz===8?'<small class="tz">台灣時間</small>':'')+'</div>'+
+        '<div class="it"><div class="pl">'+place+(it.key?'<span class="must">必去</span>':'')+'</div>'+
+        ((tg||trs)?'<div class="tr">'+(tg?'<span class="mode m-'+tg[0]+'">'+tg[1]+'</span>':'')+trs+'</div>':'')+
         (it.tip?'<div class="tip'+(it.warn?' warn':'')+'">'+(it.warn?'⚠ ':'')+esc(it.tip)+'</div>':'')+
         (ph?'<div class="photo">📸 '+esc(ph)+'</div>':'')+
-        (sp?'<a class="story" href="#'+sp+'">景點故事 →</a>':'')+
+        ((it.q||sp)?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+
+          (sp?'<a class="story" href="#'+sp+'">📖 景點故事 →</a>':'')+'</div>':'')+
         '</div></li>';
     }).join("");
+    var flt='<div class="tlf" role="group" aria-label="行程分類篩選">'+CATS.filter(function(c){return c[0]==="all"||cnt[c[0]];}).map(function(c){
+      return '<button type="button" data-f="'+c[0]+'" aria-pressed="'+(c[0]==="all")+'">'+c[1]+(c[0]!=="all"?' <small>'+cnt[c[0]]+'</small>':'')+'</button>';
+    }).join("")+'</div>';
     var ootd='<div class="ootd"><div class="oh"><span class="en" aria-hidden="true">OOTD</span><span class="olab">今日穿搭</span>'+
       '<span class="lucky"><i style="background:'+o.lucky[1]+'"></i>泰國幸運色・'+o.lucky[0]+'</span></div>'+
       '<div class="bg">'+esc(o.bg)+'</div>'+
@@ -1711,11 +1857,12 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       '<div class="chead"><span class="en" aria-hidden="true">DAY <span class="b">'+n+'</span></span><h2>'+esc(d.slogan||d.title)+'</h2>'+
       (d.slogan2?'<p class="slogan2">'+esc(d.slogan2)+'</p>':'')+
       '<p class="dmeta">'+d.date.replace(/-/g,"/")+'（'+d.w+'）・'+esc(CITY[d.city].name)+'・'+esc(d.title)+(isToday?'<span class="tdy">今天</span>':'')+'</p></div>'+
+      '<div class="nowcard" id="now-'+i+'" hidden></div>'+
       '<div class="dash"><div class="wx" id="wx-'+i+'">'+wxHTML(d,null)+'</div>'+
       '<div class="leave"><div class="lab">出門提醒</div><div class="time">'+esc(d.leave.time)+'</div>'+
       '<div class="what">'+esc(d.leave.what)+'</div>'+(d.leave.extra?'<div class="extra">'+esc(d.leave.extra)+'</div>':'')+'</div></div>'+
       ootd+
-      routeHTML(d)+'<h3 class="sub">今日行程</h3><div class="tlbox"><ol class="tl">'+li+'</ol></div>'+
+      routeHTML(d)+'<h3 class="sub">今日行程</h3>'+flt+'<div class="tlbox"><ol class="tl">'+li+'</ol></div>'+
       (d.side?'<div class="sideq"><div class="sqh"><span class="sqt">⭐ 支線任務</span>'+(d.sideT?'<span class="sqtime">'+esc(d.sideT)+' 之後</span>':'')+'</div><ul>'+d.side.split("、").map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>':'')+
       '<div class="notes"><h3>當天注意事項</h3><ul>'+d.notes.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>'+
       hotel+'</section>';
@@ -1957,6 +2104,106 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   });
   show(location.hash.slice(1),false);
 
+
+  /* ---------- now: what to do right now (Bangkok time) ---------- */
+  function pad2(n){ return (n<10?"0":"")+n; }
+  function toMin(s){ var p=s.split(":"); return (+p[0])*60+(+p[1]); }
+  function itMin(it){ return toMin(it.t)-(it.tz===8?60:0); }
+  function fmtDur(m){ return m>=60?Math.floor(m/60)+" 小時"+(m%60?" "+(m%60)+" 分":""):m+" 分"; }
+  function nowInfo(){
+    var b=bkkNow(), ds=b.y+"-"+pad2(b.mo+1)+"-"+pad2(b.d), di=-1;
+    DAYS.forEach(function(d,k){ if(d.date===ds) di=k; });
+    if(di<0) return {b:b,di:-1};
+    var nm=b.h*60+b.mi, its=DAYS[di].items, cur=-1;
+    its.forEach(function(it,k){ if(itMin(it)<=nm) cur=k; });
+    return {b:b,di:di,nm:nm,cur:cur,next:cur+1<its.length?cur+1:-1};
+  }
+  function nowCard(n,onToc){
+    var its=DAYS[n.di].items;
+    var h='<div class="nh"><span class="nt">⏰ 現在 '+pad2(n.b.h)+':'+pad2(n.b.mi)+'</span><small>曼谷時間・Day '+(n.di+1)+'・'+esc(DAYS[n.di].title)+'</small></div>';
+    if(n.cur>=0){ var c=its[n.cur]; h+='<div class="nrow cur"><span class="nl">進行中</span><b>'+esc(c.p)+'</b>'+(c.e?'<small>到 '+esc(c.e)+'</small>':'')+(c.tip?'<small>'+esc(c.tip)+'</small>':'')+'</div>'; }
+    if(n.next>=0){
+      var x=its[n.next], left=itMin(x)-n.nm;
+      h+='<div class="nrow nx"><span class="nl">'+(n.cur<0?'第一站':'下一站')+'</span><b>'+esc(x.p)+'</b>'+
+        '<small>'+esc(x.t)+(x.tz===8?'（台灣時間）':'')+'・還有 '+fmtDur(left)+'</small>'+
+        ((x.tr&&x.tr!=="—")?'<small>'+esc(x.tr)+'</small>':'')+'</div>';
+    } else h+='<div class="nrow done">這是今天最後一站，玩得開心、早點休息 🌙</div>';
+    h+='<div class="nact">'+(onToc?'<a class="btn solid" href="#day'+(n.di+1)+'">打開今天 Day '+(n.di+1)+' →</a>':'<button type="button" class="btn solid" data-jump="1">跳到進行中 ↓</button>')+
+      ((n.next>=0&&its[n.next].q)?'<a class="btn" target="_blank" rel="noopener" href="'+mapUrl(its[n.next].q)+'">下一站地圖 ↗</a>':'')+'</div>';
+    return h;
+  }
+  function prepState(){ try{ return JSON.parse(store("prep-v1")||"{}")||{}; }catch(e){ return {}; } }
+  function updateNow(){
+    var n=nowInfo(), toc=document.getElementById("nowToc");
+    document.querySelectorAll("ol.tl li.now,ol.tl li.next").forEach(function(li){ li.classList.remove("now","next"); });
+    document.querySelectorAll(".nowcard").forEach(function(c){ c.hidden=true; });
+    if(n.di<0){
+      var b=n.b, dd=Math.round((parseDate(DAYS[0].date)-new Date(b.y,b.mo,b.d))/86400000);
+      if(toc&&dd>0){
+        var st=prepState(), tot=document.querySelectorAll("#prep .step").length, done=0;
+        document.querySelectorAll("#prep .step").forEach(function(s){ if(st[s.getAttribute("data-s")]) done++; });
+        toc.innerHTML='<div class="nh"><span class="nt">🛂 出發前準備</span><small>已完成 '+done+' / '+tot+' 項</small></div>'+
+          '<div class="prog"><i style="width:'+(tot?Math.round(done/tot*100):0)+'%"></i></div>'+
+          '<div class="nrow done">'+(done>=tot?'都準備好了，出發吧！':(dd<=3?'TDAC 已經可以填了，記得用官網！':'簽證、TDAC 入境卡、要帶的文件，一步一步列好了。'))+'</div>'+
+          '<div class="nact"><a class="btn solid" href="#help">打開準備步驟 →</a></div>';
+        toc.hidden=false;
+      }
+      return;
+    }
+    var pg=document.getElementById("pg-day"+(n.di+1)), lis=pg?pg.querySelectorAll("ol.tl li"):[];
+    if(n.cur>=0&&lis[n.cur]) lis[n.cur].classList.add("now");
+    if(n.next>=0&&lis[n.next]) lis[n.next].classList.add("next");
+    var c=document.getElementById("now-"+n.di); if(c){ c.innerHTML=nowCard(n,false); c.hidden=false; }
+    if(toc){ toc.innerHTML=nowCard(n,true); toc.hidden=false; }
+  }
+  /* prep steps (help page) */
+  (function(){
+    var box=document.getElementById("prep"); if(!box) return;
+    function paint(){
+      var st=prepState(), steps=box.querySelectorAll(".step"), done=0;
+      steps.forEach(function(s){ var k=s.getAttribute("data-s"), on=!!st[k]; s.classList.toggle("done",on); s.querySelector("input").checked=on; if(on) done++; });
+      document.getElementById("prepBar").style.width=Math.round(done/steps.length*100)+"%";
+      document.getElementById("prepCount").textContent="已完成 "+done+" / "+steps.length+(done===steps.length?"・全部準備好了 🎉":"");
+    }
+    box.addEventListener("change",function(e){
+      var s=e.target.closest(".step"); if(!s) return;
+      var st=prepState(); st[s.getAttribute("data-s")]=e.target.checked?1:0; store("prep-v1",JSON.stringify(st)); paint(); updateNow();
+    });
+    paint();
+  })();
+  /* timeline filters + jump to "now" */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest(".tlf button");
+    if(b){
+      var bar=b.parentNode, f=b.getAttribute("data-f"), ol=bar.nextElementSibling.querySelector("ol.tl");
+      bar.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+      ol.querySelectorAll("li").forEach(function(li){ li.hidden=(f!=="all"&&li.getAttribute("data-cat")!==f); });
+      return;
+    }
+    var j=e.target.closest&&e.target.closest("[data-jump]");
+    if(j){
+      var pg=j.closest(".page"), li=pg&&(pg.querySelector("ol.tl li.now")||pg.querySelector("ol.tl li.next"));
+      if(li){ var bar2=pg.querySelector(".tlf button[data-f='all']"); if(bar2) bar2.click(); li.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"}); }
+    }
+  });
+  updateNow();
+  setInterval(updateNow,60000);
+  document.addEventListener("visibilitychange",function(){ if(!document.hidden) updateNow(); });
+  /* add to home screen (works on the GitHub Pages copy) */
+  (function(){
+    var h=location.hostname, ok=location.protocol==="https:"&&/github\.io$/.test(h);
+    var btn=document.getElementById("installBtn"), note=document.getElementById("appNote");
+    if(ok){
+      [["manifest","manifest.webmanifest"],["apple-touch-icon","icons/apple-touch-icon.png"]].forEach(function(x){
+        var l=document.createElement("link"); l.rel=x[0]; l.href=x[1]; document.head.appendChild(l); });
+      if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function(){});
+      if(note) note.textContent="照上面的步驟加到主畫面就好；之後從主畫面圖示打開，就像 App 一樣。";
+    }
+    var dp=null;
+    window.addEventListener("beforeinstallprompt",function(e){ e.preventDefault(); dp=e; if(btn) btn.hidden=false; });
+    if(btn) btn.addEventListener("click",function(){ if(!dp) return; dp.prompt(); dp=null; btn.hidden=true; });
+    if((window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone){ if(note) note.textContent="妳現在就是從主畫面打開的 👍"; }
+  })();
   /* countdown */
   (function(){
     var start=parseDate("2026-12-25"), end=parseDate("2027-01-03"), d=Math.round((start-t0)/86400000);
