@@ -982,7 +982,8 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
 (function(){
   "use strict";
   var MAP = "https://www.google.com/maps/search/?api=1&query=";
-  function mapUrl(q){ return MAP + encodeURIComponent(q); }
+  var MAPQ={"Omo Maru Hua Hin":"12.712122,99.963245"};
+  function mapUrl(q){ return MAP + encodeURIComponent(MAPQ[q]||q); }
   function gsearch(q){ return "https://www.google.com/search?q=" + encodeURIComponent(q); }
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
 
@@ -998,7 +999,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     kunst:{name:"Kunst Ayutthaya",q:"Kunst Ayutthaya",st:"已訂"},
     moment:{name:"The Moment Hotel",q:"The Moment Hotel Bangkok",st:"已訂"},
     kiang:{name:"Kiang Haad Beach Hua Hin Hotel",q:"Kiang Haad Beach Hua Hin Hotel",st:"已訂"},
-    omo:{name:"Omo Maru Hua Hin｜Tamago Villa",q:"Omo Maru Hua Hin",st:"已訂"},
+    omo:{name:"Omo Maru（七岩 Cha-am）｜Tamago Villa",q:"Omo Maru Hua Hin",st:"已訂・988/9 ถนนไทรย้อย ซอยชะอำ 51 ชะอำ"},
     vela:{name:"傑斯曼谷飯店 Jace Siam Hotel",q:"Jace Siam Hotel Bangkok",st:"已訂（入住 14:00、退房 12:00）"}
   };
 
@@ -1146,7 +1147,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
      {t:"10:30",p:"華欣火車站 Hua Hin Railway Station",q:"Hua Hin Railway Station",tr:"Grab 約 10 分",tip:"紅白木造車站和皇家候車亭，參觀、拍照約 30～45 分"},
      {t:"11:30",p:"Market Village：午餐 → 糧食補給",q:"Market Village Hua Hin",tr:"Grab 約 10 分",tip:"跨年零食飲料一次買齊；泰國賣酒有時段限制，以現場為準",key:1},
      {t:"13:00",p:"回 Kiang Haad 取行李",q:"Kiang Haad Beach Hua Hin Hotel",tr:"步行約 5 分（就在 Market Village 旁）"},
-     {t:"13:15",p:"Grab → Omo Maru",q:"Omo Maru Hua Hin",tr:"Grab"},
+     {t:"13:15",p:"Grab → Omo Maru",q:"Omo Maru Hua Hin",tr:"Grab 約 25～30 分",tip:"Omo Maru 在七岩 Cha-am，華欣市區往北約 16 公里；就在愛與希望之宮北邊"},
      {t:"14:00",p:"Omo Maru 入住、放行李",q:"Omo Maru Hua Hin",tr:"—",key:1},
      {t:"15:30",p:"黃色小屋 Tamago：泳池玩水",q:"Omo Maru Hua Hin",tr:"—"},
      {t:"17:30",p:"海邊散步",tr:"—",tip:"12/31 華欣日落約 18:05"}
@@ -1155,27 +1156,27 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     hotel:"omo"},
 
    {date:"2027-01-01",w:"五",title:"早安華欣・愛與希望 × 小陶鍋",city:"hh",
-    leave:{time:"14:20",what:"從 Omo Maru 出發去愛與希望之宮",extra:"宮殿 16:00 停止售票"},
+    leave:{time:"14:50",what:"從 Omo Maru 出發去愛與希望之宮（車程約 5 分）",extra:"宮殿 16:00 停止售票；想多逛可以提早出門"},
     slogan:"7th Anniversary",slogan2:"New Chapter Unlocked！",side:"華欣夜市、Chatsila Night Market、Patio Oldtown Market",sideT:"19:30",
     items:[
      {t:"11:00",p:"早餐・Omo Maru",q:"Omo Maru Hua Hin",tr:"—"},
      {t:"12:00",p:"梳妝打扮",tr:"—",tip:"下午去皇宮，要遮肩、過膝"},
      {t:"13:00",p:"美美拍拍照",q:"Omo Maru Hua Hin",tr:"—",tip:"新年第一組合照就在黃色小屋拍"},
-     {t:"15:00",fee:90,feeT:"฿90",p:"愛與希望之宮 Mrigadayavan Palace",q:"Mrigadayavan Palace",tr:"Grab 約 30～40 分（在七岩 Cha-am 方向）",tip:"約 08:30～16:30、16:00 停止售票，週三公休；遮肩過膝，現場可借衣服；建議帶護照",warn:1,key:1},
-     {t:"16:30",p:"小陶鍋吃起來：提早排隊",q:"Jek Pia Hua Hin",tr:"Grab 約 30 分"},
+     {t:"15:00",fee:90,feeT:"฿90",p:"愛與希望之宮 Mrigadayavan Palace",q:"Mrigadayavan Palace",tr:"Grab 約 5 分（在 Omo Maru 南邊約 1.6 公里）",tip:"約 08:30～16:30、16:00 停止售票，週三公休；遮肩過膝，現場可借衣服；建議帶護照",warn:1,key:1},
+     {t:"16:30",p:"小陶鍋吃起來：提早排隊",q:"Jek Pia Hua Hin",tr:"Grab 約 25～30 分（往南回華欣市區）"},
      {t:"17:00",p:"正盛 Jek Pia",q:"Jek Pia Hua Hin",tr:"—",tip:"晚餐約 17:00～19:30，打烊前 30 分最後點餐；元旦是否照常營業要先確認",warn:1,key:1},
      {t:"18:30",p:"甜點是另一個胃・Kafak Hua Hin",q:"Kafak Sangkhaya Hua Hin",tr:"步行或 Grab，依店家位置",tip:"營業時間出發前確認"}
     ],
-    notes:["愛與希望之宮 15:00 到、16:30 關門，只能看約 1 小時；想看久一點可以提早 30 分出門。","宮殿和 Jek Pia 都可能因元旦調整營業時間，出發前再確認。","Jek Pia 是 Hannah 想吃的餐廳，排隊人多，16:30 先去排。"],
+    notes:["愛與希望之宮離 Omo Maru 只要 5 分鐘車程；15:00 到、16:30 關門只能看約 1 小時，想看久一點可以 14:00 就出門。","宮殿和 Jek Pia 都可能因元旦調整營業時間，出發前再確認。","Jek Pia 是 Hannah 想吃的餐廳，排隊人多，16:30 先去排。"],
     hotel:"omo"},
 
    {date:"2027-01-02",w:"六",title:"華欣 → 曼谷（巴士）・Siam 夜晚",city:"bkk",
-    leave:{time:"12:15",what:"從 Omo Maru 出發去 Sombat Tour 巴士站",extra:"12:45 前報到，13:30 發車"},
+    leave:{time:"12:10",what:"從 Omo Maru 出發去 Sombat Tour 巴士站（Grab 約 25～30 分）",extra:"12:45 前報到，13:30 發車；Grab 提早 10 分鐘叫"},
     slogan:"巴士向東北，快樂再翻倍！",side:"Warrix Shop、FRANK.、Super Daddy、LOFT EYES、ASAPBKK、TRES.、Ari Football",sideT:"20:15",
     items:[
      {t:"09:30",p:"早餐・Omo Maru",q:"Omo Maru Hua Hin",tr:"—"},
      {t:"11:30",p:"收拾行李 → 退房",q:"Omo Maru Hua Hin",tr:"—",tip:"巴士上吃的零食飲料先準備好"},
-     {t:"12:45",p:"巴士站・Sombat Tour Hua Hin 報到",q:"Sombat Tour Hua Hin",tr:"Grab",tip:"12:45 前報到",warn:1,key:1},
+     {t:"12:45",p:"巴士站・Sombat Tour Hua Hin 報到",q:"Sombat Tour Hua Hin",tr:"Grab 約 25～30 分",tip:"12:45 前報到",warn:1,key:1},
      {t:"13:30",e:"17:50",p:"Sombat Tour 巴士 → 曼谷（車程約 4 小時 20 分）",tr:"巴士",tip:"元旦收假返程潮，可能會晚到；巴士冷氣強，外套放隨身包",key:1},
      {t:"17:50",p:"抵達 Southern 南部巴士站（Sai Tai Mai）／Chatuchak（Mo Chit 2）",q:"Southern Bus Terminal Sai Tai Mai Bangkok",tr:"—",tip:"在哪一站下車以車票為準"},
      {t:"18:00",p:"MuvMi／Grab → Jace Siam Hotel",q:"Jace Siam Hotel Bangkok",tr:"計程車約 30～45 分",tip:"帶著行李搭 Grab 比較方便"},
@@ -1345,7 +1346,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     "Big C Ratchadamri":"Big C","Platinum POP Bangkok":"TOFU","CentralWorld Bangkok":"CentralWorld"};
   /* Google 地圖路線用的地點名稱；null 代表 Google 找不到，路線跳過這一站 */
   /* 路線用：有座標就用座標（Google 一定找得到）；沒有就用唯一店名；null＝不放進路線 */
-  var RQ={"Z Wash laundry Thewet Bangkok":null,"Si Yaek Huatakhe Cafe & Guesthouse":null,"Omo Maru Hua Hin":null,
+  var RQ={"Z Wash laundry Thewet Bangkok":null,"Si Yaek Huatakhe Cafe & Guesthouse":null,"Omo Maru Hua Hin":"12.712122,99.963245",
     "Suvarnabhumi Airport":"13.6900,100.7501","Suvarnabhumi Airport Grab pick up Level 1 Gate 4":"13.6900,100.7501",
     "GO Hotel Bangkok Suvarnabhumi Airport":"GO Hotel Bangkok Suvarnabhumi Airport",
     "Hua Takhe Old Market":"13.7239,100.7883",
@@ -1420,7 +1421,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     "Scholl Shoes Terminal 21 Asok":[13.7377,100.5603],"Terminal 21 Asok":[13.7377,100.5603],"Pier 21 food court Terminal 21":[13.7377,100.5603],
     "Tham Khao Luang Phetchaburi":[13.1351,99.9329],"Air Space Hua Hin":[12.5330,99.9610,1],"Skoop Beach Cafe Hua Hin":[12.5245,99.9725,1],
     "Sombat Tour Hua Hin":[12.5505,99.9621],"Kiang Haad Beach Hua Hin Hotel":[12.5566,99.9613],"Chaplu Cafe Hua Hin":[12.5380,99.9690,1],
-    "Hua Hin Railway Station":[12.5674,99.9545],"Market Village Hua Hin":[12.5553,99.9607],"Mrigadayavan Palace":[12.6982,99.9632],
+    "Hua Hin Railway Station":[12.5674,99.9545],"Market Village Hua Hin":[12.5553,99.9607],"Mrigadayavan Palace":[12.6982,99.9632],"Omo Maru Hua Hin":[12.7121,99.9632],
     "Jek Pia Hua Hin":[12.5712,99.9585,1],"Kafak Sangkhaya Hua Hin":[12.5690,99.9570,1],
     "Southern Bus Terminal Sai Tai Mai Bangkok":[13.7804,100.4228],"Jace Siam Hotel Bangkok":[13.7466,100.5268],
     "Siam Square Bangkok":[13.7450,100.5340],"Big C Ratchadamri":[13.7476,100.5408],"Platinum POP Bangkok":[13.7503,100.5406],
@@ -1553,7 +1554,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     if(a.length<2) return "";
     return "https://maps.google.com/maps?saddr="+encodeURIComponent(a[0])+"&daddr="+a.slice(1).map(encodeURIComponent).join("+to:")+"&hl=zh-TW&output=embed";
   }
-  var GQ={"Ganesha Shrine CentralWorld":"Ganesha Shrine, CentralWorld, Bangkok","Trimurti Shrine CentralWorld":"Trimurti Shrine, CentralWorld, Bangkok","Platinum POP Bangkok":"The Platinum Fashion Mall","Scholl Shoes Terminal 21 Asok":"Terminal 21 Asok","Pier 21 food court Terminal 21":"Terminal 21 Asok","Song Wat Road Bangkok":"Song Wat Road, Bangkok","restaurants Song Wat Road Bangkok":"Song Wat Road, Bangkok"};
+  var GQ={"Omo Maru Hua Hin":"12.712122,99.963245","Ganesha Shrine CentralWorld":"Ganesha Shrine, CentralWorld, Bangkok","Trimurti Shrine CentralWorld":"Trimurti Shrine, CentralWorld, Bangkok","Platinum POP Bangkok":"The Platinum Fashion Mall","Scholl Shoes Terminal 21 Asok":"Terminal 21 Asok","Pier 21 food court Terminal 21":"Terminal 21 Asok","Song Wat Road Bangkok":"Song Wat Road, Bangkok","restaurants Song Wat Road Bangkok":"Song Wat Road, Bangkok"};
   document.addEventListener("click",function(ev){ var b=ev.target.closest&&ev.target.closest(".mtbar button"); if(b) setMapTab(b.getAttribute("data-t")); });
   document.addEventListener("click",function(ev){
     if(!ev.target.closest) return;
@@ -1804,7 +1805,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
       (function(){ var g=gEmbed(stops), m=mapSVG(stops); if(!g) return m;
         return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num">編號路線圖</button></div>'+
           '<div class="tgoogle"><div class="gsel"><span class="gselt"></span><button type="button" class="gback">↩ 回到整天路線</button></div><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe>'+
-          '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（Omo Maru、自助洗衣這類查不到的站不在內）。點下方的站名，地圖會跳到那一站並插上標記。看不到地圖的話請切到「編號路線圖」。</div></div>'+
+          '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（自助洗衣這類查不到的站不在內）。點下方的站名，地圖會跳到那一站並插上標記。看不到地圖的話請切到「編號路線圖」。</div></div>'+
           '<div class="tnum">'+m+'</div></div>'; })()+
       '<ol class="rt">'+li+'</ol>'+
       '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店、Omo Maru（新開的民宿，Google 上查不到確切位置）不放進整天路線。</p></div>';
@@ -1869,8 +1870,8 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
         '<h3><a target="_blank" rel="noopener" href="'+mapUrl(h.q)+'">'+esc(h.name)+' ↗</a></h3>'+
         '<div class="st">'+(h.todo?'<span class="tag todo">待訂</span> ':'')+'訂房狀態：'+esc(h.st)+'</div>'+
         '<div class="row">'+
-          '<a class="btn solid" target="_blank" rel="noopener" href="'+mapUrl("convenience store near "+h.q)+'">附近便利商店</a>'+
-          '<a class="btn" target="_blank" rel="noopener" href="'+mapUrl("supermarket near "+h.q)+'">附近超市</a>'+
+          '<a class="btn solid" target="_blank" rel="noopener" href="'+mapUrl("convenience store near "+(MAPQ[h.q]||h.q))+'">附近便利商店</a>'+
+          '<a class="btn" target="_blank" rel="noopener" href="'+mapUrl("supermarket near "+(MAPQ[h.q]||h.q))+'">附近超市</a>'+
           (h.todo?'<a class="btn warm" target="_blank" rel="noopener" href="'+gsearch(h.q+" 訂房")+'">搜尋訂房 ↗</a>':'')+
         '</div></div>';
     } else {
