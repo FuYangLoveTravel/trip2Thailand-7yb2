@@ -397,6 +397,12 @@ a.rs.on{outline:3px solid #F6C431;outline-offset:2px}
 .lpin .lcard b{display:block;font:800 13px/1.3 system-ui,sans-serif;color:#4A3A28}
 .lpin .lcard small{display:block;font:600 11px/1.3 system-ui,sans-serif;color:#8A7660}
 .lmodew{position:relative}.lmode{position:absolute;transform:translate(-50%,10px);background:#FFFDF7;border:1.5px solid #B07A45;border-radius:999px;padding:1px 8px;font:700 11px/16px system-ui,sans-serif;color:#6B5540;white-space:nowrap;pointer-events:none}
+.slogan2{margin:2px 0 0;font-weight:800;color:var(--brown);font-size:15px}
+.sideq{margin:14px 0;padding:14px 16px;border:2px dashed #E9B949;border-radius:16px;background:#FFF9E6}
+.sqh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.sqt{font-weight:900;color:#8A5A1E;font-size:16px}.sqtime{font-size:12px;font-weight:700;color:#8A7660;background:#fff;border-radius:999px;padding:2px 10px}
+.sideq ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.sideq li{background:#fff;border:1px solid #F0DFA8;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:700;color:#5A4632}
 .mleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted)}
 .mleg span{display:inline-flex;align-items:center;gap:5px}
 .lg{display:inline-block;width:22px;height:0;border-top:3px solid #B07A45}
@@ -868,9 +874,9 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
 
   var BOOK = [
     {id:"vela",t:"傑斯曼谷飯店 Jace Siam Hotel（01/02 一晚）",s:"已訂；BTS National Stadium 旁，01/03 退房後寄放行李請向櫃台確認",tag:"okay",btn:"飯店位置",url:mapUrl("Jace Siam Hotel Bangkok")},
-    {id:"ex76",t:"大城→曼谷火車（12/27，現場買票）",s:"不用事先訂：當天在大城車站買 13:08 的 72 號車（二等或三等），或 15:00 Bangkok Connex（฿50）",tag:"chk",doneTxt:"已確認"},
+    {id:"ex76",t:"大城→曼谷火車（12/27，現場買票）",s:"不用事先訂：當天在大城車站買 13:57 的 EX72（二等或三等），或 15:00 Bangkok Connex（฿50）",tag:"chk",doneTxt:"已確認"},
     {id:"sombat",t:"Sombat Tour 華欣→曼谷（01/02 13:30，2 人）",s:"12:45 前報到；約 17:50 到南部巴士站或 Mo Chit 2，以車票為準",tag:"todo",btn:"Sombat Tour 官網",url:"https://www.sombattour.com/"},
-    {id:"mitr",t:"MITR STREET 晚餐（12/27 17:30）",s:"待訂位",tag:"todo",btn:"查詢訂位",url:gsearch("MITR STREET Bangkok reservation")},
+    {id:"mitr",t:"MITR STREET 晚餐（12/27 17:00）",s:"17:00 訂位",tag:"todo",btn:"查詢訂位",url:gsearch("MITR STREET Bangkok reservation")},
     {id:"kpp",t:"Kung Phuean Praew 午餐（12/26 週六 12:30）",s:"週六中午人多，建議訂位",tag:"chk",btn:"查看店家",url:mapUrl("Kung Phuean Praew Ayutthaya")},
     {id:"car1",t:"包車 12/26（機場→大城）",s:"09:00 GO Hotel 出發，10 小時；超時費請向包車公司確認",tag:"okay"},
     {id:"car2",t:"包車 12/30（曼谷→華欣）",s:"08:00 The Moment 出發，10 小時，最後在 Chaplu 下車；行程順序已改，記得通知包車公司",tag:"okay"},
@@ -882,6 +888,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   var DAYS = [
    {date:"2026-12-25",w:"五",title:"出發・抵達曼谷",city:"bkkair",
     leave:{time:"06:00",what:"從板橋出發，前往機場捷運 A8",extra:"07:25 要到桃園機場第二航廈"},
+    slogan:"搭上貓貓船，一起探險去！",side:"Watsons、Let's Relax 按摩",sideT:"19:30",
     items:[
      {t:"06:00",p:"板橋出發 → 機場捷運 A8",tr:"—",tip:"前一晚把護照、TDAC 截圖和行李準備好"},
      {t:"07:07",e:"07:24",p:"機場捷運直達車 A8 → A13（機場第二航廈）",q:"Taoyuan Airport MRT Airport Terminal 2 Station",tr:"直達車約 17 分；前一班 06:52 → 07:09",tip:"兩班都來得及，搭 06:52 那班可以多一點緩衝"},
@@ -900,6 +907,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
 
    {date:"2026-12-26",w:"六",title:"曼谷 → 大城（包車）",city:"ayu",
     leave:{time:"09:00",what:"GO Hotel 退房，包車出發大城",extra:"08:00 開始收拾行李"},
+    slogan:"勇闖大城，上車續命！",side:"附近覓食、夜市走走",sideT:"19:30",
     items:[
      {t:"08:00",p:"收拾行李",tr:"—"},
      {t:"09:00",p:"GO Hotel 退房 → 包車出發",q:"GO Hotel Bangkok Suvarnabhumi Airport",tr:"行李直接放車上",key:1},
@@ -921,11 +929,12 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"18:35",p:"糖絲捲餅 Roti Sai Mai Abeedeen-Pranom Sangaroon",q:"Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya",tr:"停留約 20 分",tip:"米其林必比登推介，只收現金；19:00 打烊，常要排隊，到了先買",warn:1},
      {t:"19:00",p:"返回 Kunst Ayutthaya，包車結束",q:"Kunst Ayutthaya",tr:"包車共 10 小時",key:1}
     ],
-    notes:["想搶 72 號車的二等冷氣座，可以今天用 D-Ticket 再試一次；買不到也沒關係，明天到車站現場買。","糖絲捲餅是新加的一站，記得告訴包車公司；包車 09:00–19:00 剛好 10 小時，沒有緩衝。","糖絲捲餅 19:00 打烊、只收現金，晚到可能買不到，先準備好泰銖零錢。","彎腰市集只在週四至週日營業，12/26 週六有開。","寺廟參觀請穿遮肩、過膝的衣物。"],
+    notes:["想搶 EX72 的二等冷氣座，可以今天用 D-Ticket 再試一次；買不到也沒關係，明天到車站現場買。","糖絲捲餅是新加的一站，記得告訴包車公司；包車 09:00–19:00 剛好 10 小時，沒有緩衝。","糖絲捲餅 19:00 打烊、只收現金，晚到可能買不到，先準備好泰銖零錢。","彎腰市集只在週四至週日營業，12/26 週六有開。","寺廟參觀請穿遮肩、過膝的衣物。"],
     hotel:"kunst"},
 
    {date:"2026-12-27",w:"日",title:"古城最後巡禮 → 曼谷小約會",city:"ayu",
-    leave:{time:"09:30",what:"Kunst 退房、寄放行李，出門逛古城",extra:"12:30 回飯店取行李，12:45 去大城火車站現場買票"},
+    leave:{time:"09:30",what:"Kunst 退房、寄放行李，出門逛古城",extra:"12:30 回飯店取行李，12:45 到大城火車站買 13:57 的 EX72"},
+    slogan:"火車初體驗，浪漫不誤點！",side:"曼谷老城散步、夜騎 MuvMi",sideT:"19:00",
     items:[
      {t:"08:30",p:"早餐 → 整理行李",q:"Kunst Ayutthaya",tr:"—"},
      {t:"09:30",p:"Kunst 退房、寄放行李",q:"Kunst Ayutthaya",tr:"—",tip:"先跟飯店確認行李可以寄放到中午"},
@@ -934,19 +943,20 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"11:30",p:"船麵 Pa Lek Boat Noodle",q:"Pa Lek Boat Noodle Ayutthaya",tr:"嘟嘟車／Grab",tip:"一碗份量小，可以多點幾碗"},
      {t:"12:00",p:"糖絲捲餅 Roti Sai Mai Abeedeen-Pranom Sangaroon",q:"Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya",tr:"嘟嘟車／Grab",tip:"只收現金；可以外帶上火車"},
      {t:"12:30",p:"回 Kunst 取行李",q:"Kunst Ayutthaya",tr:"—"},
-     {t:"12:45",p:"前往大城火車站，窗口現場買票",q:"Ayutthaya Railway Station",tr:"嘟嘟車約 10～15 分",tip:"先問 13:08 的 72 號車：有二等冷氣座就買，沒有就買三等（約 ฿20，不劃位）",key:1},
-     {t:"13:08",e:"14:10",p:"72 號車 → Krung Thep Aphiwat 中央車站",q:"Ayutthaya Railway Station",tr:"火車約 1 小時",tip:"長途車跨年期間可能誤點；搭不到就改 15:00 Bangkok Connex（冷氣、฿50、不劃位，約 16:15 到）",warn:1},
-     {t:"14:30",p:"Grab → The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"約 25～35 分",tip:"帶著行李搭 Grab 比較方便"},
-     {t:"15:00",p:"The Moment Hotel 入住、放行李",q:"The Moment Hotel Bangkok",tr:"—",tip:"搭 15:00 Bangkok Connex 的話約 17:00 入住"},
-     {t:"15:15",p:"休息充電 → 梳妝打扮",tr:"—"},
-     {t:"16:50",p:"重新出發",tr:"—"},
-     {t:"17:30",p:"曼谷小約會・MITR STREET",q:"Mitr Street by Ruay Mitr Tha Tien",tr:"Grab／計程車約 15～20 分",tip:"在 Tha Tien 臥佛寺旁，營業 11:00～22:00；17:30 待訂位",warn:1,key:1}
+     {t:"12:45",p:"前往大城火車站，窗口現場買票",q:"Ayutthaya Railway Station",tr:"嘟嘟車約 10～15 分",tip:"窗口說要 13:57 的 EX72 到 Krung Thep Aphiwat；有二等冷氣座就買，沒有就買三等（約 ฿20，不劃位）",key:1},
+     {t:"13:57",e:"14:55",p:"EX72 火車出發 → 14:55 抵達 Krung Thep Aphiwat 曼谷中央車站",q:"Ayutthaya Railway Station",tr:"火車約 1 小時",tip:"跨年期間可能誤點；搭不到就改 15:00 Bangkok Connex（冷氣、฿50、不劃位，約 16:15 到）",warn:1},
+     {t:"15:15",p:"Grab → The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"約 25～35 分",tip:"帶著行李搭 Grab 比較方便"},
+     {t:"15:55",p:"The Moment Hotel 入住、放行李",q:"The Moment Hotel Bangkok",tr:"—",tip:"如果改搭 15:00 Bangkok Connex，約 17:00 才能入住"},
+     {t:"16:10",p:"休息充電 → 梳妝打扮",tr:"—"},
+     {t:"16:20",p:"重新出發",tr:"—"},
+     {t:"17:00",p:"曼谷小約會・MITR STREET",q:"Mitr Street by Ruay Mitr Tha Tien",tr:"Grab／計程車約 15～20 分",tip:"在 Tha Tien 臥佛寺旁，營業 11:00～22:00；17:00 訂位",key:1}
     ],
-    notes:["火車網路訂不到，改成當天在大城火車站窗口現場買：先 13:08 的 72 號車，買不到就搭 15:00 的 Bangkok Connex。","準備好泰銖現金買車票；三等車廂和 Bangkok Connex 都不劃位，行李放腳邊。","如果改搭 15:00 的車，MITR STREET 建議改到 18:00 以後。","糖絲捲餅只收現金，準備好泰銖零錢。","MITR STREET 17:30 記得訂位。"],
+    notes:["火車網路訂不到，改成當天在大城火車站窗口現場買：13:57 的 EX72，買不到就搭 15:00 的 Bangkok Connex。","準備好泰銖現金買車票；三等車廂和 Bangkok Connex 都不劃位，行李放腳邊。","如果改搭 15:00 的車，要跟 MITR STREET 說會晚到（17:00 訂位）。","糖絲捲餅只收現金，準備好泰銖零錢。"],
     hotel:"moment"},
 
    {date:"2026-12-28",w:"一",title:"早安曼谷・王朗市場 × 崧越路",city:"bkk",
     leave:{time:"12:00",what:"梳洗好出門，前往王朗市場",extra:"上午早餐、泳池玩耍"},
+    slogan:"曼谷逛不膩，彩蛋自己找！",side:"Song Wat 小店探索、咖啡甜點、自由覓食",sideT:"17:00",
     items:[
      {t:"09:30",p:"早餐・The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"—"},
      {t:"10:30",p:"泳池玩耍",q:"The Moment Hotel Bangkok",tr:"—",tip:"泳池開放 07:00～19:00"},
@@ -954,33 +964,33 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"13:00",p:"王朗市場 Wang Lang Market",q:"Wang Lang Market",tr:"在 Wang Lang 碼頭下船",tip:"午餐就在市場吃小吃；越晚攤位越少",key:1},
      {t:"15:00",p:"搭船前往 N5 Ratchawong 碼頭",q:"Ratchawong Pier",tr:"昭披耶河快船約 15～20 分",tip:"沿途會經過鄭王廟一帶"},
      {t:"16:00",p:"崧越路 Song Wat Road：逛逛、拍拍、買買、吃吃",q:"Song Wat Road Bangkok",tr:"Ratchawong 碼頭下船就到",tip:"週一不少小店公休，想去的店先查營業時間",warn:1,key:1},
-     {t:"晚餐",p:"Song Wat 一帶找晚餐",q:"restaurants Song Wat Road Bangkok",tr:"步行",tip:"週一部分路邊攤休息，找有店面的餐廳比較保險"},
-     {t:"回程",p:"回 The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"計程車／Grab 約 20～30 分",tip:"快船大約傍晚收班，晚上改搭計程車"}
     ],
     notes:["12/28 是週一：Song Wat 不少小店和部分路邊攤公休，出發前查一下想去的店。","上午玩水，出門前換好當天的穿搭。"],
     hotel:"moment"},
 
    {date:"2026-12-29",w:"二",title:"早安曼谷・眾神路口 × Asok",city:"bkk",
-    leave:{time:"11:15",what:"取回衣服後出門，搭計程車去四面佛",extra:"09:30 先把衣服送去 Z Wash"},
+    leave:{time:"11:15",what:"取回衣服後出門，搭計程車去 SuperRich 換錢",extra:"09:30 先把衣服送去 Z Wash"},
+    slogan:"誠心參拜，眾神加持",slogan2:"健康 +999・運氣 +999・財富 +999",side:"SW1 Market、按摩（Makkha Health & Spa）",sideT:"18:30",
     items:[
      {t:"09:30",p:"自助洗衣・Z Wash",q:"Z Wash laundry Thewet Bangkok",tr:"飯店附近",tip:"洗＋烘約 1～1.5 小時；備好零錢或手機 QR 付款",key:1},
      {t:"09:50",p:"早餐・The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"—"},
      {t:"10:30",p:"梳妝打扮",tr:"—",tip:"今天參拜，兩人都穿粉色"},
      {t:"11:00",p:"取回衣服・Z Wash",q:"Z Wash laundry Thewet Bangkok",tr:"—"},
-     {t:"11:45",p:"四面佛 Erawan Shrine",q:"Erawan Shrine",tr:"計程車約 25～30 分",tip:"花串、香燭在旁邊攤位買；人多時排隊參拜",key:1},
-     {t:"12:30",p:"吉祥天女 Lakshmi Shrine",q:"Lakshmi Shrine Gaysorn Village",tr:"步行 3 分",tip:"在 Gaysorn 4F 露台"},
-     {t:"13:15",p:"換錢・SuperRich",q:"SuperRich Exchange @Ratchadamri",tr:"步行",tip:"記得帶護照，換匯要用"},
-     {t:"14:00",p:"韓式午餐・Korea Town",q:"Sukhumvit Plaza Korea Town Bangkok",tr:"BTS Chit Lom → Asok（3 站）約 10 分",tip:"韓國城在 Sukhumvit Soi 12 的 Sukhumvit Plaza"},
+     {t:"11:45",p:"換錢・SuperRich",q:"SuperRich Exchange @Ratchadamri",tr:"計程車約 25～30 分",tip:"記得帶護照，換匯要用"},
+     {t:"12:00",p:"四大天王、吉祥天女・Lakshmi Shrine",q:"Lakshmi Shrine Gaysorn Village",tr:"步行約 5 分",tip:"吉祥天女在 Gaysorn 4F 露台"},
+     {t:"12:30",p:"四面佛・Erawan Shrine",q:"Erawan Shrine",tr:"步行約 3 分",tip:"花串、香燭在旁邊攤位買；人多時排隊參拜",key:1},
+     {t:"13:00",p:"象神・Ganesha Shrine",q:"Ganesha Shrine CentralWorld",tr:"步行約 5 分",tip:"在 CentralWorld 前廣場；供品可用香蕉、甜點、紅色或黃色花"},
+     {t:"13:30",p:"愛神・Trimurti Shrine",q:"Trimurti Shrine CentralWorld",tr:"步行 1 分",tip:"就在象神旁邊；求愛情可供紅玫瑰"},
+     {t:"14:30",p:"韓式午餐・Korea Town",q:"Sukhumvit Plaza Korea Town Bangkok",tr:"BTS Chit Lom → Asok（3 站）約 10 分",tip:"韓國城在 Sukhumvit Soi 12 的 Sukhumvit Plaza"},
      {t:"15:30",p:"KAO 代言的鞋鞋・Scholl Shoes",q:"Scholl Shoes Terminal 21 Asok",tr:"Asok 一帶步行",tip:"出發前查一下最近的門市"},
      {t:"16:30",p:"Terminal 21・Mines Jewelry、Sabina",q:"Terminal 21 Asok",tr:"步行",tip:"Mines Jewelry 在 3F Soi 2；商場約 10:00～22:00",key:1},
-     {t:"晚餐",p:"晚餐待選",q:"Pier 21 food court Terminal 21",tr:"—",tip:"Terminal 21 樓上的 Pier 21 美食街很方便"},
-     {t:"回程",p:"回 The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"計程車／Grab 約 30～40 分"}
     ],
-    notes:["參拜四面佛、吉祥天女要遮肩過膝，供品在現場攤位買就好。","粉色是週二的幸運色，剛好配合吉祥天女。","早上洗好前 4 天的衣服，後半段行程的內搭、褲子和外套可以重複穿。"],
+    notes:["眾神路口（四面佛、吉祥天女、象神、愛神）都在步行範圍內；參拜要遮肩過膝，供品在現場攤位買就好。","粉色是週二的幸運色，剛好配合吉祥天女。","早上洗好前 4 天的衣服，後半段行程的內搭、褲子和外套可以重複穿。"],
     hotel:"moment"},
 
    {date:"2026-12-30",w:"三",title:"今天要早起・曼谷 → 華欣（包車）",city:"hh",
     leave:{time:"08:00",what:"包車從 The Moment 出發華欣",extra:"06:30 收拾行李、退房；07:30 早餐"},
+    slogan:"早起上車，華欣我們來啦！",side:"Cicada Market、Tamarind Market（視營業情況）",sideT:"18:00",
     items:[
      {t:"06:30",p:"收拾行李 → 退房",q:"The Moment Hotel Bangkok",tr:"—"},
      {t:"07:30",p:"早餐・The Moment Hotel",q:"The Moment Hotel Bangkok",tr:"—",tip:"先確認早餐幾點開始，來不及可以請飯店準備外帶"},
@@ -992,14 +1002,14 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"14:30",e:"15:15",p:"海邊走走・Skoop Beach",q:"Skoop Beach Cafe Hua Hin",tr:"車程約 10～15 分"},
      {t:"15:30",e:"16:00",p:"巴士站・Sombat Tour Hua Hin 順路換票",q:"Sombat Tour Hua Hin",tr:"車程約 15 分",tip:"先確認售票處能換 01/02 的票；順便看清楚 01/02 上車的地方"},
      {t:"16:15",e:"17:00",p:"Kiang Haad Beach 入住、放行李",q:"Kiang Haad Beach Hua Hin Hotel",tr:"車程約 10～15 分",tip:"14:00 起可入住"},
-     {t:"17:15",p:"咖啡廳拍起來・Chaplu Cafe & Restaurant",q:"Chaplu Cafe Hua Hin",tr:"車程約 15 分",tip:"營業到 19:30；12/30 華欣日落約 18:04",key:1},
-     {t:"18:00",p:"包車結束",tr:"包車共 10 小時",tip:"看完夕陽再叫 Grab 回飯店或去夜市，約 15～20 分"}
+     {t:"17:15",p:"咖啡廳拍起來・Chaplu Cafe & Restaurant",q:"Chaplu Cafe Hua Hin",tr:"車程約 15 分",tip:"到這裡包車結束；營業到 19:30，12/30 華欣日落約 18:04，看完夕陽再叫 Grab",key:1}
     ],
     notes:["華欣由北往南是 Kiang Haad → Sombat 巴士站 → 筷子山（Air Space、Skoop、Chaplu）；只有最後去 Chaplu 那段要往回開約 15 分。","包車 18:00 結束、日落 18:04：請司機最後在 Chaplu 放你們下車，或包車加 1 小時。","行程順序和最後下車地點都變了，記得更新給包車公司。"],
     hotel:"kiang"},
 
    {date:"2026-12-31",w:"四",title:"華欣・即將開啟耍廢模式",city:"hh",
     leave:{time:"10:15",what:"Kiang Haad 退房、寄放行李，出門去華欣火車站",extra:"13:00 回飯店取行李，14:00 入住 Omo Maru"},
+    slogan:"Check-in: Omo Maru",slogan2:"Check-out: 2026！",side:"外送食物、外出覓食",sideT:"19:30",
     items:[
      {t:"09:00",p:"整理行李",q:"Kiang Haad Beach Hua Hin Hotel",tr:"—"},
      {t:"10:00",p:"Kiang Haad 退房、寄放行李",q:"Kiang Haad Beach Hua Hin Hotel",tr:"—",tip:"退房時請櫃台寄放到 13:00"},
@@ -1009,14 +1019,14 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"13:15",p:"Grab → Omo Maru",q:"Omo Maru Hua Hin",tr:"Grab"},
      {t:"14:00",p:"Omo Maru 入住、放行李",q:"Omo Maru Hua Hin",tr:"—",key:1},
      {t:"15:30",p:"黃色小屋 Tamago：泳池玩水",q:"Omo Maru Hua Hin",tr:"—"},
-     {t:"17:30",p:"海邊散步",tr:"—",tip:"12/31 華欣日落約 18:05"},
-     {t:"晚上",p:"Villa 跨年",tr:"—"}
+     {t:"17:30",p:"海邊散步",tr:"—",tip:"12/31 華欣日落約 18:05"}
     ],
     notes:["12/31 至 01/01 的重點是海邊放鬆，行程不排滿。","跨年零食飲料記得在 Market Village 先買好。"],
     hotel:"omo"},
 
    {date:"2027-01-01",w:"五",title:"早安華欣・愛與希望 × 小陶鍋",city:"hh",
     leave:{time:"14:20",what:"從 Omo Maru 出發去愛與希望之宮",extra:"宮殿 16:00 停止售票"},
+    slogan:"7th Anniversary",slogan2:"New Chapter Unlocked！",side:"華欣夜市、Chatsila Night Market、Patio Oldtown Market",sideT:"19:30",
     items:[
      {t:"11:00",p:"早餐・Omo Maru",q:"Omo Maru Hua Hin",tr:"—"},
      {t:"12:00",p:"梳妝打扮",tr:"—",tip:"下午去皇宮，要遮肩、過膝"},
@@ -1024,14 +1034,14 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"15:00",p:"愛與希望之宮 Mrigadayavan Palace",q:"Mrigadayavan Palace",tr:"Grab 約 30～40 分（在七岩 Cha-am 方向）",tip:"約 08:30～16:30、16:00 停止售票，週三公休；遮肩過膝，現場可借衣服；建議帶護照",warn:1,key:1},
      {t:"16:30",p:"小陶鍋吃起來：提早排隊",q:"Jek Pia Hua Hin",tr:"Grab 約 30 分"},
      {t:"17:00",p:"正盛 Jek Pia",q:"Jek Pia Hua Hin",tr:"—",tip:"晚餐約 17:00～19:30，打烊前 30 分最後點餐；元旦是否照常營業要先確認",warn:1,key:1},
-     {t:"18:30",p:"甜點是另一個胃・Kafak Hua Hin",q:"Kafak Sangkhaya Hua Hin",tr:"步行或 Grab，依店家位置",tip:"營業時間出發前確認"},
-     {t:"回程",p:"回 Omo Maru",q:"Omo Maru Hua Hin",tr:"Grab"}
+     {t:"18:30",p:"甜點是另一個胃・Kafak Hua Hin",q:"Kafak Sangkhaya Hua Hin",tr:"步行或 Grab，依店家位置",tip:"營業時間出發前確認"}
     ],
     notes:["愛與希望之宮 15:00 到、16:30 關門，只能看約 1 小時；想看久一點可以提早 30 分出門。","宮殿和 Jek Pia 都可能因元旦調整營業時間，出發前再確認。","Jek Pia 是 Hannah 想吃的餐廳，排隊人多，16:30 先去排。"],
     hotel:"omo"},
 
    {date:"2027-01-02",w:"六",title:"華欣 → 曼谷（巴士）・Siam 夜晚",city:"bkk",
     leave:{time:"12:15",what:"從 Omo Maru 出發去 Sombat Tour 巴士站",extra:"12:45 前報到，13:30 發車"},
+    slogan:"巴士向東北，快樂再翻倍！",side:"Warrix Shop、FRANK.、Super Daddy、LOFT EYES、ASAPBKK、TRES.、Ari Football",sideT:"20:15",
     items:[
      {t:"09:30",p:"早餐・Omo Maru",q:"Omo Maru Hua Hin",tr:"—"},
      {t:"11:30",p:"收拾行李 → 退房",q:"Omo Maru Hua Hin",tr:"—",tip:"巴士上吃的零食飲料先準備好"},
@@ -1048,6 +1058,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
 
    {date:"2027-01-03",w:"日",title:"最後衝刺・再見曼谷",city:"bkk",
     leave:{time:"09:45",what:"Jace Siam 退房，帶行李搭 Grab 去 Big C",extra:"13:40 一定要出發往機場"},
+    slogan:"行李裝得滿，回憶數不完！",side:"機場貴賓室、Magic Food Point 奇蹟美食街",
     items:[
      {t:"09:30",p:"整理行李 → 退房",q:"Jace Siam Hotel Bangkok",tr:"—",tip:"退房期限 12:00"},
      {t:"10:00",p:"Big C：寄放行李、買零食",q:"Big C Ratchadamri",tr:"帶行李搭 Grab 約 10～15 分",tip:"寄放處位置先問服務台；伴手禮、零食一次買齊",key:1},
@@ -1056,7 +1067,8 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
      {t:"13:30",p:"回 Big C 取行李",q:"Big C Ratchadamri",tr:"CentralWorld 對面，過馬路就到"},
      {t:"13:40",p:"Grab → 素萬那普機場",q:"Suvarnabhumi Airport",tr:"約 45～60 分",tip:"週日下午車多，13:40 一定要出發",warn:1,key:1},
      {t:"14:40",p:"素萬那普機場・星宇航空 JX746 報到",q:"Suvarnabhumi Airport",tr:"—",tip:"有退稅單的話先辦退稅再報到"},
-     {t:"17:40",e:"22:30",p:"JX746 BKK → TPE",tr:"返台",key:1}
+     {t:"17:40",p:"JX746 BKK 起飛",tr:"返台",key:1},
+     {t:"22:30",p:"抵達桃園機場 TPE",q:"Taoyuan International Airport Terminal 1",tr:"—",tip:"十日泰國旅行・圓滿完成！"}
     ],
     notes:["行李寄在 Big C，買完東西、吃完午餐再回來拿，不用回飯店。","有退稅的店記得索取退稅單，在機場辦理。","目標 14:40 前抵達 BKK。"],
     hotel:null}
@@ -1184,7 +1196,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     "Pa Lek Boat Noodle Ayutthaya":"Pa Lek 船麵","Ayutthaya Railway Station":"大城火車站","The Moment Hotel Bangkok":"The Moment",
     "Mitr Street by Ruay Mitr Tha Tien":"MITR STREET","Wang Lang Market":"王朗市場","Ratchawong Pier":"Ratchawong 碼頭","Song Wat Road Bangkok":"崧越路",
     "restaurants Song Wat Road Bangkok":"崧越路","Z Wash laundry Thewet Bangkok":"Z Wash","Erawan Shrine":"四面佛",
-    "Lakshmi Shrine Gaysorn Village":"吉祥天女","SuperRich Exchange @Ratchadamri":"SuperRich","Sukhumvit Plaza Korea Town Bangkok":"韓國城",
+    "Lakshmi Shrine Gaysorn Village":"吉祥天女","Ganesha Shrine CentralWorld":"象神","Trimurti Shrine CentralWorld":"愛神","SuperRich Exchange @Ratchadamri":"SuperRich","Sukhumvit Plaza Korea Town Bangkok":"韓國城",
     "Scholl Shoes Terminal 21 Asok":"Scholl","Terminal 21 Asok":"Terminal 21","Pier 21 food court Terminal 21":"Terminal 21",
     "Tham Khao Luang Phetchaburi":"拷龍穴","Air Space Hua Hin":"Air Space","Skoop Beach Cafe Hua Hin":"Skoop Beach",
     "Sombat Tour Hua Hin":"Sombat 巴士站","Kiang Haad Beach Hua Hin Hotel":"Kiang Haad","Chaplu Cafe Hua Hin":"Chaplu",
@@ -1217,7 +1229,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     "Ratchawong Pier":"13.7390,100.5030",
     "Song Wat Road Bangkok":"13.7395,100.5065","restaurants Song Wat Road Bangkok":"13.7395,100.5065",
     "Erawan Shrine":"13.7443,100.5404",
-    "Lakshmi Shrine Gaysorn Village":"13.7440,100.5427",
+    "Lakshmi Shrine Gaysorn Village":"13.7440,100.5427","Ganesha Shrine CentralWorld":"13.7468,100.5394","Trimurti Shrine CentralWorld":"13.7467,100.5397",
     "SuperRich Exchange @Ratchadamri":"13.7492,100.5405",
     "Sukhumvit Plaza Korea Town Bangkok":"13.7386,100.5566",
     "Scholl Shoes Terminal 21 Asok":"13.7377,100.5603","Terminal 21 Asok":"13.7377,100.5603","Pier 21 food court Terminal 21":"13.7377,100.5603",
@@ -1264,7 +1276,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     "Ayutthaya Railway Station":[14.3562,100.5835],"The Moment Hotel Bangkok":[13.7650,100.5060,1],
     "Z Wash laundry Thewet Bangkok":[13.7662,100.5048,1],"Mitr Street by Ruay Mitr Tha Tien":[13.7462,100.4918],
     "Wang Lang Market":[13.7563,100.4868],"Ratchawong Pier":[13.7390,100.5030],"Song Wat Road Bangkok":[13.7395,100.5065],
-    "restaurants Song Wat Road Bangkok":[13.7395,100.5065],"Erawan Shrine":[13.7443,100.5404],"Lakshmi Shrine Gaysorn Village":[13.7440,100.5427],
+    "restaurants Song Wat Road Bangkok":[13.7395,100.5065],"Erawan Shrine":[13.7443,100.5404],"Lakshmi Shrine Gaysorn Village":[13.7440,100.5427],"Ganesha Shrine CentralWorld":[13.7468,100.5392,1],"Trimurti Shrine CentralWorld":[13.7467,100.5398,1],
     "SuperRich Exchange @Ratchadamri":[13.7492,100.5405],"Sukhumvit Plaza Korea Town Bangkok":[13.7386,100.5566],
     "Scholl Shoes Terminal 21 Asok":[13.7377,100.5603],"Terminal 21 Asok":[13.7377,100.5603],"Pier 21 food court Terminal 21":[13.7377,100.5603],
     "Tham Khao Luang Phetchaburi":[13.1351,99.9329],"Air Space Hua Hin":[12.5330,99.9610,1],"Skoop Beach Cafe Hua Hin":[12.5245,99.9725,1],
@@ -1402,7 +1414,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
     if(a.length<2) return "";
     return "https://maps.google.com/maps?saddr="+encodeURIComponent(a[0])+"&daddr="+a.slice(1).map(encodeURIComponent).join("+to:")+"&hl=zh-TW&output=embed";
   }
-  var GQ={"Platinum POP Bangkok":"The Platinum Fashion Mall","Scholl Shoes Terminal 21 Asok":"Terminal 21 Asok","Pier 21 food court Terminal 21":"Terminal 21 Asok","Song Wat Road Bangkok":"Song Wat Road, Bangkok","restaurants Song Wat Road Bangkok":"Song Wat Road, Bangkok"};
+  var GQ={"Ganesha Shrine CentralWorld":"Ganesha Shrine, CentralWorld, Bangkok","Trimurti Shrine CentralWorld":"Trimurti Shrine, CentralWorld, Bangkok","Platinum POP Bangkok":"The Platinum Fashion Mall","Scholl Shoes Terminal 21 Asok":"Terminal 21 Asok","Pier 21 food court Terminal 21":"Terminal 21 Asok","Song Wat Road Bangkok":"Song Wat Road, Bangkok","restaurants Song Wat Road Bangkok":"Song Wat Road, Bangkok"};
   document.addEventListener("click",function(ev){ var b=ev.target.closest&&ev.target.closest(".mtbar button"); if(b) setMapTab(b.getAttribute("data-t")); });
   document.addEventListener("click",function(ev){
     if(!ev.target.closest) return;
@@ -1438,7 +1450,7 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
   /* ===== 插畫風路線圖 ===== */
   var ICONS=[
     [/機場|Airport/i,"✈️","機場"],[/火車站|Railway/i,"🚉","火車站"],[/巴士|Bus|Sombat/i,"🚌","巴士站"],[/碼頭|Pier/i,"⛴️","搭船"],
-    [/貓貓船/,"🛶","夕陽貓貓船"],[/洗衣|Wash/i,"🫧","自助洗衣"],[/四面佛|Erawan/i,"🙏","祈福"],[/吉祥天女|Lakshmi/i,"🌸","祈福・穿粉紅"],
+    [/貓貓船/,"🛶","夕陽貓貓船"],[/洗衣|Wash/i,"🫧","自助洗衣"],    [/象神|Ganesha/i,"🐘","祈福・事業"],[/愛神|Trimurti/i,"💞","祈福・愛情"],[/四面佛|Erawan/i,"🙏","祈福"],[/吉祥天女|Lakshmi/i,"🌸","祈福・穿粉紅"],
     [/SuperRich/i,"💱","換錢"],[/韓/,"🍲","韓式午餐"],[/Scholl/i,"👟","買鞋"],[/穴|Khao Luang/i,"⛰️","洞穴佛光"],[/宮|Palace/i,"🏛️","海邊宮殿"],
     [/古蹟|Prasat/i,"🏯","古蹟"],[/寺|Wat /i,"🛕","古寺巡禮"],[/捲餅|Roti/i,"🫓","糖絲捲餅"],[/船麵|Noodle/i,"🍜","船麵午餐"],[/蝦|Kung/i,"🦐","河蝦大餐"],
     [/Jek Pia/i,"🥘","小陶鍋"],[/Kafak/i,"🍮","甜點"],[/MITR/i,"🍷","晚餐約會"],[/崧越|Song Wat/i,"📸","老街散步"],[/王朗|Wang Lang/i,"🍢","市場小吃"],
@@ -1696,13 +1708,15 @@ footer.bf .en{font-size:22px;text-shadow:2px 2px 0 var(--blue)}
       hotel='<div class="hotel"><div class="lab">今晚</div><h3>搭機返台，平安回家</h3><div class="st">22:30 抵達桃園 TPE</div></div>';
     }
     return '<section class="page" id="pg-day'+n+'" data-view="day'+n+'" hidden>'+
-      '<div class="chead"><span class="en" aria-hidden="true">DAY <span class="b">'+n+'</span></span><h2>'+esc(d.title)+'</h2>'+
-      '<p class="dmeta">'+d.date.replace(/-/g,"/")+'（'+d.w+'）・'+esc(CITY[d.city].name)+(isToday?'<span class="tdy">今天</span>':'')+'</p></div>'+
+      '<div class="chead"><span class="en" aria-hidden="true">DAY <span class="b">'+n+'</span></span><h2>'+esc(d.slogan||d.title)+'</h2>'+
+      (d.slogan2?'<p class="slogan2">'+esc(d.slogan2)+'</p>':'')+
+      '<p class="dmeta">'+d.date.replace(/-/g,"/")+'（'+d.w+'）・'+esc(CITY[d.city].name)+'・'+esc(d.title)+(isToday?'<span class="tdy">今天</span>':'')+'</p></div>'+
       '<div class="dash"><div class="wx" id="wx-'+i+'">'+wxHTML(d,null)+'</div>'+
       '<div class="leave"><div class="lab">出門提醒</div><div class="time">'+esc(d.leave.time)+'</div>'+
       '<div class="what">'+esc(d.leave.what)+'</div>'+(d.leave.extra?'<div class="extra">'+esc(d.leave.extra)+'</div>':'')+'</div></div>'+
       ootd+
       routeHTML(d)+'<h3 class="sub">今日行程</h3><div class="tlbox"><ol class="tl">'+li+'</ol></div>'+
+      (d.side?'<div class="sideq"><div class="sqh"><span class="sqt">⭐ 支線任務</span>'+(d.sideT?'<span class="sqtime">'+esc(d.sideT)+' 之後</span>':'')+'</div><ul>'+d.side.split("、").map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>':'')+
       '<div class="notes"><h3>當天注意事項</h3><ul>'+d.notes.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>'+
       hotel+'</section>';
   }
