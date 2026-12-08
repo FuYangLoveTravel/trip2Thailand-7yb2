@@ -101,7 +101,7 @@ function startApp(D){
       var sub=g.map(function(i){return pts[i];}), map={}; g.forEach(function(i,j){map[i]=j;});
       var sseq=seq.filter(function(q){return q.i in map;}).map(function(q){return {i:map[q.i],mode:q.mode};});
       var allN=[]; sub.forEach(function(p){allN=allN.concat(p.nums);});
-      out+='<div class="mzoom">Zoom'+(res.groups.length>1?" "+"ABCDEF"[gi]:"")+' · stops '+numTxt(allN)+'</div>'+drawMap(sub,sseq,stops.length,false).svg;
+      out+='<div class="mzoom">放大圖'+(res.groups.length>1?" "+"ABCDEF"[gi]:"")+'｜第 '+numTxt(allN)+' 站</div>'+drawMap(sub,sseq,stops.length,false).svg;
     });
     var miss=[]; stops.forEach(function(st){ if(!LL[st.q]&&miss.indexOf(st.name)<0) miss.push(st.name); });
     var real={p:pts.map(function(p){ return [p.lat,p.lng,numTxt(p.nums),p.names.join("／"),p.nums.indexOf(1)>=0?1:(p.nums.indexOf(stops.length)>=0?2:0),p.ap?1:0,p.nums.join(","),p.ic,(p.times.length?p.times.join("・")+"｜":"")+p.cat]; }),
@@ -139,7 +139,7 @@ function startApp(D){
       n.members.forEach(function(i){ var p=pts0[i]; n.nums=n.nums.concat(p.nums); n.names=n.names.concat(p.names); if(p.ap) n.ap=true; });
       n.zoom=allowZoom&&n.members.length>1;
       if(n.zoom) groups.push(n.members);
-      n.label=n.zoom?(n.names.length<=2?n.names.join(" / "):n.names[0]+" +"+(n.names.length-1))+" (see zoom)":n.names.join(" / ");
+      n.label=n.zoom?(n.names.length<=2?n.names.join(" / "):n.names[0]+" 等 "+n.names.length+" 站")+"（看放大圖）":n.names.join(" / ");
       n.t=numTxt(n.nums); n.w=n.t.length>2?14+n.t.length*7.6:26;
     });
     var ni=P.map(function(_,i){return gmap[root(i)];});
@@ -176,7 +176,7 @@ function startApp(D){
     });
     var nice=[0.1,0.2,0.5,1,2,5,10,20,50,100], km=nice[0]; nice.forEach(function(v){ if(v*s<=150) km=v; });
     var bl=km*s, by=H-14;
-    o.push('<line x1="16" y1="'+by.toFixed(0)+'" x2="'+(16+bl).toFixed(1)+'" y2="'+by.toFixed(0)+'" class="mscale"/><text x="'+(20+bl).toFixed(1)+'" y="'+(by+4).toFixed(0)+'" class="msc">'+(km<1?Math.round(km*1000)+" m":km+" km")+'</text>');
+    o.push('<line x1="16" y1="'+by.toFixed(0)+'" x2="'+(16+bl).toFixed(1)+'" y2="'+by.toFixed(0)+'" class="mscale"/><text x="'+(20+bl).toFixed(1)+'" y="'+(by+4).toFixed(0)+'" class="msc">'+(km<1?Math.round(km*1000)+" 公尺":km+" 公里")+'</text>');
     o.push('<g class="mnorth"><path d="M'+(W-24)+' 14 l7 18 l-7 -5 l-7 5 z"/><text x="'+(W-24)+'" y="46">N</text></g>');
     return {groups:groups, svg:'<svg class="rmap" viewBox="0 0 '+W+' '+H.toFixed(0)+'" role="img" aria-label="路線地圖示意，數字是順序">'+
       '<defs><marker id="mh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" class="mhd"/></marker></defs>'+o.join("")+'</svg>'};
@@ -198,8 +198,8 @@ function startApp(D){
     NEBASE.place.forEach(function(p){
       L.marker([p[0],p[1]],{pane:"nelab",interactive:false,icon:L.divIcon({className:"neplace"+(p[4]<=1?" big":""),iconSize:[0,0],html:'<span>'+esc(p[2])+'</span>'})}).addTo(map);
     });
-    L.marker([13.72,100.49],{pane:"nelab",interactive:false,icon:L.divIcon({className:"neriver",iconSize:[0,0],html:"<span>Chao Phraya River</span>"})}).addTo(map);
-    L.marker([12.95,100.25],{pane:"nelab",interactive:false,icon:L.divIcon({className:"nesea",iconSize:[0,0],html:"<span>Gulf of Thailand</span>"})}).addTo(map);
+    L.marker([13.72,100.49],{pane:"nelab",interactive:false,icon:L.divIcon({className:"neriver",iconSize:[0,0],html:"<span>昭披耶河</span>"})}).addTo(map);
+    L.marker([12.95,100.25],{pane:"nelab",interactive:false,icon:L.divIcon({className:"nesea",iconSize:[0,0],html:"<span>泰國灣</span>"})}).addTo(map);
     map.setMinZoom(8); map.setMaxBounds(L.latLngBounds([11.9,99.0],[15.1,101.5]));
     map.attributionControl.addAttribution("底圖：Natural Earth（簡化）");
   }
@@ -246,15 +246,15 @@ function startApp(D){
 
   /* ===== 插畫風路線圖 ===== */
   var ICONS=[
-    [/機場|Airport/i,"✈️","Airport"],[/火車站|Railway/i,"🚉","Station"],[/巴士|Bus|Sombat/i,"🚌","Bus"],[/碼頭|Pier/i,"⛴️","Pier"],
-    [/貓貓船/,"🛶","Sunset boat"],[/洗衣|Wash/i,"🫧","Laundry"],    [/象神|Ganesha/i,"🐘","Wish · career"],[/愛神|Trimurti/i,"💞","Wish · love"],[/四面佛|Erawan/i,"🙏","Wish"],[/吉祥天女|Lakshmi/i,"🌸","Wish · wear pink"],
-    [/SuperRich/i,"💱","Money"],[/韓/,"🍲","Lunch"],[/Scholl/i,"👟","Shoes"],[/穴|Khao Luang/i,"⛰️","Cave"],[/宮|Palace/i,"🏛️","Palace"],
-    [/古蹟|Prasat/i,"🏯","Ruins"],[/寺|Wat /i,"🛕","Temple"],[/捲餅|Roti/i,"🫓","Snack"],[/船麵|Noodle/i,"🍜","Lunch"],[/蝦|Kung/i,"🦐","Lunch"],
-    [/Jek Pia/i,"🥘","Dinner"],[/Kafak/i,"🍮","Dessert"],[/MITR/i,"🍷","Dinner"],[/崧越|Song Wat/i,"📸","Walk"],[/王朗|Wang Lang/i,"🍢","Market"],
-    [/市集|市場|Market(?! Village)/i,"🧺","Market"],[/Mayura|Chaplu|Air Space|Skoop|Cafe|咖啡/i,"☕","Cafe"],
-    [/Hotel|Kunst|Moment|Jace|Kiang|Omo|GO /i,"🏨","Hotel"],
-    [/Big C|TOFU|CentralWorld|Terminal|Robinson|Market Village|Siam|商場/i,"🛍️","Shopping"]];
-  function iconOf(s){ var ts=[s.name,s.p,s.q]; for(var j=0;j<3;j++) for(var i=0;i<ICONS.length;i++) if(ICONS[i][0].test(ts[j]||"")) return ICONS[i]; return [null,"📍","Spot"]; }
+    [/機場|Airport/i,"✈️","機場"],[/火車站|Railway/i,"🚉","火車站"],[/巴士|Bus|Sombat/i,"🚌","巴士站"],[/碼頭|Pier/i,"⛴️","搭船"],
+    [/貓貓船/,"🛶","夕陽貓貓船"],[/洗衣|Wash/i,"🫧","自助洗衣"],    [/象神|Ganesha/i,"🐘","祈福・事業"],[/愛神|Trimurti/i,"💞","祈福・愛情"],[/四面佛|Erawan/i,"🙏","祈福"],[/吉祥天女|Lakshmi/i,"🌸","祈福・穿粉紅"],
+    [/SuperRich/i,"💱","換錢"],[/韓/,"🍲","韓式午餐"],[/Scholl/i,"👟","買鞋"],[/穴|Khao Luang/i,"⛰️","洞穴佛光"],[/宮|Palace/i,"🏛️","海邊宮殿"],
+    [/古蹟|Prasat/i,"🏯","古蹟"],[/寺|Wat /i,"🛕","古寺巡禮"],[/捲餅|Roti/i,"🫓","糖絲捲餅"],[/船麵|Noodle/i,"🍜","船麵午餐"],[/蝦|Kung/i,"🦐","河蝦大餐"],
+    [/Jek Pia/i,"🥘","小陶鍋"],[/Kafak/i,"🍮","甜點"],[/MITR/i,"🍷","晚餐約會"],[/崧越|Song Wat/i,"📸","老街散步"],[/王朗|Wang Lang/i,"🍢","市場小吃"],
+    [/市集|市場|Market(?! Village)/i,"🧺","逛市場"],[/Mayura|Chaplu|Air Space|Skoop|Cafe|咖啡/i,"☕","咖啡廳"],
+    [/Hotel|Kunst|Moment|Jace|Kiang|Omo|GO /i,"🏨","住宿"],
+    [/Big C|TOFU|CentralWorld|Terminal|Robinson|Market Village|Siam|商場/i,"🛍️","逛街"]];
+  function iconOf(s){ var ts=[s.name,s.p,s.q]; for(var j=0;j<3;j++) for(var i=0;i<ICONS.length;i++) if(ICONS[i][0].test(ts[j]||"")) return ICONS[i]; return [null,"📍","景點"]; }
   var MODEICON={car:"🚗",walk:"🚶",rail:"🚆",boat:"⛴️"};
   function tw(t,px){ var w=0; for(var i=0;i<t.length;i++) w+=t.charCodeAt(i)>255?px:px*0.56; return w; }
   function illusSVG(stops,d){
@@ -422,7 +422,7 @@ function startApp(D){
       map.on("zoomend moveend",declutter); setTimeout(declutter,50);
       var zb=w.querySelector(".lzb"), all=L.latLngBounds(ll);
       if(zb&&d.z&&d.z.length){
-        zb.innerHTML='<button type="button" data-g="-1">All</button>'+d.z.map(function(g,gi){ return '<button type="button" data-g="'+gi+'">Zoom '+esc(g[1])+'</button>'; }).join("");
+        zb.innerHTML='<button type="button" data-g="-1">看全部</button>'+d.z.map(function(g,gi){ return '<button type="button" data-g="'+gi+'">放大第 '+esc(g[1])+' 站</button>'; }).join("");
         zb.addEventListener("click",function(ev){ var b=ev.target.closest("button"); if(!b) return; var gi=+b.getAttribute("data-g");
           if(gi<0) map.fitBounds(all,{padding:[46,46],maxZoom:16});
           else map.fitBounds(L.latLngBounds(d.z[gi][0].map(function(i){return ll[i];})),{padding:[56,56],maxZoom:17}); });
