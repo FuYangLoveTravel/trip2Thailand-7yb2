@@ -626,12 +626,10 @@ ol.tl li.move .pl{font-size:14px;color:var(--muted)}
 .dash .ds{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
 .dash .ds a{color:var(--muted)}
 
-/* ===== 每日標題小動畫 ===== */
-.chead.scn{background:linear-gradient(180deg,var(--sky),var(--sky2))}
-.chead .scene{position:absolute;right:0;top:0;width:min(58%,360px);height:clamp(118px,16vw,150px);pointer-events:none;z-index:0}
-.chead .scene svg{width:100%;height:100%;display:block}
-.chead .scene{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
-.chead.scn>*:not(.scene){position:relative;z-index:1}
+/* ===== 每日標題小動畫（日系可愛風，放在文字下方，不會互相遮住） ===== */
+.chead.scn{background:linear-gradient(180deg,var(--sky),var(--sky2));padding-bottom:0}
+.chead .scene{position:relative;height:104px;margin:12px -22px 0;overflow:hidden}
+.chead .scene svg{width:100%;height:100%;display:block;overflow:visible}
 .scene g,.scene path,.scene circle{transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:no-preference){
   .chead.scn{animation:none}
@@ -653,17 +651,18 @@ ol.tl li.move .pl{font-size:14px;color:var(--muted)}
   .s-sway{animation:sSway 4s ease-in-out infinite;transform-origin:50% 100%}
   .s-burst{animation:sBurst 2.2s ease-out infinite}
   .s-heart{animation:sHeart 4s ease-in infinite}
+  .s-jump{animation:sJump 3s ease-in-out infinite}
   .d2{animation-delay:.8s}.d3{animation-delay:1.5s}
 }
-@keyframes sDrift{from{transform:translateX(-40px)}to{transform:translateX(220px)}}
-@keyframes sFly{from{transform:translate(-80px,10px)}to{transform:translate(260px,-6px)}}
-@keyframes sTake{0%{transform:translate(-60px,20px);opacity:0}15%{opacity:1}100%{transform:translate(180px,-70px);opacity:0}}
+@keyframes sDrift{from{transform:translateX(-60px)}to{transform:translateX(360px)}}
+@keyframes sFly{from{transform:translate(-320px,8px)}to{transform:translate(160px,-6px)}}
+@keyframes sTake{0%{transform:translate(-140px,20px);opacity:0}15%{opacity:1}100%{transform:translate(140px,-50px);opacity:0}}
 @keyframes sWave{from{transform:translateX(0)}to{transform:translateX(40px)}}
 @keyframes sBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3px) rotate(2deg)}}
 @keyframes sBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
 @keyframes sRoad{from{stroke-dashoffset:0}to{stroke-dashoffset:26}}
 @keyframes sScroll{from{transform:translateX(0)}to{transform:translateX(-100px)}}
-@keyframes sTrain{from{transform:translateX(-120px)}to{transform:translateX(280px)}}
+@keyframes sTrain{from{transform:translateX(-100px)}to{transform:translateX(400px)}}
 @keyframes sPuff{0%{transform:translateY(0) scale(.6);opacity:.9}100%{transform:translateY(-14px) scale(1.3);opacity:0}}
 @keyframes sPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 @keyframes sTwinkle{0%,100%{transform:scale(.6);opacity:.3}50%{transform:scale(1.1);opacity:1}}
@@ -671,4 +670,5 @@ ol.tl li.move .pl{font-size:14px;color:var(--muted)}
 @keyframes sRise{0%{transform:translateY(20px)}60%,100%{transform:translateY(-8px)}}
 @keyframes sSway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
 @keyframes sBurst{0%{transform:scale(.1);opacity:0}30%{opacity:1}100%{transform:scale(1.2);opacity:0}}
+@keyframes sJump{0%,60%,100%{transform:translateY(0) rotate(0)}75%{transform:translateY(-16px) rotate(-20deg)}}
 @keyframes sHeart{0%{transform:translateY(16px);opacity:0}25%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
