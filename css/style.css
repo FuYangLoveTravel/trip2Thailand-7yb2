@@ -672,3 +672,61 @@ ol.tl li.move .pl{font-size:14px;color:var(--muted)}
 @keyframes sBurst{0%{transform:scale(.1);opacity:0}30%{opacity:1}100%{transform:scale(1.2);opacity:0}}
 @keyframes sJump{0%,60%,100%{transform:translateY(0) rotate(0)}75%{transform:translateY(-16px) rotate(-20deg)}}
 @keyframes sHeart{0%{transform:translateY(16px);opacity:0}25%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
+
+/* =====================================================================
+   主題：日系可愛風（圓體字、粉彩、咖啡色細外框）
+   ===================================================================== */
+:root{
+  --paper:#FBF6EE; --ink:#5A4636; --muted:#8C7B6B; --line:#EADFCF;
+  --brown:#5A4636; --yellow:#FFE07A; --blue:#3E78B2; --sky:#CFE8F7; --sky2:#EEF7FC; --pink:#F7A8B8;
+  --saffron:#E58A3A; --saffron-soft:#FFEBD6; --teal-soft:#E4F0FA;
+  --k-pink:#F7A8B8; --k-mint:#BDE7D7; --k-butter:#FFE07A; --k-sky:#BFE0F2; --k-lav:#D9CCF2; --k-peach:#FFD3B6;
+  --f-en:"Zen Maru Gothic","Noto Sans TC",sans-serif;
+  --f-display:"Zen Maru Gothic","Noto Sans TC","PingFang TC",sans-serif;
+  --f-body:"Zen Maru Gothic","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"Zen Maru Gothic","Noto Sans TC",sans-serif;
+}
+body{font-variant-numeric:tabular-nums}
+.en{font-weight:900;color:var(--ink);text-shadow:none;letter-spacing:.03em}
+.en .b{color:var(--k-pink);text-shadow:none}
+/* 卡片：細外框取代陰影 */
+.spot,.mini .m,.ootd-intro div,.fit,.pgroup,.tbl,.ecard,.pager a,.tg,.bk,.tlbox,.routebox,.nowcard,.prep,.appcard,.privcard,.shopadd,.sicard,.dash,.dcline,.hotel,.notes,.sideq,.entry{
+  box-shadow:none!important;border:1.5px solid var(--ink)}
+.chead{border:1.5px solid var(--ink);background:linear-gradient(180deg,var(--sky),var(--sky2))!important;animation:none!important}
+.chead h2{background:#FFFFFF;color:var(--ink);border:1.5px solid var(--ink)}
+/* 按鈕 */
+.btn{border:1.5px solid var(--ink);color:var(--ink);background:#FFFFFF}
+.btn:hover{background:var(--k-sky)}
+.btn.solid{background:var(--k-sky);color:var(--ink)}
+.btn.solid:hover{background:#A9D5EE;filter:none}
+.btn.warm{border-color:var(--ink);color:var(--ink);background:#FFF6DA}
+.btn.warm:hover{background:var(--k-butter)}
+.tocbtn{background:var(--k-pink);color:var(--ink);border:1.5px solid var(--ink)}
+.tocbtn:hover{background:#F48FA8}
+.bar .nb{border-color:var(--ink)!important;color:var(--ink)!important}
+.dstrip a{border-color:var(--line)}
+.dstrip a.on{background:var(--k-butter);border-color:var(--ink);color:var(--ink)}
+.dstrip a.on b{color:var(--ink)}
+.dstrip a.today::after{background:var(--k-pink);border:1px solid var(--ink)}
+.mtbar button{border:1.5px solid var(--ink);color:var(--ink);font-weight:700}
+.mtabs[data-on=google] .mtbar button[data-t=google],.mtabs[data-on=num] .mtbar button[data-t=num]{background:var(--k-sky);color:var(--ink)}
+.mtbar .mtgo,.rh .mtgo{background:#FFF6DA;color:var(--ink);border:1.5px solid var(--ink)}
+.tlf button{border:1.5px solid var(--line)}
+.tlf button[aria-pressed="true"]{background:var(--k-butter);border-color:var(--ink);color:var(--ink)}
+.tlf button[aria-pressed="true"] small{color:var(--ink)}
+.dclab{color:#E07A95}
+.routebox .rh .en{font-size:22px}
+.ootd .oh .en{text-shadow:none}
+.it .mapb{border:1.5px solid var(--line);color:var(--ink)}
+.dash .leave{border-left-color:var(--line)}
+/* Day 標題：左邊文字、右邊圓形貼紙 */
+.chead.scn{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:16px 16px 14px 20px}
+.chead.scn .en{font-size:clamp(34px,8vw,52px)}
+.chead.scn h2{font-size:clamp(14px,3.6vw,18px);margin-top:8px;padding:2px 12px}
+.chead.scn .slogan2{margin-top:6px;font-size:13px}
+.chead.scn .dmeta{margin-top:6px;font-size:13px;color:var(--muted)}
+.chead .sticker{width:104px;height:104px;border-radius:50%;overflow:hidden;border:1.5px solid var(--ink);background:var(--sky2);flex:0 0 auto}
+.chead .sticker svg{width:100%;height:100%;display:block}
+@media (max-width:420px){.chead .sticker{width:88px;height:88px}}
+.en,.en .b{text-shadow:none!important}
+@media (prefers-reduced-motion:no-preference){.sticker .s-train,.sticker .s-takeoff{animation:sBob 2.6s ease-in-out infinite}}

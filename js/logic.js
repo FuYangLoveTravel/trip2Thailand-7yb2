@@ -51,7 +51,7 @@ window.TripLogic = (function(){
     if(/火車/.test(tr)) return ["rail","🚆"];
     if(/巴士/.test(tr)) return ["bus","🚌"];
     if(/BTS|MRT|直達車/.test(tr)) return ["metro","🚇"];
-    if(/車程|包車|放車上/.test(tr)) return ["van","🚐"];
+    if(/車程/.test(tr)) return ["van","🚐"];
     if(/Grab|計程車|嘟嘟車|MuvMi/.test(tr)) return ["car","🚕"];
     if(/步行/.test(tr)) return ["walk","🚶"];
     if(/停留/.test(tr)) return ["stay","⏳"];
