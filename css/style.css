@@ -534,3 +534,41 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
 
 .loaderr{max-width:640px;margin:24px auto;padding:12px 16px;border-radius:12px;background:#FDE2E2;color:#9B2C2C;font-weight:700}
 .loaderr[hidden]{display:none}
+
+/* ===== Day 頁改版：配色規劃 =====
+   必做 MUST-DO   芒果黃   #FFF2C7 / 字 #6E4A00
+   拍照 PHOTO     薰衣草   #EEE8FA / 字 #4A3A8A
+   小提醒 TIP     天空藍   #E4F0FA / 字 #1E4F86
+   注意 CAUTION   珊瑚紅   #FDE5E1 / 字 #9A2E2A
+   備案 PLAN B    薄荷綠   #E2F3EA / 字 #1D5C44
+   小標籤：必去＝櫻花粉、門票＝芒果黃、停留＝奶茶米；交通＝白底＋交通色邊框 */
+:root{--ib-must:#FFF2C7;--ib-must-t:#6E4A00;--ib-photo:#EEE8FA;--ib-photo-t:#4A3A8A;--ib-tip:#E4F0FA;--ib-tip-t:#1E4F86;
+  --ib-warn:#FDE5E1;--ib-warn-t:#9A2E2A;--ib-planb:#E2F3EA;--ib-planb-t:#1D5C44;--chip-must:#F9D7E2;--chip-must-t:#8A2A4E;
+  --chip-fee:#FFE9A6;--chip-fee-t:#6B4A00;--chip-stay:#EFE6D8;--chip-stay-t:#5B4A3A}
+.it .chips{display:flex;gap:5px;flex-wrap:wrap;margin:4px 0 2px}
+.it .chips span{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.it .chips .must{background:var(--chip-must);color:var(--chip-must-t);margin:0;vertical-align:0}
+.it .chips .feeb{background:var(--chip-fee);color:var(--chip-fee-t);margin:0;vertical-align:0}
+.it .chips .stay{background:var(--chip-stay);color:var(--chip-stay-t)}
+.it .ib{border-radius:10px;padding:6px 10px;margin-top:6px;font-size:13.5px;line-height:1.55}
+.it .ib b{display:block;font-size:11px;letter-spacing:.04em;margin-bottom:1px}
+.ib-must{background:var(--ib-must);color:var(--ib-must-t)}.ib-photo{background:var(--ib-photo);color:var(--ib-photo-t)}
+.ib-tip{background:var(--ib-tip);color:var(--ib-tip-t)}.ib-warn{background:var(--ib-warn);color:var(--ib-warn-t)}
+.ib-planb{background:var(--ib-planb);color:var(--ib-planb-t)}
+ol.tl li .leg{grid-column:1/-1;margin:-2px 0 4px 56px;position:relative;z-index:1}
+ol.tl li .leg span{display:inline-block;font-size:12px;color:var(--ink);background:#FFFFFF;border:1.5px solid var(--line);border-radius:999px;padding:1px 10px;max-width:100%}
+.leg.m-car span{border-color:#2F5DA8}.leg.m-walk span{border-color:#4E8A5E}.leg.m-rail span{border-color:#8A5A33}.leg.m-bus span{border-color:#B5664A}
+.leg.m-boat span{border-color:#2A7FA6}.leg.m-metro span{border-color:#6E54A8}.leg.m-fly span{border-color:#C8557A}.leg.m-van span{border-color:#C8701A}
+ol.tl li:has(.leg)::after{top:49px}
+.dstrip{border-top:1px dashed var(--line)}
+.dstrip[hidden]{display:none}
+.dstrip .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:6px;scrollbar-width:none;scroll-behavior:auto}
+.dstrip .wrap::-webkit-scrollbar{display:none}
+.dstrip a{flex:0 0 52px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:12px;background:#FFFFFF;border:1.5px solid var(--line);color:var(--muted);text-decoration:none;padding:3px 0;position:relative;line-height:1.1}
+.dstrip a span{font-size:9.5px;letter-spacing:.08em}
+.dstrip a b{font-size:17px;color:var(--ink)}
+.dstrip a small{font-size:9.5px;font-family:var(--f-mono)}
+.dstrip a.on{background:var(--brown);border-color:var(--brown);color:#FFE9A6}
+.dstrip a.on b{color:#FFFFFF}
+.dstrip a.today::after{content:"";position:absolute;top:4px;right:6px;width:6px;height:6px;border-radius:50%;background:var(--saffron)}
+@media (max-width:520px){ol.tl li .leg{margin-left:44px}}

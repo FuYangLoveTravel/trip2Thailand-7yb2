@@ -1,6 +1,6 @@
 /* 畫面層：把資料畫成頁面、處理點擊與翻頁。資料與規則分別來自 TripAPI、TripLogic。 */
 function startApp(D){
-  var L=TripLogic;
+  var TL=TripLogic;   /* 注意：L 是 Leaflet 地圖函式庫的名字，不能拿來用 */
   "use strict";
   var MAP = "https://www.google.com/maps/search/?api=1&query=";
   var MAPQ=D.places.mapQuery;
@@ -18,11 +18,11 @@ function startApp(D){
   var DAYS = D.trip.days;
 
   /* ---------- helpers ---------- */
-  var parseDate=L.parseDate;
-  var bkkNow=L.bkkNow;
-  var today0=L.today0;
+  var parseDate=TL.parseDate;
+  var bkkNow=TL.bkkNow;
+  var today0=TL.today0;
   var RM=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  var md=L.md;
+  var md=TL.md;
   var store=TripAPI.store;
 
   var OOTD=D.trip.dresscode;
@@ -63,21 +63,21 @@ function startApp(D){
 
   /* ---------- day pages ---------- */
   /* ---------- 今日路線 ---------- */
-  var RNAME=D.places.routeName;
+  var RNAME=D.places.routeName, ENAME=D.places.englishName||{};
   /* Google 地圖路線用的地點名稱；null 代表 Google 找不到，路線跳過這一站 */
   /* 路線用：有座標就用座標（Google 一定找得到）；沒有就用唯一店名；null＝不放進路線 */
   var RQ=D.places.routeQuery;
   function shortName(p){ return (p.split(/[：:]/)[0].replace(/（[^）]*）/g,"").trim())||p; }
   function modeOf(tr){
     tr=tr||"";
-    if(/快船|搭船/.test(tr)) return "搭船";
-    if(/火車/.test(tr)) return "火車";
-    if(/巴士/.test(tr)) return "巴士";
+    if(/快船|搭船/.test(tr)) return "Boat";
+    if(/火車/.test(tr)) return "Train";
+    if(/巴士/.test(tr)) return "Bus";
     if(/BTS/.test(tr)) return "BTS";
     if(/MRT/.test(tr)) return "MRT";
-    if(/車程|包車/.test(tr)) return "包車";
-    if(/Grab|計程車|嘟嘟車|MuvMi/.test(tr)) return "Grab／車";
-    if(/步行|過馬路|下船就到/.test(tr)) return "步行";
+    if(/車程|包車/.test(tr)) return "Van";
+    if(/Grab|計程車|嘟嘟車|MuvMi/.test(tr)) return "Grab";
+    if(/步行|過馬路|下船就到/.test(tr)) return "Walk";
     return "";
   }
 
@@ -101,16 +101,16 @@ function startApp(D){
       var sub=g.map(function(i){return pts[i];}), map={}; g.forEach(function(i,j){map[i]=j;});
       var sseq=seq.filter(function(q){return q.i in map;}).map(function(q){return {i:map[q.i],mode:q.mode};});
       var allN=[]; sub.forEach(function(p){allN=allN.concat(p.nums);});
-      out+='<div class="mzoom">放大圖'+(res.groups.length>1?" "+"ABCDEF"[gi]:"")+'｜第 '+numTxt(allN)+' 站</div>'+drawMap(sub,sseq,stops.length,false).svg;
+      out+='<div class="mzoom">Zoom'+(res.groups.length>1?" "+"ABCDEF"[gi]:"")+' · stops '+numTxt(allN)+'</div>'+drawMap(sub,sseq,stops.length,false).svg;
     });
     var miss=[]; stops.forEach(function(st){ if(!LL[st.q]&&miss.indexOf(st.name)<0) miss.push(st.name); });
     var real={p:pts.map(function(p){ return [p.lat,p.lng,numTxt(p.nums),p.names.join("／"),p.nums.indexOf(1)>=0?1:(p.nums.indexOf(stops.length)>=0?2:0),p.ap?1:0,p.nums.join(","),p.ic,(p.times.length?p.times.join("・")+"｜":"")+p.cat]; }),
       z:res.groups.map(function(g){ var n=[]; g.forEach(function(i){ n=n.concat(pts[i].nums); }); return [g,numTxt(n)]; }),
-      s:seq.map(function(q){ return [q.i,/船/.test(q.mode)?"boat":(/火車|巴士/.test(q.mode)?"rail":(/步行/.test(q.mode)&&!/車|Grab/.test(q.mode)?"walk":"car")),q.mode.replace(/約/g,"").replace(/／車/g,"").slice(0,10).replace(/[／＋]$/,"")]; })};
+      s:seq.map(function(q){ return [q.i,/Boat/.test(q.mode)?"boat":(/Train|Bus/.test(q.mode)?"rail":(/Walk/.test(q.mode)&&!/Van|Grab/.test(q.mode)?"walk":"car")),q.mode.replace(/約/g,"").replace(/／車/g,"").slice(0,10).replace(/[／＋]$/,"")]; })};
     return '<div class="rmapw" data-real="'+esc(JSON.stringify(real))+'"><div class="lmap"><div class="lload">真實地圖載入中…</div></div><div class="vnote">這是手冊內建的簡化地圖（海岸線、河流、主要公路、城市），城市裡的小路不會顯示；GitHub 網頁版會自動換成完整街道地圖。</div><div class="lzb"></div>'+
       '<div class="schem"><div class="mzoom fb">這裡無法載入真實地圖底圖（Claude 預覽會擋外部地圖圖片），先顯示方位示意圖；放到 GitHub 網頁上就會是真實地圖。</div>'+out+'</div>'+
-      '<div class="mleg"><span><i class="lg car"></i>車</span><span><i class="lg walk"></i>步行</span><span><i class="lg rail"></i>火車／巴士</span><span><i class="lg boat"></i>船</span><span><i class="lg ap"></i>虛線圈＝位置約略</span>'+
-      (miss.length?'<span>未標在圖上：'+esc(miss.join("、"))+'</span>':'')+'</div></div>';
+      '<div class="mleg"><span><i class="lg car"></i>Car</span><span><i class="lg walk"></i>Walk</span><span><i class="lg rail"></i>Train / Bus</span><span><i class="lg boat"></i>Boat</span><span><i class="lg ap"></i>Dashed = approx. location</span>'+
+      (miss.length?'<span>Not on map: '+esc(miss.join(", "))+'</span>':'')+'</div></div>';
   }
   function drawMap(pts0,seq0,total,allowZoom){
     var lat0=pts0.reduce(function(a,p){return a+p.lat;},0)/pts0.length, kx=111.32*Math.cos(lat0*Math.PI/180), ky=110.57;
@@ -139,7 +139,7 @@ function startApp(D){
       n.members.forEach(function(i){ var p=pts0[i]; n.nums=n.nums.concat(p.nums); n.names=n.names.concat(p.names); if(p.ap) n.ap=true; });
       n.zoom=allowZoom&&n.members.length>1;
       if(n.zoom) groups.push(n.members);
-      n.label=n.zoom?(n.names.length<=2?n.names.join("／"):n.names[0]+" 等 "+n.names.length+" 站")+"（看放大圖）":n.names.join("／");
+      n.label=n.zoom?(n.names.length<=2?n.names.join(" / "):n.names[0]+" +"+(n.names.length-1))+" (see zoom)":n.names.join(" / ");
       n.t=numTxt(n.nums); n.w=n.t.length>2?14+n.t.length*7.6:26;
     });
     var ni=P.map(function(_,i){return gmap[root(i)];});
@@ -154,7 +154,7 @@ function startApp(D){
       var ux=vx/L, uy=vy/L, ra=Math.min(A.w/2+5,L/3), rb=Math.min(B.w/2+8,L/3);
       var x1=A.x+ux*ra, y1=A.y+uy*ra, x2=B.x-ux*rb, y2=B.y-uy*rb;
       var bend=Math.min(L*0.12,26)*(1+0.6*(rep-1)), cx=(x1+x2)/2-uy*bend, cy=(y1+y2)/2+ux*bend;
-      var m=seq0[k].mode, cls=/船/.test(m)?"boat":(/火車|巴士/.test(m)?"rail":(/步行/.test(m)&&!/車|Grab/.test(m)?"walk":"car"));
+      var m=seq0[k].mode, cls=/Boat/.test(m)?"boat":(/Train|Bus/.test(m)?"rail":(/Walk/.test(m)&&!/Van|Grab/.test(m)?"walk":"car"));
       o.push('<path d="M'+x1.toFixed(1)+' '+y1.toFixed(1)+' Q'+cx.toFixed(1)+' '+cy.toFixed(1)+' '+x2.toFixed(1)+' '+y2.toFixed(1)+'" class="mline '+cls+'" marker-end="url(#mh)"/>');
     }
     var boxes=nodes.map(function(n){ return [n.x-n.w/2-2,n.y-15,n.x+n.w/2+2,n.y+15]; }), labels=[];
@@ -176,7 +176,7 @@ function startApp(D){
     });
     var nice=[0.1,0.2,0.5,1,2,5,10,20,50,100], km=nice[0]; nice.forEach(function(v){ if(v*s<=150) km=v; });
     var bl=km*s, by=H-14;
-    o.push('<line x1="16" y1="'+by.toFixed(0)+'" x2="'+(16+bl).toFixed(1)+'" y2="'+by.toFixed(0)+'" class="mscale"/><text x="'+(20+bl).toFixed(1)+'" y="'+(by+4).toFixed(0)+'" class="msc">'+(km<1?Math.round(km*1000)+" 公尺":km+" 公里")+'</text>');
+    o.push('<line x1="16" y1="'+by.toFixed(0)+'" x2="'+(16+bl).toFixed(1)+'" y2="'+by.toFixed(0)+'" class="mscale"/><text x="'+(20+bl).toFixed(1)+'" y="'+(by+4).toFixed(0)+'" class="msc">'+(km<1?Math.round(km*1000)+" m":km+" km")+'</text>');
     o.push('<g class="mnorth"><path d="M'+(W-24)+' 14 l7 18 l-7 -5 l-7 5 z"/><text x="'+(W-24)+'" y="46">N</text></g>');
     return {groups:groups, svg:'<svg class="rmap" viewBox="0 0 '+W+' '+H.toFixed(0)+'" role="img" aria-label="路線地圖示意，數字是順序">'+
       '<defs><marker id="mh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" class="mhd"/></marker></defs>'+o.join("")+'</svg>'};
@@ -198,8 +198,8 @@ function startApp(D){
     NEBASE.place.forEach(function(p){
       L.marker([p[0],p[1]],{pane:"nelab",interactive:false,icon:L.divIcon({className:"neplace"+(p[4]<=1?" big":""),iconSize:[0,0],html:'<span>'+esc(p[2])+'</span>'})}).addTo(map);
     });
-    L.marker([13.72,100.49],{pane:"nelab",interactive:false,icon:L.divIcon({className:"neriver",iconSize:[0,0],html:"<span>昭披耶河</span>"})}).addTo(map);
-    L.marker([12.95,100.25],{pane:"nelab",interactive:false,icon:L.divIcon({className:"nesea",iconSize:[0,0],html:"<span>泰國灣</span>"})}).addTo(map);
+    L.marker([13.72,100.49],{pane:"nelab",interactive:false,icon:L.divIcon({className:"neriver",iconSize:[0,0],html:"<span>Chao Phraya River</span>"})}).addTo(map);
+    L.marker([12.95,100.25],{pane:"nelab",interactive:false,icon:L.divIcon({className:"nesea",iconSize:[0,0],html:"<span>Gulf of Thailand</span>"})}).addTo(map);
     map.setMinZoom(8); map.setMaxBounds(L.latLngBounds([11.9,99.0],[15.1,101.5]));
     map.attributionControl.addAttribution("底圖：Natural Earth（簡化）");
   }
@@ -229,7 +229,7 @@ function startApp(D){
       var tg=mt.querySelector(".tgoogle"), fr=tg.querySelector("iframe.gframe");
       if(!fr.getAttribute("data-route")) fr.setAttribute("data-route",fr.src);
       fr.src="https://maps.google.com/maps?q="+encodeURIComponent(a.getAttribute("data-g"))+"&z=16&hl=zh-TW&output=embed";
-      tg.querySelector(".gselt").textContent="第 "+k+" 站："+name; tg.classList.add("sel"); tgt=fr;
+      tg.querySelector(".gselt").textContent="Stop "+k+" · "+name; tg.classList.add("sel"); tgt=fr;
     }else{
       var el=mt.querySelector(".lmap");
       if(el&&el._lmap&&el._d){ var i=-1; el._d.p.forEach(function(p,j){ if(i<0&&(","+p[6]+",").indexOf(","+k+",")>=0) i=j; });
@@ -246,15 +246,15 @@ function startApp(D){
 
   /* ===== 插畫風路線圖 ===== */
   var ICONS=[
-    [/機場|Airport/i,"✈️","機場"],[/火車站|Railway/i,"🚉","火車站"],[/巴士|Bus|Sombat/i,"🚌","巴士站"],[/碼頭|Pier/i,"⛴️","搭船"],
-    [/貓貓船/,"🛶","夕陽貓貓船"],[/洗衣|Wash/i,"🫧","自助洗衣"],    [/象神|Ganesha/i,"🐘","祈福・事業"],[/愛神|Trimurti/i,"💞","祈福・愛情"],[/四面佛|Erawan/i,"🙏","祈福"],[/吉祥天女|Lakshmi/i,"🌸","祈福・穿粉紅"],
-    [/SuperRich/i,"💱","換錢"],[/韓/,"🍲","韓式午餐"],[/Scholl/i,"👟","買鞋"],[/穴|Khao Luang/i,"⛰️","洞穴佛光"],[/宮|Palace/i,"🏛️","海邊宮殿"],
-    [/古蹟|Prasat/i,"🏯","古蹟"],[/寺|Wat /i,"🛕","古寺巡禮"],[/捲餅|Roti/i,"🫓","糖絲捲餅"],[/船麵|Noodle/i,"🍜","船麵午餐"],[/蝦|Kung/i,"🦐","河蝦大餐"],
-    [/Jek Pia/i,"🥘","小陶鍋"],[/Kafak/i,"🍮","甜點"],[/MITR/i,"🍷","晚餐約會"],[/崧越|Song Wat/i,"📸","老街散步"],[/王朗|Wang Lang/i,"🍢","市場小吃"],
-    [/市集|市場|Market(?! Village)/i,"🧺","逛市場"],[/Mayura|Chaplu|Air Space|Skoop|Cafe|咖啡/i,"☕","咖啡廳"],
-    [/Hotel|Kunst|Moment|Jace|Kiang|Omo|GO /i,"🏨","住宿"],
-    [/Big C|TOFU|CentralWorld|Terminal|Robinson|Market Village|Siam|商場/i,"🛍️","逛街"]];
-  function iconOf(s){ var ts=[s.name,s.p,s.q]; for(var j=0;j<3;j++) for(var i=0;i<ICONS.length;i++) if(ICONS[i][0].test(ts[j]||"")) return ICONS[i]; return [null,"📍","景點"]; }
+    [/機場|Airport/i,"✈️","Airport"],[/火車站|Railway/i,"🚉","Station"],[/巴士|Bus|Sombat/i,"🚌","Bus"],[/碼頭|Pier/i,"⛴️","Pier"],
+    [/貓貓船/,"🛶","Sunset boat"],[/洗衣|Wash/i,"🫧","Laundry"],    [/象神|Ganesha/i,"🐘","Wish · career"],[/愛神|Trimurti/i,"💞","Wish · love"],[/四面佛|Erawan/i,"🙏","Wish"],[/吉祥天女|Lakshmi/i,"🌸","Wish · wear pink"],
+    [/SuperRich/i,"💱","Money"],[/韓/,"🍲","Lunch"],[/Scholl/i,"👟","Shoes"],[/穴|Khao Luang/i,"⛰️","Cave"],[/宮|Palace/i,"🏛️","Palace"],
+    [/古蹟|Prasat/i,"🏯","Ruins"],[/寺|Wat /i,"🛕","Temple"],[/捲餅|Roti/i,"🫓","Snack"],[/船麵|Noodle/i,"🍜","Lunch"],[/蝦|Kung/i,"🦐","Lunch"],
+    [/Jek Pia/i,"🥘","Dinner"],[/Kafak/i,"🍮","Dessert"],[/MITR/i,"🍷","Dinner"],[/崧越|Song Wat/i,"📸","Walk"],[/王朗|Wang Lang/i,"🍢","Market"],
+    [/市集|市場|Market(?! Village)/i,"🧺","Market"],[/Mayura|Chaplu|Air Space|Skoop|Cafe|咖啡/i,"☕","Cafe"],
+    [/Hotel|Kunst|Moment|Jace|Kiang|Omo|GO /i,"🏨","Hotel"],
+    [/Big C|TOFU|CentralWorld|Terminal|Robinson|Market Village|Siam|商場/i,"🛍️","Shopping"]];
+  function iconOf(s){ var ts=[s.name,s.p,s.q]; for(var j=0;j<3;j++) for(var i=0;i<ICONS.length;i++) if(ICONS[i][0].test(ts[j]||"")) return ICONS[i]; return [null,"📍","Spot"]; }
   var MODEICON={car:"🚗",walk:"🚶",rail:"🚆",boat:"⛴️"};
   function tw(t,px){ var w=0; for(var i=0;i<t.length;i++) w+=t.charCodeAt(i)>255?px:px*0.56; return w; }
   function illusSVG(stops,d){
@@ -265,7 +265,7 @@ function startApp(D){
       nodes.forEach(function(n,i){ var dx=(n.lng-ll[1])*kx0, dy=(n.lat-ll[0])*110.57; if(hit<0&&n.name===s.name) hit=i; });
       if(hit<0){ hit=nodes.length; var ic=iconOf(s); nodes.push({lat:ll[0],lng:ll[1],nums:[],times:[],name:s.name,ic:ic[1],cat:ic[2]}); }
       var n=nodes[hit]; n.nums.push(k+1); if(s.t&&n.times.indexOf(s.t)<0) n.times.push(s.t);
-      var m=s.mode||"", cls=/船/.test(m)?"boat":(/火車|巴士/.test(m)?"rail":(/步行/.test(m)&&!/車|Grab/.test(m)?"walk":"car"));
+      var m=s.mode||"", cls=/Boat/.test(m)?"boat":(/Train|Bus/.test(m)?"rail":(/Walk/.test(m)&&!/Van|Grab/.test(m)?"walk":"car"));
       seq.push({i:hit,mode:m,cls:cls});
     });
     if(nodes.length<2) return "";
@@ -422,7 +422,7 @@ function startApp(D){
       map.on("zoomend moveend",declutter); setTimeout(declutter,50);
       var zb=w.querySelector(".lzb"), all=L.latLngBounds(ll);
       if(zb&&d.z&&d.z.length){
-        zb.innerHTML='<button type="button" data-g="-1">看全部</button>'+d.z.map(function(g,gi){ return '<button type="button" data-g="'+gi+'">放大第 '+esc(g[1])+' 站</button>'; }).join("");
+        zb.innerHTML='<button type="button" data-g="-1">All</button>'+d.z.map(function(g,gi){ return '<button type="button" data-g="'+gi+'">Zoom '+esc(g[1])+'</button>'; }).join("");
         zb.addEventListener("click",function(ev){ var b=ev.target.closest("button"); if(!b) return; var gi=+b.getAttribute("data-g");
           if(gi<0) map.fitBounds(all,{padding:[46,46],maxZoom:16});
           else map.fitBounds(L.latLngBounds(d.z[gi][0].map(function(i){return ll[i];})),{padding:[56,56],maxZoom:17}); });
@@ -436,9 +436,9 @@ function startApp(D){
       var m=modeOf(it.tr)||modeOf(it.p);
       if(it.move || !it.q){ if(m) pend=m; return; }
       if(/Taoyuan/.test(it.q)) return;
-      var name=RNAME[it.q]||shortName(it.p);
+      var name=ENAME[it.q]||RNAME[it.q]||shortName(it.p);
       if(name===last){ if(m) pend=m; return; }
-      var mode=pend&&m&&m!==pend?pend+"＋"+m:(pend||m);
+      var mode=pend&&m&&m!==pend?pend+" + "+m:(pend||m);
       stops.push({q:it.q,rq:(it.q in RQ)?RQ[it.q]:it.q,name:name,mode:mode,t:it.t,p:it.p||""}); last=name; pend="";
     });
     if(stops.length<2) return "";
@@ -454,23 +454,24 @@ function startApp(D){
       var cls=k===0?" first":(k===stops.length-1?" last":"");
       var pr=""; for(var j=k-1;j>=0;j--){ if(stops[j].rq){ pr=stops[j].rq; break; } }
       var leg=(k>0&&pr&&s.rq&&pr!==s.rq)?dirUrl(pr,s.rq):"";
-      return (k>0?'<li>'+(leg?'<a class="ra" target="_blank" rel="noopener" title="這一段的導航" href="'+leg+'">'+esc(s.mode||"下一站")+'</a>':'<span class="ra">'+esc(s.mode||"")+'</span>')+'</li>':'')+
+      return (k>0?'<li>'+(leg?'<a class="ra" target="_blank" rel="noopener" title="這一段的導航" href="'+leg+'">'+esc(s.mode||"Next")+'</a>':'<span class="ra">'+esc(s.mode||"")+'</span>')+'</li>':'')+
         '<li><a class="rs'+cls+'" data-k="'+(k+1)+'" data-g="'+esc(GQ[s.q]||(s.rq&&!/^-?\d+\.\d+,-?\d+\.\d+$/.test(s.rq)?s.rq:s.q))+'" target="_blank" rel="noopener" href="'+mapUrl(s.q)+'"><b>'+(k+1)+'</b><span>'+esc(s.name)+'</span></a></li>';
     }).join("");
     return '<div class="routebox"><div class="rh"><span class="en" aria-hidden="true">ROUTE</span><span class="ttl">今日路線</span>'+
-      '<a class="btn solid" target="_blank" rel="noopener" href="'+url+'">在 Google 地圖開啟今日路線 ↗</a></div>'+
+      '<a class="btn solid" target="_blank" rel="noopener" href="'+url+'">Open in Google Maps ↗</a></div>'+
       (function(){ var g=gEmbed(stops), m=mapSVG(stops); if(!g) return m;
-        return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num">編號路線圖</button></div>'+
-          '<div class="tgoogle"><div class="gsel"><span class="gselt"></span><button type="button" class="gback">↩ 回到整天路線</button></div><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe>'+
+        return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google Maps</button><button type="button" data-t="num">Route Map</button></div>'+
+          '<div class="tgoogle"><div class="gsel"><span class="gselt"></span><button type="button" class="gback">↩ All stops</button></div><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe>'+
           '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（自助洗衣這類查不到的站不在內）。點下方的站名，地圖會跳到那一站並插上標記。看不到地圖的話請切到「編號路線圖」。</div></div>'+
           '<div class="tnum">'+m+'</div></div>'; })()+
       '<ol class="rt">'+li+'</ol>'+
-      '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店、Omo Maru（新開的民宿，Google 上查不到確切位置）不放進整天路線。</p></div>';
+      '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店這類查不到的站不放進整天路線。</p></div>';
   }
 
+  function spotById(id){ var r=null; D.content.spots.forEach(function(g){ g.spots.forEach(function(c){ if("spot-"+c.id===id) r=c; }); }); return r; }
   var CATS=[["all","全部"],["spot","📸 景點"],["food","🍜 美食"],["shop","🛍️ 購物"],["move","🚕 交通"],["stay","🛏️ 住宿・休息"]];
-  var catOf=L.catOf;
-  var trTag=L.trTag;
+  var catOf=TL.catOf;
+  var trTag=TL.trTag;
   function dayPage(d,i){
     var o=OOTD[i], n=i+1, isToday=parseDate(d.date).getTime()===t0.getTime(), seen={};
     var cnt={};
@@ -481,13 +482,19 @@ function startApp(D){
       var ph=PHOTO[it.p], sp=(it.q&&SPOTQ[it.q]&&!seen[SPOTQ[it.q]])?SPOTQ[it.q]:null;
       if(sp) seen[sp]=1;
       var trs=(it.tr&&it.tr!=="—")?esc(it.tr):"";
-      return '<li'+(cls?' class="'+cls+'"':'')+' data-i="'+ii+'" data-cat="'+cat+'"><div class="tm">'+esc(it.t)+(it.e?'<small>– '+esc(it.e)+'</small>':'')+(it.tz===8?'<small class="tz">台灣時間</small>':'')+'</div>'+
-        '<div class="it"><div class="pl">'+place+(it.key?'<span class="must">必去</span>':'')+(it.fee?'<span class="feeb">🎟️ 門票 '+esc(it.feeT)+'</span>':'')+'</div>'+
-        ((tg||trs)?'<div class="tr">'+(tg?'<span class="mode m-'+tg[0]+'">'+tg[1]+'</span>':'')+trs+'</div>':'')+
-        (it.tip?'<div class="tip'+(it.warn?' warn':'')+'">'+(it.warn?'⚠ ':'')+esc(it.tip)+'</div>':'')+
-        (ph?'<div class="photo">📸 '+esc(ph)+'</div>':'')+
-        ((it.q||sp||L.isShopStop(it))?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+
-          (sp?'<a class="story" href="#'+sp+'">📖 景點故事 →</a>':'')+(L.isShopStop(it)?'<a class="story" href="#shop">🛒 採購清單 →</a>':'')+'</div>':'')+
+      var stay=TL.stayMin(d,ii), lsp=sp?spotById(sp):null;
+      var must=(it.key&&lsp&&lsp.see&&lsp.see.length)?lsp.see[0]:"";
+      return '<li'+(cls?' class="'+cls+'"':'')+' data-i="'+ii+'" data-cat="'+cat+'">'+
+        ((tg||trs)?'<div class="leg m-'+(tg?tg[0]:'none')+'"><span>'+(tg?tg[1]+' ':'')+(trs||'')+'</span></div>':'')+
+        '<div class="tm">'+esc(it.t)+(it.e?'<small>– '+esc(it.e)+'</small>':'')+(it.tz===8?'<small class="tz">台灣時間</small>':'')+'</div>'+
+        '<div class="it"><div class="pl">'+place+'</div>'+
+        ((it.key||it.fee||stay)?'<div class="chips">'+(it.key?'<span class="must">必去</span>':'')+(it.fee?'<span class="feeb">🎟️ '+esc(it.feeT)+'</span>':'')+(stay?'<span class="stay">⏳ '+TL.fmtStay(stay)+'</span>':'')+'</div>':'')+
+        (must?'<div class="ib ib-must"><b>⭐ 必做 MUST-DO</b>'+esc(must)+'</div>':'')+
+        (ph?'<div class="ib ib-photo"><b>📸 拍照 PHOTO TIPS</b>'+esc(ph)+'</div>':'')+
+        (it.tip?'<div class="ib '+(it.warn?'ib-warn"><b>⚠️ 注意 CAUTION</b>':'ib-tip"><b>💡 小提醒 TIP</b>')+esc(it.tip)+'</div>':'')+
+        (it.planB?'<div class="ib ib-planb"><b>☂️ 備案 PLAN B</b>'+esc(it.planB)+'</div>':'')+
+        ((it.q||sp||TL.isShopStop(it))?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+
+          (sp?'<a class="story" href="#'+sp+'">📖 景點故事 →</a>':'')+(TL.isShopStop(it)?'<a class="story" href="#shop">🛒 採購清單 →</a>':'')+'</div>':'')+
         '</div></li>';
     }).join("");
     var flt='<div class="tlf" role="group" aria-label="行程分類篩選">'+CATS.filter(function(c){return c[0]==="all"||cnt[c[0]];}).map(function(c){
@@ -496,7 +503,7 @@ function startApp(D){
     var ootd='<div class="ootd dcode"><div class="oh"><span class="en" aria-hidden="true">DRESS CODE</span><span class="olab">今日穿搭</span></div>'+
       '<div class="dcs">'+o.dc.map(function(c){return '<span class="sw"><i style="background:'+c[1]+'"></i>'+esc(c[0])+'</span>';}).join('<span class="plus">＋</span>')+'</div>'+
       (o.rule?'<div class="dcrule">👗 服儀規定｜'+esc(o.rule)+'</div>':'')+'</div>';
-    var fz=L.fees(d), fees=fz.list;
+    var fz=TL.fees(d), fees=fz.list;
     var feesum=fees.length?'<div class="feesum">🎟️ 今天要買門票（每人，準備現金）：'+fees.map(function(it){return esc(it.p.split(/[ ・（]/)[0])+' '+esc(it.feeT);}).join('、')+
       '｜合計約 ฿'+fz.total+'</div>':'';
     var hotel;
@@ -799,6 +806,7 @@ function startApp(D){
     var pg=document.getElementById("pg-"+PAGES[k].v);
     if(anim){ pg.classList.remove("turn"); void pg.offsetWidth; pg.classList.add("turn"); }
     document.getElementById("curName").textContent=PAGES[k].t;
+    paintStrip(PAGES[k].v);
     document.getElementById("curNo").textContent="p."+(k+1)+" / "+PAGES.length;
     var pb=document.getElementById("prevB"), nb=document.getElementById("nextB");
     pb.classList.toggle("off",k===0); nb.classList.toggle("off",k===PAGES.length-1);
@@ -820,12 +828,31 @@ function startApp(D){
   show(location.hash.slice(1),false);
 
 
+  /* ---------- DAY 切換列（固定在上方） ---------- */
+  (function(){
+    var bar=document.querySelector(".bar"); if(!bar) return;
+    var nav=document.createElement("nav"); nav.className="dstrip"; nav.id="dstrip"; nav.setAttribute("aria-label","切換天數"); nav.hidden=true;
+    nav.innerHTML='<div class="wrap">'+DAYS.map(function(d,i){
+      return '<a href="#day'+(i+1)+'" data-d="'+(i+1)+'"><span>DAY</span><b>'+(i+1)+'</b><small>'+md(d.date)+'</small></a>';
+    }).join("")+'</div>';
+    bar.appendChild(nav);
+    var cur=document.querySelector(".page:not([hidden])"); if(cur) setTimeout(function(){ paintStrip(cur.getAttribute("data-view")); },0);
+  })();
+  function paintStrip(v){
+    var nav=document.getElementById("dstrip"); if(!nav) return;
+    var m=/^day(\d+)$/.exec(v||""); nav.hidden=!m;
+    var n=nowInfo(), today=n.di>=0?n.di+1:0;
+    nav.querySelectorAll("a").forEach(function(a){
+      var k=+a.getAttribute("data-d"); a.classList.toggle("on",!!m&&k===+m[1]); a.classList.toggle("today",k===today);
+      if(m&&k===+m[1]){ a.setAttribute("aria-current","page"); var w=nav.querySelector(".wrap"); w.scrollLeft=Math.max(0,a.offsetLeft-w.clientWidth/2+a.offsetWidth/2); } else a.removeAttribute("aria-current");
+    });
+  }
   /* ---------- now: what to do right now (Bangkok time) ---------- */
-  var pad2=L.pad2;
-  var toMin=L.toMin;
-  var itMin=L.itMin;
-  var fmtDur=L.fmtDur;
-  function nowInfo(){ return L.nowInfo(DAYS); }
+  var pad2=TL.pad2;
+  var toMin=TL.toMin;
+  var itMin=TL.itMin;
+  var fmtDur=TL.fmtDur;
+  function nowInfo(){ return TL.nowInfo(DAYS); }
   function nowCard(n,onToc){
     var its=DAYS[n.di].items;
     var h='<div class="nh"><span class="nt">⏰ 現在 '+pad2(n.b.h)+':'+pad2(n.b.mi)+'</span><small>曼谷時間・Day '+(n.di+1)+'・'+esc(DAYS[n.di].title)+'</small></div>';

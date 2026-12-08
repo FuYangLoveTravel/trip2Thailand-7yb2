@@ -34,19 +34,27 @@ window.TripLogic = (function(){
     if(/入住|退房|行李|梳妝|梳洗|休息|重新出發|泳池玩耍|Z Wash|收拾/.test(p)) return "stay";
     return "spot";
   }
+  /* 停留時間：只在景點、必去的站顯示，且至少 30 分鐘（有結束時間就用結束時間，否則用下一站開始時間） */
+  function stayMin(day,k){
+    var it=day.items[k], nx=day.items[k+1];
+    if(it.move||catOf(it)==="move"||!(it.key||catOf(it)==="spot")) return 0;
+    var end=it.e&&/^\d\d:\d\d$/.test(it.e)?toMin(it.e):(nx?itMin(nx):0);
+    var m=end-itMin(it); return (m>=30&&m<=300)?m:0;
+  }
+  function fmtStay(m){ return m%60===0?(m/60)+"h":(m>=60?Math.floor(m/60)+"h"+(m%60)+"m":m+"m"); }
   /* 交通方式標籤 */
   function trTag(tr){
     tr=tr||""; if(!tr||tr==="—") return null;
-    if(/下船就到|過馬路/.test(tr)) return ["walk","🚶 步行"];
-    if(/快船|搭船|碼頭/.test(tr)) return ["boat","🚤 搭船"];
-    if(/飛行|返台/.test(tr)) return ["fly","✈️ 飛機"];
-    if(/火車/.test(tr)) return ["rail","🚆 火車"];
-    if(/巴士/.test(tr)) return ["bus","🚌 巴士"];
-    if(/BTS|MRT|直達車/.test(tr)) return ["metro","🚇 捷運"];
-    if(/車程|包車|放車上/.test(tr)) return ["van","🚐 包車"];
-    if(/Grab|計程車|嘟嘟車|MuvMi/.test(tr)) return ["car","🚕 叫車"];
-    if(/步行/.test(tr)) return ["walk","🚶 步行"];
-    if(/停留/.test(tr)) return ["stay","⏳ 停留"];
+    if(/下船就到|過馬路/.test(tr)) return ["walk","🚶"];
+    if(/快船|搭船|碼頭/.test(tr)) return ["boat","🚤"];
+    if(/飛行|返台/.test(tr)) return ["fly","✈️"];
+    if(/火車/.test(tr)) return ["rail","🚆"];
+    if(/巴士/.test(tr)) return ["bus","🚌"];
+    if(/BTS|MRT|直達車/.test(tr)) return ["metro","🚇"];
+    if(/車程|包車|放車上/.test(tr)) return ["van","🚐"];
+    if(/Grab|計程車|嘟嘟車|MuvMi/.test(tr)) return ["car","🚕"];
+    if(/步行/.test(tr)) return ["walk","🚶"];
+    if(/停留/.test(tr)) return ["stay","⏳"];
     return null;
   }
   var SHOPRE=/^Big C：|^TOFU|^CentralWorld：|^Terminal 21|Scholl Shoes|^Market Village|^Siam：/;
@@ -57,5 +65,5 @@ window.TripLogic = (function(){
     return {list:list,total:list.reduce(function(a,it){ return a+it.fee; },0)};
   }
   return {pad2:pad2,parseDate:parseDate,md:md,bkkNow:bkkNow,today0:today0,toMin:toMin,itMin:itMin,fmtDur:fmtDur,
-          nowInfo:nowInfo,catOf:catOf,trTag:trTag,isShopStop:isShopStop,fees:fees};
+          nowInfo:nowInfo,stayMin:stayMin,fmtStay:fmtStay,catOf:catOf,trTag:trTag,isShopStop:isShopStop,fees:fees};
 })();
