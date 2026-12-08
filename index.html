@@ -525,6 +525,23 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
 .feesum{font-size:13.5px;background:#FFF6D6;border:2px solid var(--yellow);border-radius:12px;padding:6px 12px;margin:0 0 10px}
 .spot .fee{font-size:13px;font-weight:700;color:var(--ink);background:#FFF6D6;border-radius:8px;padding:2px 8px;align-self:flex-start}
 .spot .fee.free{background:var(--teal-soft);color:var(--blue)}
+
+.pgroup label .wh{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:var(--blue);background:var(--teal-soft);border-radius:6px;padding:0 6px;vertical-align:1px;white-space:nowrap}
+.pgroup label .pr{font-family:var(--f-mono);font-size:12px;color:var(--saffron);margin-left:4px;white-space:nowrap}
+.pgroup label .del{margin-left:6px;border:0;background:none;color:var(--muted);font-size:13px;cursor:pointer;padding:0 4px}
+.shopadd{margin:18px 0 0;background:var(--card);border-radius:var(--r);padding:12px 16px;box-shadow:0 4px 14px rgba(80,60,30,.08)}
+.shopadd label{display:block;font-weight:700;margin-bottom:6px}
+.shopadd div{display:flex;gap:8px}
+.shopadd input{flex:1;min-width:0;font:inherit;font-size:16px;border:2px solid var(--line);border-radius:10px;padding:6px 10px}
+.shopinfo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.sicard{background:var(--card);border-radius:var(--r);padding:14px 16px;box-shadow:0 4px 14px rgba(80,60,30,.08)}
+.sicard.no{background:var(--warn-soft)}
+.sicard h3{margin:0 0 8px;font-size:17px}
+.sicard.no h3{color:var(--warn)}
+.sicard ul{margin:0;padding-left:1.2em;display:grid;gap:5px;font-size:14px}
+.shopsrc{margin-top:14px;font-size:12px;color:var(--muted)}
+.shopsrc a{color:var(--blue);margin-right:10px;white-space:nowrap}
+@media (max-width:860px){.shopinfo{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -974,6 +991,43 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     <div class="m"><div class="day">備選・目前不在行程中</div><h4>Nuttaporn 椰子冰淇淋</h4><p>老城區的家庭冰淇淋店，用飯勺盛冰，加花生、糯米等配料。週日公休。</p></div>
     <div class="m"><div class="day">備選・目前不在行程中</div><h4>朱拉美食街</h4><p>Banthat Thong 路，朱拉隆功大學旁的宵夜街，傍晚才熱鬧，熱門店要排隊。</p></div>
     <div class="m"><div class="day">01/01 晚餐</div><h4>正盛 Jek Pia</h4><p>Hannah 想吃的華欣老店，招牌是小陶鍋 jim jum。晚餐約 17:00～19:30，16:30 先去排隊。</p></div>
+  </div>
+</section>
+<section class="page" id="pg-shop" data-view="shop" hidden>
+  <div class="chead"><span class="en" aria-hidden="true">SHOPPING <span class="b">LIST</span></span><h2>採購清單</h2><p>大採買排在 Day 10（1/3）：Big C → TOFU → CentralWorld。價格是網路上的參考價，以現場為準；打勾會記在這台裝置。</p></div>
+  <div class="packbar"><div class="meter" aria-hidden="true"><i id="shopMeter"></i></div><span class="num" id="shopNum">0 / 0</span><button class="btn warm" type="button" id="shopReset">全部清除</button></div>
+  <div class="pack" id="shopList"></div>
+  <form class="shopadd" id="shopAdd" autocomplete="off"><label for="shopIn">🎁 自己加：想送誰、想買什麼</label><div><input id="shopIn" type="text" maxlength="60" placeholder="例如：給媽媽的青草膏 ×2"><button class="btn solid" type="submit">加入</button></div></form>
+  <div class="shopinfo">
+    <div class="sicard no"><h3>🚫 這些不能帶回台灣</h3><ul>
+      <li><b>含肉的零食</b>：雞皮餅乾、肉鬆蛋捲、肉乾、香腸，以及「打拋豬」等口味的零食先看成分，<b>有豬、牛、雞、鴨肉就別買</b>。</li>
+      <li><b>泡麵</b>：調味包常含肉粉，防檢署建議不要帶。</li>
+      <li><b>新鮮水果、植物、種子、土</b>：芒果吃在當地就好；<b>水果乾可以帶</b>。</li>
+      <li>罰很重：豬肉製品第一次就罰 20 萬元；雞皮這類禽肉製品第一次罰 3 萬元。不確定的話，入境時直接拿去<b>動植物檢疫櫃檯申報</b>，就不會被罰。</li>
+    </ul></div>
+    <div class="sicard"><h3>📦 帶回台灣的數量</h3><ul>
+      <li><b>一般食品</b>：總價值 1,000 美元以下、總重 6 公斤以內。</li>
+      <li><b>藥品（非處方）</b>：每一種最多 12 盒（瓶、條），全部加起來不超過 36 盒。</li>
+      <li><b>錠狀、膠囊保健食品</b>：同樣每種 12、合計 36。</li>
+      <li>全部只能自用，帶回來轉賣會違法。</li>
+    </ul></div>
+    <div class="sicard"><h3>🧾 退稅 VAT Refund</h3><ul>
+      <li>認明店門口的 <b>VAT REFUND FOR TOURISTS</b>：<b>同一天、同一家店滿 2,000 泰銖</b>才能開退稅單，整趟加起來要滿 5,000。</li>
+      <li>結帳時說「Tax refund」，出示<b>護照正本</b>，拿黃色 <b>P.P.10 退稅單＋發票</b>，兩樣收好。</li>
+      <li>機場：退稅總額未滿 2 萬泰銖，不用先去海關蓋章；出境後到 <b>VAT Refund</b> 櫃檯領錢（領現金要扣約 100 泰銖手續費）。</li>
+      <li>買的東西要沒拆封、帶在身上，可能被抽查。</li>
+    </ul></div>
+  </div>
+  <div class="src shopsrc">資料來源：
+    <a target="_blank" rel="noopener" href="https://www.immigration.gov.tw/5385/7229/7232/417649/cp_news">內政部移民署・防範非洲豬瘟 ↗</a>
+    <a target="_blank" rel="noopener" href="https://supertaste.tvbs.com.tw/hot/355464">防檢署說明：泡麵與罐頭 ↗</a>
+    <a target="_blank" rel="noopener" href="https://supertaste.tvbs.com.tw/food/358166">雞皮餅乾罰款 ↗</a>
+    <a target="_blank" rel="noopener" href="https://mohw.gov.tw/cp-2704-82861-1.html">衛福部・自用食品與藥品限量 ↗</a>
+    <a target="_blank" rel="noopener" href="https://uptogo.com.tw/?p=1644503">泰國退稅流程 ↗</a>
+    <a target="_blank" rel="noopener" href="https://uk.trip.com/guide/info/tax-free-thailand.html">退稅手續費 ↗</a>
+    <a target="_blank" rel="noopener" href="https://www.funliday.com/posts/thailand-bigc-top22/">Big C 必買 ↗</a>
+    <a target="_blank" rel="noopener" href="https://saily.com/zh-tw/blog/thailand-must-buy/">泰國零食參考價 ↗</a>
+    <a target="_blank" rel="noopener" href="https://www.funliday.com/posts/thai-medicine-balm/">泰國常備藥 ↗</a>
   </div>
 </section>
 </main>
@@ -1812,6 +1866,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
   }
 
   var CATS=[["all","全部"],["spot","📸 景點"],["food","🍜 美食"],["shop","🛍️ 購物"],["move","🚕 交通"],["stay","🛏️ 住宿・休息"]];
+  var SHOPRE=/^Big C：|^TOFU|^CentralWorld：|^Terminal 21|Scholl Shoes|^Market Village|^Siam：/;
   function catOf(it){
     var p=it.p||"";
     if(/^前往|^Grab →|→ ?Grab|包車出發|JX\d|火車出發|巴士 →|巴士站|機場捷運|搭船前往|^抵達|^板橋|MuvMi/.test(p)) return "move";
@@ -1850,8 +1905,8 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
         ((tg||trs)?'<div class="tr">'+(tg?'<span class="mode m-'+tg[0]+'">'+tg[1]+'</span>':'')+trs+'</div>':'')+
         (it.tip?'<div class="tip'+(it.warn?' warn':'')+'">'+(it.warn?'⚠ ':'')+esc(it.tip)+'</div>':'')+
         (ph?'<div class="photo">📸 '+esc(ph)+'</div>':'')+
-        ((it.q||sp)?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+
-          (sp?'<a class="story" href="#'+sp+'">📖 景點故事 →</a>':'')+'</div>':'')+
+        ((it.q||sp||SHOPRE.test(it.p))?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+
+          (sp?'<a class="story" href="#'+sp+'">📖 景點故事 →</a>':'')+(SHOPRE.test(it.p)?'<a class="story" href="#shop">🛒 採購清單 →</a>':'')+'</div>':'')+
         '</div></li>';
     }).join("");
     var flt='<div class="tlf" role="group" aria-label="行程分類篩選">'+CATS.filter(function(c){return c[0]==="all"||cnt[c[0]];}).map(function(c){
@@ -1938,7 +1993,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
       ["折疊傘（兼陽傘）",""],["面紙、濕紙巾","不少廁所沒有衛生紙"],["防扒斜背包","市集與夜市"],
       ["購物袋","超商不主動給袋子"],["水壺",""],["洗衣袋","髒衣服分開裝，12/29 一起送洗"]]},
     {g:"回程準備",items:[
-      ["參拜用品（花串等可在現場買）","12/29 四面佛、吉祥天女、輝煌象神"],["預留行李空間與重量","Big C、TOFU 採買"],["退稅單據","在機場辦理"]]}
+      ["參拜用品（花串等可在現場買）","12/29 四面佛、吉祥天女、輝煌象神"],["預留行李空間與重量","Big C、TOFU 採買，要買什麼看「採購清單」頁"],["退稅單據","在機場辦理"]]}
   ];
   PACK.push(FITGROUP);
   var box=document.getElementById("pack"), html="", total=0;
@@ -1964,6 +2019,78 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
     box.querySelectorAll("input").forEach(function(cb){ cb.checked=false; cb.parentNode.classList.remove("done"); store("pk-"+cb.id,"0"); }); upd();
   });
   upd();
+
+
+  /* ---------- shopping list ---------- */
+  var SHOP=[
+    {g:"🍪 零食伴手禮",items:[
+      ["小老闆海苔 Tao Kae Noi","小包分送最方便","Big C・7-11","約 ฿20"],
+      ["Bento 魷魚片","照包裝顏色挑辣度：紅＝香辣、藍＝蒜辣、紫色最辣","Big C・7-11","฿19～30"],
+      ["手標牌泰式奶茶粉 ChaTraMue","紅罐經典，回家自己沖","Big C","฿80～120"],
+      ["皇家牛乳片","白色小包，很多人整箱買","Big C 皇家商品區","約 ฿18"],
+      ["椰汁芒果乾／Doi Kham 皇家果乾","水果乾可以帶回台灣","Big C","฿50～150"],
+      ["Pocky、Pretz、Lay's 泰國限定口味","⚠ 看成分：有豬、雞肉的別帶","Big C・7-11","฿15～50"],
+      ["KOH-KAE 大哥花生","","Big C・7-11","฿40～60"],
+      ["MAG MAG 還魂梅","","Big C・7-11","฿25～40"]]},
+    {g:"💄 美妝保養",items:[
+      ["Mistine 睫毛膏、眼線","泰國國民彩妝","TOFU・Watsons",""],
+      ["Mistine 防曬","海邊兩天也用得到","TOFU・Watsons",""],
+      ["Srichand 控油蜜粉","","TOFU・Watsons",""],
+      ["TOFU 想買的保養","Day 10 11:00 先列好要買什麼","TOFU（Platinum POP 1F）",""]]},
+    {g:"💊 藥品與舒緩",hl:1,items:[
+      ["Counterpain 痠痛軟膏","紅＝溫熱、藍＝清涼、金＝加強","Big C・Watsons","฿50～160"],
+      ["POY-SIAN 薄荷鼻通","一頭聞、一頭可以擦","Big C・7-11",""],
+      ["泰國青草膏","蚊蟲叮咬、提神","Big C・Watsons",""],
+      ["藥品每種最多 12 盒","全部合計 36 盒以內","入境台灣規定",""]]},
+    {g:"🛍️ 行程裡的店",items:[
+      ["Scholl Shoes（KAO 代言）","Day 5 15:30","Terminal 21",""],
+      ["Mines Jewelry、Sabina","Day 5 16:30，Mines 在 3F Soi 2","Terminal 21",""],
+      ["跨年零食飲料","Day 7 11:30 一次買齊","Market Village",""],
+      ["Warrix、FRANK.、Super Daddy、LOFT EYES、ASAPBKK、TRES.","Day 9 晚上，Warrix 約 21:00 關門","Siam 一帶",""],
+      ["零食伴手禮大採買","Day 10 10:00，先寄放行李","Big C Ratchadamri",""],
+      ["Toh-kim、P.S. I Love You by Pimara","Day 10 12:00","CentralWorld",""]]}
+  ];
+  (function(){
+    var box=document.getElementById("shopList"); if(!box) return;
+    function custom(){ try{ return JSON.parse(store("shop-custom")||"[]")||[]; }catch(e){ return []; } }
+    function render(){
+      var html="", total=0, groups=SHOP.slice(), cu=custom();
+      if(cu.length) groups.push({g:"🎁 自己加的",mine:1,items:cu.map(function(t){return [t,"","",""];})});
+      groups.forEach(function(gr,gi){
+        html+='<div class="pgroup'+(gr.hl?' hl':'')+'"><h3>'+esc(gr.g)+'</h3>';
+        gr.items.forEach(function(it,ii){
+          var id=gr.mine?"sc-"+ii:"s"+gi+"-"+ii, on=store("sh-"+(gr.mine?"c:"+it[0]:id))==="1"; total++;
+          html+='<label for="'+id+'"'+(on?' class="done"':'')+'><input type="checkbox" id="'+id+'" data-k="'+esc(gr.mine?"c:"+it[0]:id)+'"'+(on?' checked':'')+'><span>'+esc(it[0])+
+            (it[3]?'<span class="pr">'+esc(it[3])+'</span>':'')+(it[2]?'<span class="wh">'+esc(it[2])+'</span>':'')+
+            (gr.mine?'<button type="button" class="del" data-del="'+ii+'" aria-label="刪除 '+esc(it[0])+'">✕</button>':'')+
+            (it[1]?'<small>'+esc(it[1])+'</small>':'')+'</span></label>';
+        });
+        html+='</div>';
+      });
+      box.innerHTML=html; box._total=total; upd();
+    }
+    function upd(){
+      var n=box.querySelectorAll("input:checked").length, t=box._total||0;
+      document.getElementById("shopNum").textContent=n+" / "+t+" 已買";
+      document.getElementById("shopMeter").style.width=(t?n/t*100:0)+"%";
+    }
+    box.addEventListener("change",function(e){
+      var cb=e.target; if(cb.type!=="checkbox") return;
+      cb.parentNode.classList.toggle("done",cb.checked); store("sh-"+cb.getAttribute("data-k"),cb.checked?"1":"0"); upd();
+    });
+    box.addEventListener("click",function(e){
+      var d=e.target.closest&&e.target.closest("[data-del]"); if(!d) return;
+      e.preventDefault(); var cu=custom(); cu.splice(+d.getAttribute("data-del"),1); store("shop-custom",JSON.stringify(cu)); render();
+    });
+    document.getElementById("shopAdd").addEventListener("submit",function(e){
+      e.preventDefault(); var inp=document.getElementById("shopIn"), v=inp.value.trim(); if(!v) return;
+      var cu=custom(); cu.push(v); store("shop-custom",JSON.stringify(cu)); inp.value=""; render();
+    });
+    document.getElementById("shopReset").addEventListener("click",function(){
+      box.querySelectorAll("input").forEach(function(cb){ store("sh-"+cb.getAttribute("data-k"),"0"); }); render();
+    });
+    render();
+  })();
 
   /* phrases: k = "s" 陳述句、"q" 問句、"" 不加句尾 */
   var PH=[
@@ -2061,14 +2188,14 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
   var PAGES=[{v:"toc",t:"封面・目錄"},{v:"todo",t:"航班與訂位"},{v:"packing",t:"行李清單"},
     {v:"culture",t:"泰國文化與禮儀"},{v:"thai",t:"常用泰語"},{v:"help",t:"入境與緊急資訊"}];
   DAYS.forEach(function(d,i){ PAGES.push({v:"day"+(i+1),t:"DAY "+(i+1)+"・"+md(d.date)+" "+d.title,day:i}); });
-  PAGES.push({v:"spots",t:"特色景點"},{v:"food",t:"必吃清單"});
+  PAGES.push({v:"spots",t:"特色景點"},{v:"food",t:"必吃清單"},{v:"shop",t:"採購清單"});
   function idxOf(v){ for(var k=0;k<PAGES.length;k++){ if(PAGES[k].v===v) return k; } return -1; }
 
   var GROUPS=[
     {c:"g-before",zh:"行前準備",v:["todo","packing"],sub:{todo:"機票、住宿、交通預訂進度",packing:"打勾清單＋每日搭配"}},
     {c:"g-know",zh:"出發預備",v:["culture","thai","help"],sub:{culture:"寺廟禮儀、買酒時段、小費",thai:"女生版／男生版，可聽發音",help:"TDAC 入境卡、緊急電話"}},
     {c:"g-daily",zh:"每日行程・穿搭・拍照",v:PAGES.filter(function(p){return p.day!=null;}).map(function(p){return p.v;})},
-    {c:"g-eat",zh:"景點美食",v:["spots","food"],sub:{spots:"14 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia"}}
+    {c:"g-eat",zh:"景點・美食・購物",v:["spots","food","shop"],sub:{spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"伴手禮、藥妝、退稅、不能帶回台灣的東西"}}
   ];
   document.getElementById("tocGrid").innerHTML=GROUPS.map(function(g){
     return '<div class="tg '+g.c+'"><h3>'+g.zh+'</h3>'+g.v.map(function(v){
