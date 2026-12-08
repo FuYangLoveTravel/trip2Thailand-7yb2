@@ -473,7 +473,7 @@ function startApp(D){
   }
 
   function spotById(id){ var r=null; D.content.spots.forEach(function(g){ g.spots.forEach(function(c){ if("spot-"+c.id===id) r=c; }); }); return r; }
-  var CATS=[["all","全部"],["spot","📸 景點"],["food","🍜 美食"],["shop","🛍️ 購物"],["move","🚕 交通"],["stay","🛏️ 住宿・休息"]];
+  var CATS=[["all","全部"],["spot","📸 景點"],["food","🍜 美食"],["shop","🛍️ 購物"],["move","🚕 交通"],["stay","🛏️ 住宿"]];
   var catOf=TL.catOf;
   var trTag=TL.trTag;
   function dayPage(d,i){
@@ -925,7 +925,7 @@ function startApp(D){
   document.addEventListener("click",function(e){
     var b=e.target.closest&&e.target.closest(".tlf button");
     if(b){
-      var bar=b.parentNode, f=b.getAttribute("data-f"), ol=bar.nextElementSibling.querySelector("ol.tl");
+      var bar=b.parentNode, f=b.getAttribute("data-f"), ol=bar.closest(".page").querySelector("ol.tl");
       bar.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
       ol.querySelectorAll("li").forEach(function(li){ li.hidden=(f!=="all"&&li.getAttribute("data-cat")!==f); });
       return;
