@@ -479,27 +479,37 @@ function startApp(D){
   function dayPage(d,i){
     var o=OOTD[i], n=i+1, isToday=parseDate(d.date).getTime()===t0.getTime(), seen={};
     var cnt={};
+    /* 兩站之間的交通小框：只放真正的移動方式（車、步行、船、火車…），放在上一站的最下面，圓點才會和時間對齊 */
+    var legs=d.items.map(function(it,ii){
+      var tg=trTag(it.tr), prev=d.items[ii-1];
+      if(it.move||!tg||tg[0]==="stay"||(prev&&prev.move)) return "";
+      return '<div class="leg m-'+tg[0]+'"><span>'+tg[1]+' '+esc(it.tr)+'</span></div>';
+    });
     var li=d.items.map(function(it,ii){
       var cls=it.move?"move":(it.key?"key":""), cat=catOf(it), tg=trTag(it.tr);
       cnt[cat]=(cnt[cat]||0)+1;
       var place=it.q?'<a target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">'+esc(it.p)+'</a>':esc(it.p);
       var ph=PHOTO[it.p], sp=(it.q&&SPOTQ[it.q]&&!seen[SPOTQ[it.q]])?SPOTQ[it.q]:null;
       if(sp) seen[sp]=1;
-      var trs=(it.tr&&it.tr!=="—")?esc(it.tr):"";
-      var stay=TL.stayMin(d,ii), lsp=sp?spotById(sp):null;
-      var must=(it.key&&lsp&&lsp.see&&lsp.see.length)?lsp.see[0]:"";
+      var trs=(it.tr&&it.tr!=="—")?it.tr:"";
+      var stayTxt=(tg&&tg[0]==="stay")?trs:(TL.stayMin(d,ii)?"停留 "+TL.fmtStay(TL.stayMin(d,ii)):"");
+      var note=(!it.move&&trs&&!tg)?trs:"";               /* 不是交通方式的備註，例如「行李直接放車上」 */
+      var isMust=it.key&&(cat==="spot"||cat==="food"||cat==="shop");
+      var lsp=sp?spotById(sp):null, must=(isMust&&lsp&&lsp.see&&lsp.see.length)?lsp.see[0]:"";
       return '<li'+(cls?' class="'+cls+'"':'')+' data-i="'+ii+'" data-cat="'+cat+'">'+
-        ((tg||trs)?'<div class="leg m-'+(tg?tg[0]:'none')+'"><span>'+(tg?tg[1]+' ':'')+(trs||'')+'</span></div>':'')+
+        (ii===0?legs[0]:'')+
         '<div class="tm">'+esc(it.t)+(it.e?'<small>– '+esc(it.e)+'</small>':'')+(it.tz===8?'<small class="tz">台灣時間</small>':'')+'</div>'+
         '<div class="it"><div class="pl">'+place+'</div>'+
-        ((it.key||it.fee||stay)?'<div class="chips">'+(it.key?'<span class="must">必去</span>':'')+(it.fee?'<span class="feeb">🎟️ '+esc(it.feeT)+'</span>':'')+(stay?'<span class="stay">⏳ '+TL.fmtStay(stay)+'</span>':'')+'</div>':'')+
+        (it.move&&trs?'<div class="mvline">'+(tg?tg[1]+' ':'')+esc(trs)+'</div>':'')+
+        ((isMust||it.fee||stayTxt)?'<div class="chips">'+(isMust?'<span class="must">必去</span>':'')+(it.fee?'<span class="feeb">🎟️ '+esc(it.feeT)+'</span>':'')+(stayTxt?'<span class="stay">⏳ '+esc(stayTxt.replace(/^停留 /,""))+'</span>':'')+'</div>':'')+
+        (note?'<div class="trn">'+esc(note)+'</div>':'')+
         (must?'<div class="ib ib-must"><b>⭐ 必做 MUST-DO</b>'+esc(must)+'</div>':'')+
         (ph?'<div class="ib ib-photo"><b>📸 拍照 PHOTO TIPS</b>'+esc(ph)+'</div>':'')+
         (it.tip?'<div class="ib '+(it.warn?'ib-warn"><b>⚠️ 注意 CAUTION</b>':'ib-tip"><b>💡 小提醒 TIP</b>')+esc(it.tip)+'</div>':'')+
         (it.planB?'<div class="ib ib-planb"><b>☂️ 備案 PLAN B</b>'+esc(it.planB)+'</div>':'')+
         ((it.q||sp||TL.isShopStop(it))?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+
           (sp?'<a class="story" href="#'+sp+'">📖 景點故事 →</a>':'')+(TL.isShopStop(it)?'<a class="story" href="#shop">🛒 採購清單 →</a>':'')+'</div>':'')+
-        '</div></li>';
+        '</div>'+(legs[ii+1]||'')+'</li>';
     }).join("");
     var flt='<div class="tlf" role="group" aria-label="行程分類篩選">'+CATS.filter(function(c){return c[0]==="all"||cnt[c[0]];}).map(function(c){
       return '<button type="button" data-f="'+c[0]+'" aria-pressed="'+(c[0]==="all")+'">'+c[1]+(c[0]!=="all"?' <small>'+cnt[c[0]]+'</small>':'')+'</button>';
@@ -533,7 +543,7 @@ function startApp(D){
       '<div class="leave"><div class="lab">出門提醒</div><div class="time">'+esc(d.leave.time)+'</div>'+
       '<div class="what">'+esc(d.leave.what)+'</div>'+(d.leave.extra?'<div class="extra">'+esc(d.leave.extra)+'</div>':'')+'</div></div>'+
       ootd+
-      routeHTML(d)+'<h3 class="sub">今日行程</h3>'+feesum+flt+'<div class="tlbox"><ol class="tl">'+li+'</ol></div>'+
+      routeHTML(d)+'<h3 class="sub">今日行程</h3>'+feesum+flt+'<div class="tllegend"><span><i class="dk"></i>重要時間點</span><span><i class="dn"></i>一般行程</span><span><i class="dm"></i>移動中</span></div>'+'<div class="tlbox"><ol class="tl">'+li+'</ol></div>'+
       (d.side?'<div class="sideq"><div class="sqh"><span class="sqt">⭐ 支線任務</span>'+(d.sideT?'<span class="sqtime">'+esc(d.sideT)+' 之後</span>':'')+'</div><ul>'+d.side.split("、").map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>':'')+
       '<div class="notes"><h3>當天注意事項</h3><ul>'+d.notes.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>'+
       hotel+'</section>';

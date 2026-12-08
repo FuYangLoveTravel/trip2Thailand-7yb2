@@ -41,7 +41,7 @@ window.TripLogic = (function(){
     var end=it.e&&/^\d\d:\d\d$/.test(it.e)?toMin(it.e):(nx?itMin(nx):0);
     var m=end-itMin(it); return (m>=30&&m<=300)?m:0;
   }
-  function fmtStay(m){ return m%60===0?(m/60)+"h":(m>=60?Math.floor(m/60)+"h"+(m%60)+"m":m+"m"); }
+  function fmtStay(m){ return m<60?m+" 分":Math.floor(m/60)+" 小時"+(m%60?" "+(m%60)+" 分":""); }
   /* 交通方式標籤 */
   function trTag(tr){
     tr=tr||""; if(!tr||tr==="—") return null;
