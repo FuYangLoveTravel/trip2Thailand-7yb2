@@ -572,3 +572,34 @@ ol.tl li:has(.leg)::after{top:49px}
 .dstrip a.on b{color:#FFFFFF}
 .dstrip a.today::after{content:"";position:absolute;top:4px;right:6px;width:6px;height:6px;border-radius:50%;background:var(--saffron)}
 @media (max-width:520px){ol.tl li .leg{margin-left:44px}}
+
+/* ===== 版面整理：天氣＋出門合一、Dress code 一行、路線區收合 ===== */
+.dash{grid-template-columns:1fr 1fr!important;gap:0;background:var(--card);border-radius:var(--r);box-shadow:0 4px 14px rgba(80,60,30,.08);overflow:hidden}
+.dash .wx,.dash .leave{box-shadow:none;border-radius:0;padding:12px 14px}
+.dash .wx{display:block;background:transparent}
+.wx .wxtop{display:flex;align-items:center;gap:8px}
+.wx .wxtop svg{width:34px;height:34px;flex:0 0 auto}
+.wx .temp{font-size:20px}
+.wx .temp span{font-size:13px}
+.wx .rain{font-size:12.5px;margin-top:4px}
+.dash .leave{background:#FFF3C4;border-left:2px dashed #E9C46A}
+.dash .leave .time{font-size:26px}
+.dash .leave .what{font-size:13px;line-height:1.45}
+.dash .leave .extra{font-size:12px;color:#6B4A00}
+.dcline{margin-top:12px;background:var(--card);border-radius:14px;padding:8px 14px;box-shadow:0 4px 14px rgba(80,60,30,.08)}
+.dcrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dclab{font-family:var(--f-disp,inherit);font-weight:900;font-size:13px;letter-spacing:.06em;color:var(--saffron);white-space:nowrap}
+.dcline .dcs{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700}
+.dcline .sw{display:inline-flex;align-items:center;gap:5px}
+.dcline .sw i{width:16px;height:16px;border-radius:5px;border:1.5px solid var(--line);display:inline-block}
+.dcline .plus{color:var(--muted);font-weight:400}
+.dcline .dcrule{font-size:12.5px;color:var(--warn);font-weight:700;margin-top:3px}
+.mtbar .mtgo{margin-left:auto;align-self:center;font-size:13px;font-weight:800;color:#2F5DA8;text-decoration:none;padding:6px 10px;border-radius:999px;background:#E4F0FA;white-space:nowrap}
+.rh .mtgo{font-size:13px;font-weight:800;color:#2F5DA8;text-decoration:none;padding:6px 12px;border-radius:999px;background:#E4F0FA}
+.rtd>summary,.mhelp>summary{cursor:pointer;font-size:13px;font-weight:800;color:var(--brown);list-style:none;padding:2px 0}
+.rtd>summary::-webkit-details-marker,.mhelp>summary::-webkit-details-marker{display:none}
+.rtd>summary::after{content:" ▾"}
+.rtd[open]>summary::after{content:" ▴"}
+.rtd[open]>summary{margin-bottom:8px}
+.mhelp>summary{color:var(--muted);font-weight:700;font-size:12.5px}
+.mhelp p{font-size:12.5px;color:var(--muted);margin:6px 0 0}

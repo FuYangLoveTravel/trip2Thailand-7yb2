@@ -48,9 +48,9 @@ function startApp(D){
     var rainTxt = p==null? "—" : p+"%";
     var src = live ? "Open-Meteo 即時預報・"+c.name
                    : "12 月下旬氣候平均・"+c.name+"（行前 16 天內自動換成預報）";
-    return ICON[ci[0]]+'<div><div class="temp">'+hi+'°<span> / '+lo+'°C</span></div>'+
-      '<div class="rain">'+ci[1]+'・降雨機率 <b>'+rainTxt+'</b>'+(p!=null&&p>=40?'，記得帶傘':'')+'</div>'+
-      '<div class="src">'+src+'・<a target="_blank" rel="noopener" href="'+gsearch(c.q+" "+md(d.date))+'">查看最新天氣 ↗</a></div></div>';
+    return '<div class="wxtop">'+ICON[ci[0]]+'<div class="temp">'+hi+'°<span> / '+lo+'°</span></div></div>'+
+      '<div class="rain">'+ci[1]+'・降雨 <b>'+rainTxt+'</b>'+(p!=null&&p>=40?'，記得帶傘':'')+'</div>'+
+      '<div class="src">'+(live?'即時預報':'氣候平均')+'・<a target="_blank" rel="noopener" href="'+gsearch(c.q+" "+md(d.date))+'">最新天氣 ↗</a></div>';
   }
 
 
@@ -457,15 +457,19 @@ function startApp(D){
       return (k>0?'<li>'+(leg?'<a class="ra" target="_blank" rel="noopener" title="這一段的導航" href="'+leg+'">'+esc(s.mode||"下一站")+'</a>':'<span class="ra">'+esc(s.mode||"")+'</span>')+'</li>':'')+
         '<li><a class="rs'+cls+'" data-k="'+(k+1)+'" data-g="'+esc(GQ[s.q]||(s.rq&&!/^-?\d+\.\d+,-?\d+\.\d+$/.test(s.rq)?s.rq:s.q))+'" target="_blank" rel="noopener" href="'+mapUrl(s.q)+'"><b>'+(k+1)+'</b><span>'+esc(s.name)+'</span></a></li>';
     }).join("");
-    return '<div class="routebox"><div class="rh"><span class="en" aria-hidden="true">ROUTE</span>'+
-      '<a class="btn solid" target="_blank" rel="noopener" href="'+url+'">在 Google 地圖開啟 ↗</a></div>'+
-      (function(){ var g=gEmbed(stops), m=mapSVG(stops); if(!g) return m;
-        return '<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num">編號路線圖</button></div>'+
-          '<div class="tgoogle"><div class="gsel"><span class="gselt"></span><button type="button" class="gback">↩ 回到整天路線</button></div><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe>'+
-          '<div class="gnote">地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（自助洗衣這類查不到的站不在內）。點下方的站名，地圖會跳到那一站並插上標記。看不到地圖的話請切到「編號路線圖」。</div></div>'+
-          '<div class="tnum">'+m+'</div></div>'; })()+
-      '<ol class="rt">'+li+'</ol>'+
-      '<p class="note">依行程順序排列的示意圖，不是實際比例。點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。上方是真實地圖（可放大縮小、點數字看站名），線是用直線／弧線把站點依序連起來，不是實際行車道路；如果地圖底圖載不出來，會改顯示方位示意圖。整天路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名。Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準；自助洗衣店這類查不到的站不放進整天路線。</p></div>';
+    var go='<a class="mtgo" target="_blank" rel="noopener" href="'+url+'" aria-label="在 Google 地圖開啟整天路線">導航 ↗</a>';
+    var g=gEmbed(stops), m=mapSVG(stops);
+    return '<div class="routebox"><div class="rh"><span class="en" aria-hidden="true">ROUTE</span>'+(g?'':go)+'</div>'+
+      (g?'<div class="mtabs" data-on="'+MAPTAB+'"><div class="mtbar"><button type="button" data-t="google" >Google 地圖</button><button type="button" data-t="num">編號路線圖</button>'+go+'</div>'+
+          '<div class="tgoogle"><div class="gsel"><span class="gselt"></span><button type="button" class="gback">↩ 回到整天路線</button></div><iframe class="gframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google 地圖路線" src="'+esc(g)+'"></iframe></div>'+
+          '<div class="tnum">'+m+'</div></div>':m)+
+      '<details class="rtd"><summary>展開 '+stops.length+' 個站點</summary><ol class="rt">'+li+'</ol></details>'+
+      '<details class="mhelp"><summary>ⓘ 地圖說明</summary>'+
+        '<p>Google 地圖：地點由 Google 直接搜尋，位置跟 Google 地圖 App 一樣；站點用 A、B、C… 依序標示（自助洗衣這類查不到的站不在內）。展開站點後點站名，地圖會跳到那一站並插上標記；看不到地圖的話請切到「編號路線圖」。</p>'+
+        '<p>編號路線圖：真實地圖可放大縮小、點數字看站名；線是用直線／弧線把站點依序連起來，不是實際行車道路。底圖載不出來時，會改顯示方位示意圖。</p>'+
+        '<p>站點清單：點站名＝看單一地點；點站與站中間的虛線小框（例如「包車 →」）＝只開這一段的導航，整天路線打不開時用這個。</p>'+
+        '<p>「導航 ↗」會開整天路線。路線大多用經緯度定位，所以 Google 上會顯示數字座標而不是店名，位置可能差幾十公尺，實際找店請點站名；Google 預設顯示開車路線，搭船、火車的路段以當天實際交通為準。</p>'+
+      '</details></div>';
   }
 
   function spotById(id){ var r=null; D.content.spots.forEach(function(g){ g.spots.forEach(function(c){ if("spot-"+c.id===id) r=c; }); }); return r; }
@@ -500,9 +504,9 @@ function startApp(D){
     var flt='<div class="tlf" role="group" aria-label="行程分類篩選">'+CATS.filter(function(c){return c[0]==="all"||cnt[c[0]];}).map(function(c){
       return '<button type="button" data-f="'+c[0]+'" aria-pressed="'+(c[0]==="all")+'">'+c[1]+(c[0]!=="all"?' <small>'+cnt[c[0]]+'</small>':'')+'</button>';
     }).join("")+'</div>';
-    var ootd='<div class="ootd dcode"><div class="oh"><span class="en" aria-hidden="true">DRESS CODE</span></div>'+
-      '<div class="dcs">'+o.dc.map(function(c){return '<span class="sw"><i style="background:'+c[1]+'"></i>'+esc(c[0])+'</span>';}).join('<span class="plus">＋</span>')+'</div>'+
-      (o.rule?'<div class="dcrule">👗 服儀規定｜'+esc(o.rule)+'</div>':'')+'</div>';
+    var ootd='<div class="dcline"><div class="dcrow"><span class="dclab">DRESS CODE</span>'+
+      '<span class="dcs">'+o.dc.map(function(c){return '<span class="sw"><i style="background:'+c[1]+'"></i>'+esc(c[0])+'</span>';}).join('<span class="plus">＋</span>')+'</span></div>'+
+      (o.rule?'<div class="dcrule">👗 '+esc(o.rule)+'</div>':'')+'</div>';
     var fz=TL.fees(d), fees=fz.list;
     var feesum=fees.length?'<div class="feesum">🎟️ 今天要買門票（每人，準備現金）：'+fees.map(function(it){return esc(it.p.split(/[ ・（]/)[0])+' '+esc(it.feeT);}).join('、')+
       '｜合計約 ฿'+fz.total+'</div>':'';
