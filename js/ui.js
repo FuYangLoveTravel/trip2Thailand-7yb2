@@ -48,9 +48,9 @@ function startApp(D){
     var rainTxt = p==null? "—" : p+"%";
     var src = live ? "Open-Meteo 即時預報・"+c.name
                    : "12 月下旬氣候平均・"+c.name+"（行前 16 天內自動換成預報）";
-    return '<div class="wxtop">'+ICON[ci[0]]+'<div class="temp">'+hi+'°<span> / '+lo+'°</span></div></div>'+
-      '<div class="rain">'+ci[1]+'・降雨 <b>'+rainTxt+'</b>'+(p!=null&&p>=40?'，記得帶傘':'')+'</div>'+
-      '<div class="src">'+(live?'即時預報':'氣候平均')+'・<a target="_blank" rel="noopener" href="'+gsearch(c.q+" "+md(d.date))+'">最新天氣 ↗</a></div>';
+    return '<div class="dl">'+ICON[ci[0]]+'天氣</div><div class="dv">'+hi+'°<span> / '+lo+'°</span></div>'+
+      '<div class="dd">'+ci[1]+'・降雨 <b>'+rainTxt+'</b>'+(p!=null&&p>=40?'，記得帶傘':'')+'</div>'+
+      '<div class="ds">'+(live?'即時預報':'氣候平均')+'・<a target="_blank" rel="noopener" href="'+gsearch(c.q+" "+md(d.date))+'">最新天氣 ↗</a></div>';
   }
 
 
@@ -537,11 +537,11 @@ function startApp(D){
     return '<section class="page" id="pg-day'+n+'" data-view="day'+n+'" hidden>'+
       '<div class="chead"><span class="en" aria-hidden="true">DAY <span class="b">'+n+'</span></span><h2>'+esc(d.slogan||d.title)+'</h2>'+
       (d.slogan2?'<p class="slogan2">'+esc(d.slogan2)+'</p>':'')+
-      '<p class="dmeta">'+d.date.replace(/-/g,"/")+'（'+d.w+'）・'+esc(CITY[d.city].name)+'・'+esc(d.title)+(isToday?'<span class="tdy">今天</span>':'')+'</p></div>'+
+      '<p class="dmeta">'+d.date.replace(/-/g,"/")+'（'+d.w+'）・'+esc(CITY[d.city].name)+(isToday?'<span class="tdy">今天</span>':'')+'</p></div>'+
       '<div class="nowcard" id="now-'+i+'" hidden></div>'+
       '<div class="dash"><div class="wx" id="wx-'+i+'">'+wxHTML(d,null)+'</div>'+
-      '<div class="leave"><div class="lab">出門提醒</div><div class="time">'+esc(d.leave.time)+'</div>'+
-      '<div class="what">'+esc(d.leave.what)+'</div>'+(d.leave.extra?'<div class="extra">'+esc(d.leave.extra)+'</div>':'')+'</div></div>'+
+      '<div class="leave"><div class="dl"><span class="dli">⏰</span>出門</div><div class="dv">'+esc(d.leave.time)+'</div>'+
+      '<div class="dd">'+esc(d.leave.what)+'</div>'+(d.leave.extra?'<div class="ds">'+esc(d.leave.extra)+'</div>':'')+'</div></div>'+
       ootd+
       routeHTML(d)+'<h3 class="sub">今日行程</h3>'+feesum+flt+'<div class="tllegend"><span><i class="dk"></i>重要時間點</span><span><i class="dn"></i>一般行程</span><span><i class="dm"></i>移動中</span></div>'+'<div class="tlbox"><ol class="tl">'+li+'</ol></div>'+
       (d.side?'<div class="sideq"><div class="sqh"><span class="sqt">⭐ 支線任務</span>'+(d.sideT?'<span class="sqtime">'+esc(d.sideT)+' 之後</span>':'')+'</div><ul>'+d.side.split("、").map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div>':'')+
@@ -819,7 +819,8 @@ function startApp(D){
     document.querySelectorAll(".page").forEach(function(pg){ pg.hidden=(pg.getAttribute("data-view")!==PAGES[k].v); });
     var pg=document.getElementById("pg-"+PAGES[k].v);
     if(anim){ pg.classList.remove("turn"); void pg.offsetWidth; pg.classList.add("turn"); }
-    document.getElementById("curName").textContent=PAGES[k].t;
+    var dm=/^day(\d+)$/.exec(PAGES[k].v);
+    document.getElementById("curName").textContent=dm?DAYS[+dm[1]-1].title:PAGES[k].t;
     paintStrip(PAGES[k].v);
     document.getElementById("curNo").textContent="p."+(k+1)+" / "+PAGES.length;
     var pb=document.getElementById("prevB"), nb=document.getElementById("nextB");

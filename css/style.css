@@ -612,3 +612,16 @@ ol.tl li.move .pl{font-size:14px;color:var(--muted)}
 .tllegend .dk{width:12px;height:12px;background:var(--yellow);border:3px solid var(--saffron)}
 .tllegend .dn{width:12px;height:12px;background:#FFFFFF;border:3px solid var(--blue)}
 .tllegend .dm{width:9px;height:9px;background:#FFFFFF;border:2px solid var(--line)}
+
+/* 天氣與出門：同一套字級 */
+.dash .wx,.dash .leave{background:transparent!important;padding:12px 16px}
+.dash .leave{border-left:2px dashed var(--line)}
+.dash .dl{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:900;letter-spacing:.06em;color:var(--brown)}
+.dash .dl svg{width:20px;height:20px;flex:0 0 auto}
+.dash .dli{font-size:15px;line-height:1}
+.dash .dv{font-family:var(--f-mono);font-size:28px;font-weight:600;line-height:1.15;margin-top:4px}
+.dash .dv span{font-size:14px;color:var(--muted);font-weight:500}
+.dash .dd{font-size:13px;line-height:1.45;margin-top:2px}
+.dash .dd b{color:var(--rain);font-family:var(--f-mono)}
+.dash .ds{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+.dash .ds a{color:var(--muted)}
