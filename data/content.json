@@ -1,0 +1,653 @@
+{
+ "spots": [
+  {
+   "region": "大城・古都兩日",
+   "spots": [
+    {
+     "id": "kongkhong",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"市集攤位與泰式屋頂插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><path d=\"M20 80L70 45L120 80Z M120 80L170 40L220 80Z M220 80L265 48L310 80Z\" fill=\"var(--i-brick)\"/><rect x=\"28\" y=\"80\" width=\"84\" height=\"40\" fill=\"var(--i-wood)\"/><rect x=\"128\" y=\"80\" width=\"84\" height=\"40\" fill=\"var(--i-wood)\"/><rect x=\"228\" y=\"80\" width=\"74\" height=\"40\" fill=\"var(--i-wood)\"/><rect y=\"120\" width=\"320\" height=\"50\" fill=\"var(--i-stone)\"/><g fill=\"var(--i-cream)\"><ellipse cx=\"60\" cy=\"140\" rx=\"22\" ry=\"7\"/><ellipse cx=\"160\" cy=\"142\" rx=\"26\" ry=\"8\"/><ellipse cx=\"262\" cy=\"140\" rx=\"22\" ry=\"7\"/></g><g fill=\"var(--i-green)\"><circle cx=\"54\" cy=\"136\" r=\"5\"/><circle cx=\"64\" cy=\"136\" r=\"5\"/></g><g fill=\"var(--i-sun)\"><circle cx=\"152\" cy=\"138\" r=\"5\"/><circle cx=\"163\" cy=\"137\" r=\"5\"/><circle cx=\"172\" cy=\"139\" r=\"4\"/></g><g fill=\"var(--i-red)\"><circle cx=\"256\" cy=\"136\" r=\"4\"/><circle cx=\"266\" cy=\"136\" r=\"4\"/></g></svg>",
+     "day": "12/26（六）上午",
+     "title": "彎腰市集",
+     "sub": "Talat Kong Khong・ตลาดโก้งโค้ง",
+     "fee": "免門票",
+     "free": true,
+     "origin": "位在挽巴茵夏宮附近的主要道路旁，仿大城時期的泰式建築打造。名字來自古時候商人把貨品擺在地上，客人得彎腰挑選。賣傳統點心、竹籃、陶盆和庭園小物。",
+     "see": [
+      "仿大城時期的木造高腳屋，攤販多穿傳統服裝",
+      "傳統點心、竹編、陶盆和庭園小物",
+      "停車、廁所免費，也不收門票"
+     ],
+     "howto": "週四至週日和國定假日 09:00～16:00 營業（12/26 週六有開）。不是每一攤每天都會出來，看到想吃的先買。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Talat+Kong+Khong+Ayutthaya",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Talat+Kong+Khong+Bang+Pa-In",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://go.ayutthaya.go.th/tourist-attraction/no-temple-touring/talat-konk-khong-kong-khong-market-or-bowing-market/",
+       "label": "大城府觀光網"
+      },
+      {
+       "href": "https://www.lovethailand.org/travel/en/16-Phranakhon-Si-Ayutthaya/1370-Gong-Khong-Market.html",
+       "label": "LoveThailand"
+      }
+     ]
+    },
+    {
+     "id": "yaichai",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"大佛塔與黃袍佛像列插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><path d=\"M160 14L168 50Q205 70 210 108H110Q115 70 152 50Z\" fill=\"var(--i-stone)\"/><rect x=\"150\" y=\"6\" width=\"20\" height=\"10\" fill=\"var(--i-gold)\"/><rect x=\"95\" y=\"108\" width=\"130\" height=\"14\" fill=\"var(--i-stone)\"/><rect x=\"80\" y=\"122\" width=\"160\" height=\"14\" fill=\"var(--i-brick)\"/><rect x=\"148\" y=\"108\" width=\"24\" height=\"28\" fill=\"var(--i-dark)\" opacity=\".5\"/><rect y=\"136\" width=\"320\" height=\"34\" fill=\"var(--i-green)\"/><g fill=\"var(--i-robe)\"><circle cx=\"30\" cy=\"138\" r=\"7\"/><circle cx=\"52\" cy=\"138\" r=\"7\"/><circle cx=\"74\" cy=\"138\" r=\"7\"/><circle cx=\"246\" cy=\"138\" r=\"7\"/><circle cx=\"268\" cy=\"138\" r=\"7\"/><circle cx=\"290\" cy=\"138\" r=\"7\"/></g><g fill=\"var(--i-gold)\"><circle cx=\"30\" cy=\"126\" r=\"5\"/><circle cx=\"52\" cy=\"126\" r=\"5\"/><circle cx=\"74\" cy=\"126\" r=\"5\"/><circle cx=\"246\" cy=\"126\" r=\"5\"/><circle cx=\"268\" cy=\"126\" r=\"5\"/><circle cx=\"290\" cy=\"126\" r=\"5\"/></g></svg>",
+     "day": "12/26（六）11:15",
+     "title": "崖差蒙空寺",
+     "sub": "Wat Yai Chai Mongkhon",
+     "fee": "門票 ฿20／人",
+     "free": false,
+     "origin": "14 世紀建立的寺院。中央大佛塔一般認為是納黎萱大帝擊敗緬甸軍後所建，用來紀念勝利。佛塔四周一整排披著黃袍的坐佛是這裡最經典的畫面，另有一尊臥佛。",
+     "see": [
+      "中央大佛塔：可以爬上階梯，從上面看整座寺院",
+      "圍著佛塔、披著黃袍的一整排坐佛",
+      "戶外的臥佛",
+      "至今仍有僧侶住在這裡的寺院"
+     ],
+     "howto": "至今仍是在使用的寺廟，要遮肩、遮膝；門票 20 泰銖。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Wat+Yai+Chai+Mongkhon",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Wat+Yai+Chai+Mongkhon",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://go.ayutthaya.go.th/?p=1875",
+       "label": "大城府觀光網"
+      },
+      {
+       "href": "https://www.renown-travel.com/historicalsites/ayutthaya/wat-yai-chai-mongkhon.html",
+       "label": "Renown Travel"
+      }
+     ]
+    },
+    {
+     "id": "nakhonluang",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"高棉式石造宮殿插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><rect x=\"40\" y=\"88\" width=\"240\" height=\"50\" fill=\"var(--i-stone)\"/><g fill=\"var(--i-dark)\" opacity=\".45\"><rect x=\"62\" y=\"100\" width=\"18\" height=\"38\"/><rect x=\"100\" y=\"100\" width=\"18\" height=\"38\"/><rect x=\"202\" y=\"100\" width=\"18\" height=\"38\"/><rect x=\"240\" y=\"100\" width=\"18\" height=\"38\"/></g><path d=\"M145 88V58Q160 28 175 58V88Z\" fill=\"var(--i-brick)\"/><path d=\"M150 58Q160 18 170 58Z\" fill=\"var(--i-brick)\"/><rect x=\"152\" y=\"70\" width=\"16\" height=\"18\" fill=\"var(--i-dark)\" opacity=\".5\"/><rect y=\"138\" width=\"320\" height=\"32\" fill=\"var(--i-water)\"/><path d=\"M0 150Q20 146 40 150T80 150T120 150T160 150T200 150T240 150T280 150T320 150\" stroke=\"var(--i-cream)\" fill=\"none\" opacity=\".6\"/></svg>",
+     "day": "12/26（六）14:00",
+     "title": "Prasat Nakhon Luang",
+     "sub": "ปราสาทนครหลวง",
+     "fee": "免門票",
+     "free": true,
+     "origin": "1631 年巴塞通王下令興建，是國王前往北邊佛足寺朝聖途中歇腳的行宮。王室編年史記載國王派工匠去臨摹吳哥的建築；近年學者研究認為，它最像的其實是吳哥城裡的巴普昂寺（Baphuon）。位在巴塞河畔，遊客比主島古蹟少很多。",
+     "see": [
+      "層層往上收的高棉式台基和迴廊",
+      "跟柴瓦塔那蘭寺同一位國王、同一時期，傍晚可以對照著看",
+      "巴塞河畔的安靜風景"
+     ],
+     "howto": "免費參觀，約 06:00～18:00 開放。在大城主島北方約 30 分車程，若午餐延誤可以先刪這站。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Prasat+Nakhon+Luang",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Prasat+Nakhon+Luang",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://www.ayutthaya-history.com/Royal_Residences_PrasatNakhonLuang.html",
+       "label": "Ayutthaya Historical Research"
+      },
+      {
+       "href": "https://bangkokpost.com/travel/2050779/a-giant-in-size-and-importance",
+       "label": "Bangkok Post"
+      },
+      {
+       "href": "https://so04.tci-thaijo.org/index.php/NAJUA-Arch/article/view/150764",
+       "label": "建築學術論文"
+      }
+     ]
+    },
+    {
+     "id": "chaiwat",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"河畔高棉式塔群夕陽插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky2)\"/><circle cx=\"250\" cy=\"70\" r=\"26\" fill=\"var(--i-sun)\"/><g fill=\"var(--i-dark)\" opacity=\".85\"><path d=\"M150 120V50Q160 20 170 50V120Z\"/><rect x=\"156\" y=\"16\" width=\"8\" height=\"14\"/><path d=\"M100 120V78Q107 60 114 78V120Z\"/><path d=\"M206 120V78Q213 60 220 78V120Z\"/><path d=\"M70 120V92Q76 80 82 92V120Z\"/><path d=\"M238 120V92Q244 80 250 92V120Z\"/><rect x=\"50\" y=\"118\" width=\"220\" height=\"12\"/></g><rect y=\"130\" width=\"320\" height=\"40\" fill=\"var(--i-water)\"/><path d=\"M200 140H300M220 150H290M235 160H275\" stroke=\"var(--i-sun)\" stroke-width=\"3\" opacity=\".7\"/></svg>",
+     "day": "12/26（六）16:15",
+     "title": "柴瓦塔那蘭寺",
+     "sub": "Wat Chaiwatthanaram",
+     "fee": "門票 ฿50／人",
+     "free": false,
+     "origin": "1630 年巴塞通王為紀念母親所建，中央高聳的高棉式主塔象徵宇宙中心的須彌山，四周環繞小塔。寺院面向昭披耶河，是大城看夕陽最有名的地方。",
+     "see": [
+      "中央高棉式主塔（象徵須彌山）和四周的小塔",
+      "迴廊上一整排坐佛遺跡",
+      "面向昭披耶河，夕陽從塔後面落下"
+     ],
+     "howto": "園區約 18:00 關門；日落約 17:50，之後到 Mayura's House 接著看夕陽。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Wat+Chaiwatthanaram+sunset",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Wat+Chaiwatthanaram",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Wat_Chaiwatthanaram",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://www.ayutthaya-history.com/Temples_Ruins_ChaiWatthanaram.html",
+       "label": "Ayutthaya Historical Research"
+      }
+     ]
+    },
+    {
+     "id": "mahathat",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"樹根包覆佛頭插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-green)\" opacity=\".35\"/><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\" opacity=\".5\"/><path d=\"M0 0H320V40Q240 70 160 50Q80 30 0 60Z\" fill=\"var(--i-green)\"/><g fill=\"none\" stroke=\"var(--i-wood)\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M80 40Q110 90 120 170\"/><path d=\"M240 40Q210 90 200 170\"/><path d=\"M160 50Q150 70 130 90\"/><path d=\"M160 50Q172 70 190 90\"/></g><circle cx=\"160\" cy=\"112\" r=\"34\" fill=\"var(--i-stone)\"/><path d=\"M128 100Q160 70 192 100Q186 84 160 80Q134 84 128 100Z\" fill=\"var(--i-dark)\" opacity=\".55\"/><g stroke=\"var(--i-dark)\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\" opacity=\".75\"><path d=\"M144 112Q150 115 154 112\"/><path d=\"M166 112Q170 115 176 112\"/><path d=\"M152 132Q160 136 168 132\"/><path d=\"M160 116V126\"/></g><g fill=\"none\" stroke=\"var(--i-wood)\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M120 120Q105 140 110 170\"/><path d=\"M200 120Q215 140 210 170\"/><path d=\"M140 82Q135 70 145 60\"/></g></svg>",
+     "day": "12/27（日）10:00",
+     "title": "瑪哈泰寺",
+     "sub": "Wat Mahathat・樹中佛頭",
+     "fee": "門票 ฿50／人",
+     "free": false,
+     "origin": "建於 14 世紀，曾是大城最重要的寺院之一，1767 年遭緬甸軍焚毀。最出名的是被菩提樹根層層包住的佛頭，據說是佛像毀壞後落地，多年來被樹根慢慢抱起。",
+     "see": [
+      "被菩提樹根包住的佛頭",
+      "倒塌主塔留下的巨大地基",
+      "一排排沒有頭的佛像，見證 1767 年的戰火"
+     ],
+     "howto": "與佛頭合照時要蹲低，頭不能高過佛頭；早上 8 點開放，越早人越少。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Wat+Mahathat+Ayutthaya+Buddha+head+tree",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Wat+Mahathat+Ayutthaya",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Wat_Mahathat_(Ayutthaya)",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://ayutthaya-history.com/Temples_Ruins_MahaThat.html",
+       "label": "Ayutthaya Historical Research"
+      }
+     ]
+    },
+    {
+     "id": "ratchaburana",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"可攀登的主塔與地下室插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><path d=\"M140 120V52Q160 8 180 52V120Z\" fill=\"var(--i-brick)\"/><rect x=\"155\" y=\"2\" width=\"10\" height=\"14\" fill=\"var(--i-brick)\"/><rect x=\"110\" y=\"104\" width=\"100\" height=\"16\" fill=\"var(--i-stone)\"/><path d=\"M122 104L148 74H172L198 104Z\" fill=\"var(--i-stone)\"/><g stroke=\"var(--i-cream)\" stroke-width=\"2\"><path d=\"M150 100H170M152 94H168M154 88H166M156 82H164\"/></g><rect x=\"40\" y=\"120\" width=\"240\" height=\"50\" fill=\"var(--i-dark)\" opacity=\".75\"/><rect x=\"140\" y=\"132\" width=\"40\" height=\"26\" fill=\"var(--i-gold)\"/><path d=\"M144 132L160 122L176 132Z\" fill=\"var(--i-gold)\"/></svg>",
+     "day": "12/27（日）10:45",
+     "title": "Wat Ratchaburana",
+     "sub": "วัดราชบูรณะ",
+     "fee": "門票 ฿50／人",
+     "free": false,
+     "origin": "1424 年由博隆摩拉嘉二世興建，地點是兩位兄長為爭王位決鬥而雙雙身亡的火化處。主塔的地下室曾出土大批黃金寶物，現在收藏在附近的昭善帕雅國家博物館。",
+     "see": [
+      "保存得很完整的高棉式主塔",
+      "主塔地下室的古老壁畫",
+      "想看出土的黃金：昭善帕雅國家博物館的黃金寶物館展出 2,000 多件"
+     ],
+     "howto": "就在瑪哈泰寺對面，步行 5 分。主塔可以爬上去，階梯陡，穿好走的鞋。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Wat+Ratchaburana+Ayutthaya",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Wat+Ratchaburana+Ayutthaya",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Wat_Ratchaburana,_Ayutthaya",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://bangkokpost.com/travel/2513256/treasures-of-the-past",
+       "label": "Bangkok Post"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "region": "曼谷・河西岸與老城",
+   "spots": [
+    {
+     "id": "huatakhe",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"運河木屋與小船插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><g fill=\"var(--i-wood)\"><rect x=\"10\" y=\"60\" width=\"90\" height=\"50\"/><rect x=\"110\" y=\"70\" width=\"80\" height=\"40\"/><rect x=\"200\" y=\"58\" width=\"110\" height=\"52\"/></g><g fill=\"var(--i-brick)\"><path d=\"M5 60L55 32L105 60Z\"/><path d=\"M105 70L150 46L195 70Z\"/><path d=\"M195 58L255 30L315 58Z\"/></g><g fill=\"var(--i-cream)\" opacity=\".8\"><rect x=\"30\" y=\"76\" width=\"16\" height=\"16\"/><rect x=\"64\" y=\"76\" width=\"16\" height=\"16\"/><rect x=\"140\" y=\"84\" width=\"20\" height=\"14\"/><rect x=\"226\" y=\"74\" width=\"18\" height=\"18\"/><rect x=\"266\" y=\"74\" width=\"18\" height=\"18\"/></g><g stroke=\"var(--i-wood)\" stroke-width=\"4\"><path d=\"M20 110V128M60 110V128M100 110V128M140 110V128M220 110V128M280 110V128\"/></g><rect y=\"122\" width=\"320\" height=\"48\" fill=\"var(--i-water)\"/><path d=\"M110 140H230L216 154H124Z\" fill=\"var(--i-red)\"/><path d=\"M150 140V128L156 134L162 128V140Z\" fill=\"var(--i-dark)\"/><circle cx=\"156\" cy=\"136\" r=\"3\" fill=\"var(--i-dark)\"/><path d=\"M176 140L196 112\" stroke=\"var(--i-wood)\" stroke-width=\"3\"/></svg>",
+     "day": "12/25（五）15:30",
+     "title": "Hua Takhe 老市場",
+     "sub": "ตลาดหัวตะเข้・拉卡邦",
+     "fee": "免門票（貓貓船已預訂）",
+     "free": true,
+     "origin": "位在機場西邊、三條運河交會處的老社區，從前沒有馬路，大家靠船進出。保存下來的百年木造店屋，近年陸續改成咖啡店、藝廊和小店，步調很慢，很適合抵達日暖身。17:20 接著搭已預訂的貓咪划船。",
+     "see": [
+      "老街入口的高橋，站上去看整條運河",
+      "Si Yaek Huatakhe：百年老屋改成的咖啡民宿（貓貓船在這裡報到）",
+      "兩層樓的木造店屋和偶爾經過的長尾船"
+     ],
+     "howto": "店家傍晚陸續收攤，先逛市場再去划船。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Hua+Takhe+Old+Market",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Hua+Takhe+Old+Market",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Hua_Takhe",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://www.bangkokpost.com/travel/1881955/sleepy-community-wakes-up",
+       "label": "Bangkok Post"
+      },
+      {
+       "href": "https://sawasdee.thaiairways.com/hua-takhe/",
+       "label": "泰航 Sawasdee"
+      }
+     ]
+    },
+    {
+     "id": "paknam",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"白色大塔與綠色玻璃塔插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><rect x=\"80\" y=\"70\" width=\"160\" height=\"100\" fill=\"var(--i-cream)\"/><g fill=\"var(--i-sky)\" opacity=\".9\"><rect x=\"96\" y=\"90\" width=\"18\" height=\"24\"/><rect x=\"128\" y=\"90\" width=\"18\" height=\"24\"/><rect x=\"174\" y=\"90\" width=\"18\" height=\"24\"/><rect x=\"206\" y=\"90\" width=\"18\" height=\"24\"/></g><rect x=\"140\" y=\"130\" width=\"40\" height=\"40\" fill=\"var(--i-gold)\"/><path d=\"M100 70Q160 0 220 70Z\" fill=\"var(--i-cream)\"/><path d=\"M134 50Q160 14 186 50Z\" fill=\"#3E9C7E\"/><path d=\"M144 42Q160 22 176 42\" stroke=\"var(--i-cream)\" stroke-width=\"2\" fill=\"none\" opacity=\".7\"/><rect x=\"156\" y=\"4\" width=\"8\" height=\"18\" fill=\"var(--i-gold)\"/></svg>",
+     "day": "備選・目前不在行程中",
+     "title": "水門寺",
+     "sub": "Wat Paknam Phasi Charoen",
+     "fee": "免門票",
+     "free": true,
+     "origin": "河西岸的大寺院，白色大佛塔的頂樓供著一座綠色玻璃小塔，天花板畫滿佛教宇宙觀的圖案，是近年曼谷最熱門的拍照點之一。寺外還有一尊巨大的金色坐佛。",
+     "see": [
+      "5 樓的綠色玻璃佛塔和畫滿宇宙圖案的天花板",
+      "寺外巨大的金色坐佛"
+     ],
+     "howto": "玻璃塔在 5 樓；要遮肩、遮膝，進殿脫鞋。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Wat+Paknam+glass+stupa",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Wat+Paknam+Bhasicharoen",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Wat_Paknam_Bhasicharoen",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://www.bangkokpost.com/life/travel/2122375/a-place-of-temples-and-kings",
+       "label": "Bangkok Post"
+      }
+     ]
+    },
+    {
+     "id": "onlokyun",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"老式早餐店插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-cream)\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"30\" fill=\"var(--i-teal, var(--i-green))\"/><g fill=\"var(--i-wood)\"><rect x=\"30\" y=\"110\" width=\"260\" height=\"10\"/><rect x=\"50\" y=\"120\" width=\"8\" height=\"50\"/><rect x=\"262\" y=\"120\" width=\"8\" height=\"50\"/></g><ellipse cx=\"120\" cy=\"104\" rx=\"46\" ry=\"10\" fill=\"var(--i-stone)\"/><circle cx=\"106\" cy=\"98\" r=\"11\" fill=\"#FFFFFF\"/><circle cx=\"106\" cy=\"98\" r=\"5\" fill=\"var(--i-sun)\"/><rect x=\"122\" y=\"92\" width=\"26\" height=\"8\" rx=\"4\" fill=\"var(--i-red)\"/><rect x=\"190\" y=\"84\" width=\"34\" height=\"22\" rx=\"3\" fill=\"var(--i-sun)\"/><rect x=\"190\" y=\"84\" width=\"34\" height=\"6\" rx=\"2\" fill=\"var(--i-wood)\" opacity=\".5\"/><path d=\"M244 76H262V106H244Z\" fill=\"var(--i-wood)\"/><path d=\"M262 84Q272 90 262 98\" stroke=\"var(--i-wood)\" stroke-width=\"3\" fill=\"none\"/><g fill=\"var(--i-green)\"><rect x=\"40\" y=\"40\" width=\"20\" height=\"30\"/><rect x=\"66\" y=\"40\" width=\"20\" height=\"30\"/><rect x=\"92\" y=\"40\" width=\"20\" height=\"30\"/></g></svg>",
+     "day": "備選・目前不在行程中",
+     "title": "安樂園",
+     "sub": "On Lok Yun・ออน ล๊อก หยุ่น",
+     "fee": "",
+     "free": false,
+     "origin": "1933 年開業的老派早餐店，店內陳設幾十年沒變。招牌是荷包蛋配香腸火腿的泰式西餐早餐，還有咖椰吐司和熱奶茶，搭配免費續杯的茉莉花茶。",
+     "see": [
+      "荷包蛋配香腸火腿的泰式西餐早餐",
+      "咖椰吐司和熱奶茶"
+     ],
+     "howto": "每天 06:00～14:30；離 MRT Sam Yot 站很近，早到不用排隊。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=On+Lok+Yun+Bangkok",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=On+Lok+Yun+Bangkok",
+       "label": "地圖"
+      }
+     ],
+     "sources": [],
+     "srcNote": "備選景點，目前沒放資料來源。"
+    },
+    {
+     "id": "songwat",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"中國城老街與倉庫插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><g fill=\"var(--i-stone)\"><rect x=\"0\" y=\"50\" width=\"70\" height=\"120\"/><rect x=\"70\" y=\"40\" width=\"80\" height=\"130\"/><rect x=\"150\" y=\"56\" width=\"70\" height=\"114\"/><rect x=\"220\" y=\"44\" width=\"100\" height=\"126\"/></g><g fill=\"var(--i-dark)\" opacity=\".35\"><rect x=\"12\" y=\"70\" width=\"18\" height=\"24\"/><rect x=\"40\" y=\"70\" width=\"18\" height=\"24\"/><rect x=\"86\" y=\"60\" width=\"18\" height=\"24\"/><rect x=\"116\" y=\"60\" width=\"18\" height=\"24\"/><rect x=\"164\" y=\"76\" width=\"16\" height=\"22\"/><rect x=\"190\" y=\"76\" width=\"16\" height=\"22\"/><rect x=\"236\" y=\"62\" width=\"20\" height=\"26\"/><rect x=\"276\" y=\"62\" width=\"20\" height=\"26\"/></g><g fill=\"var(--i-wood)\"><rect x=\"18\" y=\"122\" width=\"34\" height=\"48\"/><rect x=\"92\" y=\"118\" width=\"36\" height=\"52\"/><rect x=\"166\" y=\"124\" width=\"38\" height=\"46\"/><rect x=\"246\" y=\"120\" width=\"44\" height=\"50\"/></g><g fill=\"var(--i-red)\"><circle cx=\"70\" cy=\"40\" r=\"8\"/><circle cx=\"150\" cy=\"44\" r=\"8\"/><circle cx=\"220\" cy=\"38\" r=\"8\"/></g><path d=\"M0 34Q70 48 150 38T320 30\" stroke=\"var(--i-dark)\" fill=\"none\" opacity=\".5\"/></svg>",
+     "day": "12/28（一）下午",
+     "title": "Song Wat 街區",
+     "sub": "ถนนทรงวาด",
+     "fee": "免門票",
+     "free": true,
+     "origin": "1906 年三聘一帶大火後，拉瑪五世提議在河港旁開一條新路，就是崧越路。這裡從前是米和香料的倉庫與商行，貨櫃港出現後沒落；近年老建築陸續改成咖啡廳、選物店和小展間，新舊並存，很適合慢慢散步。",
+     "see": [
+      "百年老店和新咖啡廳比鄰的街景",
+      "Song Wat Lane：舊倉庫巷子裡的小店和咖啡",
+      "街頭藝術：比利時藝術家 ROA 畫的大象",
+      "全長約 1.2 公里，慢慢逛要好幾個小時"
+     ],
+     "howto": "我們在 Ratchawong 碼頭下船，從北往南逛向 Talat Noi。店家約 10～11 點才開，週一不少店休息；照興趣選逛就好。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Song+Wat+Road+Bangkok",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Song+Wat+Road+Bangkok",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Song_Wat",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://nationthailand.com/the-journey/cityscape/40039158",
+       "label": "Nation Thailand"
+      },
+      {
+       "href": "https://bangkokpost.com/travel/1876714/a-lesser-known-side-of-chinatown",
+       "label": "Bangkok Post"
+      }
+     ]
+    },
+    {
+     "id": "erawan",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"金色神壇與花環插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><g fill=\"var(--i-stone)\" opacity=\".5\"><rect x=\"0\" y=\"20\" width=\"60\" height=\"150\"/><rect x=\"250\" y=\"10\" width=\"70\" height=\"160\"/></g><rect x=\"110\" y=\"120\" width=\"100\" height=\"40\" fill=\"var(--i-cream)\"/><rect x=\"128\" y=\"64\" width=\"64\" height=\"58\" fill=\"var(--i-gold)\"/><path d=\"M120 64L160 20L200 64Z\" fill=\"var(--i-gold)\"/><rect x=\"156\" y=\"8\" width=\"8\" height=\"16\" fill=\"var(--i-gold)\"/><rect x=\"146\" y=\"80\" width=\"28\" height=\"40\" fill=\"var(--i-dark)\" opacity=\".4\"/><g fill=\"var(--i-sun)\"><circle cx=\"160\" cy=\"92\" r=\"9\"/></g><g fill=\"none\" stroke-width=\"5\"><path d=\"M86 120Q96 150 106 120\" stroke=\"var(--i-sun)\"/><path d=\"M214 120Q224 150 234 120\" stroke=\"var(--i-red)\"/></g><g fill=\"var(--i-cream)\"><circle cx=\"96\" cy=\"143\" r=\"4\"/><circle cx=\"224\" cy=\"143\" r=\"4\"/></g></svg>",
+     "day": "12/29（二）12:00–13:30",
+     "title": "眾神路口",
+     "sub": "四面佛・吉祥天女・象神・愛神｜Ratchaprasong",
+     "fee": "免門票（供品自費）",
+     "free": true,
+     "origin": "Ratchaprasong 路口一帶，幾乎每棟大樓前都有一座守護神壇。最有名的四面佛供奉印度教的梵天，1956 年跟著 Erawan 飯店一起興建：當年工程意外不斷，占星師建議建神壇化解，之後成為曼谷香火最旺的神壇。",
+     "see": [
+      "吉祥天女（Lakshmi）：Gaysorn 4 樓露台，掌管財富與幸福",
+      "四面佛（Erawan）：Grand Hyatt Erawan 飯店前",
+      "象神（Ganesha）：CentralWorld 前廣場，掌管智慧與事業",
+      "愛神（Trimurti）：就在象神旁邊，求姻緣可以獻紅玫瑰"
+     ],
+     "howto": "照行程順序走一圈約 1.5 小時。四面佛常見的還願方式是獻花串、木雕大象，或請壇邊的舞者跳舞答謝；花串在旁邊攤位買。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Erawan+Shrine+Bangkok",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Erawan+Shrine",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Erawan_Shrine",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://bangkokpost.com/travel/2190079/the-gods-of-ratchaprasong",
+       "label": "Bangkok Post"
+      },
+      {
+       "href": "https://www.timeout.com/bangkok/attractions/erawan-shrine",
+       "label": "Time Out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "region": "佛丕與華欣・海邊跨年",
+   "spots": [
+    {
+     "id": "khaoluang",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"洞穴天光照在佛像插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-dark)\"/><path d=\"M0 0H320V40Q250 20 200 30Q170 10 140 30Q90 18 0 44Z\" fill=\"var(--i-stone)\" opacity=\".5\"/><ellipse cx=\"170\" cy=\"22\" rx=\"22\" ry=\"8\" fill=\"var(--i-sky2)\"/><path d=\"M150 24L118 170H200L190 24Z\" fill=\"var(--i-sun)\" opacity=\".28\"/><path d=\"M160 24L140 170H178L182 24Z\" fill=\"var(--i-sun)\" opacity=\".3\"/><g fill=\"var(--i-gold)\"><path d=\"M140 150Q160 106 180 150Z\"/><circle cx=\"160\" cy=\"112\" r=\"10\"/><path d=\"M156 102Q160 90 164 102Z\"/></g><g fill=\"var(--i-gold)\" opacity=\".6\"><path d=\"M60 158Q72 132 84 158Z\"/><circle cx=\"72\" cy=\"134\" r=\"6\"/><path d=\"M240 158Q252 132 264 158Z\"/><circle cx=\"252\" cy=\"134\" r=\"6\"/></g><rect y=\"158\" width=\"320\" height=\"12\" fill=\"var(--i-stone)\" opacity=\".5\"/></svg>",
+     "day": "12/30（三）10:30",
+     "title": "拷龍穴",
+     "sub": "Tham Khao Luang・ถ้ำเขาหลวง",
+     "fee": "約 ฿10／人＋上山接駁車 ฿15（也有資料寫免費）",
+     "free": false,
+     "origin": "佛丕府的大型鐘乳石洞，洞內供奉一百多尊佛像，據說是拉瑪四世出家時很喜歡的地方。洞頂有天然開口，晴天時陽光從頂端灑下，形成一道道光束照在佛像上，是這天包車的重點。",
+     "see": [
+      "洞頂天窗灑下的光束",
+      "洞裡成排的佛像和臥佛",
+      "鐘乳石與石筍"
+     ],
+     "howto": "上午到中午光束最漂亮；平日 08:00～16:00、週末到 17:00。洞口猴子很多，食物和塑膠袋收好；是佛教聖地，肩膀和膝蓋要遮。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Tham+Khao+Luang+cave+Phetchaburi",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Tham+Khao+Luang+Phetchaburi",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://www.lovethailand.org/travel/en/11-Phetchaburi/1167-Tham-Khao-Luang-Cave.html",
+       "label": "LoveThailand"
+      },
+      {
+       "href": "https://www.lonelyplanet.com/pois/1243060",
+       "label": "Lonely Planet"
+      }
+     ]
+    },
+    {
+     "id": "khaotakiab",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"海邊山丘與立佛插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><path d=\"M140 120Q190 30 260 50Q300 70 320 110V120Z\" fill=\"var(--i-green)\"/><g fill=\"var(--i-gold)\"><rect x=\"210\" y=\"54\" width=\"14\" height=\"44\" rx=\"5\"/><circle cx=\"217\" cy=\"48\" r=\"7\"/><path d=\"M213 42Q217 32 221 42Z\"/></g><rect y=\"112\" width=\"320\" height=\"58\" fill=\"var(--i-water)\"/><path d=\"M0 150Q60 140 120 150V170H0Z\" fill=\"var(--i-sky2)\"/><g stroke=\"var(--i-cream)\" opacity=\".6\" fill=\"none\"><path d=\"M20 126Q40 122 60 126\"/><path d=\"M100 132Q120 128 140 132\"/><path d=\"M160 124Q180 120 200 124\"/></g><g fill=\"var(--i-wood)\"><circle cx=\"70\" cy=\"146\" r=\"6\"/><ellipse cx=\"80\" cy=\"152\" rx=\"10\" ry=\"7\"/><path d=\"M88 152Q100 150 98 140\" stroke=\"var(--i-wood)\" stroke-width=\"3\" fill=\"none\"/></g></svg>",
+     "day": "12/30（三）12:45–15:30",
+     "title": "筷子山與山邊佛像",
+     "sub": "Khao Takiab・เขาตะเกียบ",
+     "fee": "免門票",
+     "free": true,
+     "origin": "華欣海灘最南端的小山（筷子山），山腳海邊立著一尊約 20 公尺高、面向大海的金色立佛，是華欣的地標。山頂有寺廟，山腳一帶聚集了 Air Space、Skoop Beach Café 等海邊咖啡店。",
+     "see": [
+      "面海的金色立佛",
+      "山頂 Wat Khao Lad 的觀景點，天氣好看得到七岩",
+      "華欣最漂亮的一段沙灘"
+     ],
+     "howto": "猴子很多，別拿著食物走；想上山看風景可以叫車上去，不用爬很陡的階梯。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Khao+Takiab+standing+Buddha",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Khao+Takiab+Hua+Hin",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://www.lonelyplanet.com/thailand/hua-hin/attractions/khao-takiab/a/poi-sig/1583340/357806",
+       "label": "Lonely Planet"
+      },
+      {
+       "href": "https://renown-travel.com/daytripshuahin/huahinmonkeymountain.html",
+       "label": "Renown Travel"
+      }
+     ]
+    },
+    {
+     "id": "huahinstation",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"紅白木造車站涼亭插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><path d=\"M90 70L160 26L230 70Z\" fill=\"var(--i-red)\"/><path d=\"M110 70L160 40L210 70Z\" fill=\"var(--i-cream)\" opacity=\".5\"/><rect x=\"100\" y=\"70\" width=\"120\" height=\"10\" fill=\"var(--i-cream)\"/><g fill=\"var(--i-red)\"><rect x=\"108\" y=\"80\" width=\"8\" height=\"54\"/><rect x=\"156\" y=\"80\" width=\"8\" height=\"54\"/><rect x=\"204\" y=\"80\" width=\"8\" height=\"54\"/></g><g fill=\"none\" stroke=\"var(--i-cream)\" stroke-width=\"3\"><path d=\"M116 84Q136 104 156 84\"/><path d=\"M164 84Q184 104 204 84\"/></g><rect x=\"90\" y=\"134\" width=\"140\" height=\"8\" fill=\"var(--i-stone)\"/><rect y=\"142\" width=\"320\" height=\"28\" fill=\"var(--i-stone)\" opacity=\".5\"/><g stroke=\"var(--i-dark)\" stroke-width=\"3\"><path d=\"M0 156H320\"/><path d=\"M0 164H320\"/></g></svg>",
+     "day": "12/31（四）10:30",
+     "title": "華欣百年火車站",
+     "sub": "Hua Hin Railway Station",
+     "fee": "免門票",
+     "free": true,
+     "origin": "泰國最漂亮的車站之一，紅白相間的木造建築很好認。月台旁的皇家候車亭原本建於拉瑪六世時期，後來遷到這裡，見證華欣作為王室避暑地的歷史。",
+     "see": [
+      "紅白相間的木造站房",
+      "皇家候車亭（原本在佛統府的 Sanam Chandra 宮，後來搬來這裡）",
+      "對面展示的退役蒸汽火車頭"
+     ],
+     "howto": "Day 7 退房、寄放行李後，10:30 來拍照，20～30 分鐘就夠。皇家候車亭一般只能從外面拍。",
+     "warn": false,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Hua+Hin+Railway+Station",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Hua+Hin+Railway+Station",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://en.wikipedia.org/wiki/Hua_Hin_railway_station",
+       "label": "Wikipedia"
+      },
+      {
+       "href": "https://renown-travel.com/daytripshuahin/trainstation.html",
+       "label": "Renown Travel"
+      },
+      {
+       "href": "https://www.lonelyplanet.com/points-of-interest/hua-hin-train-station/1243223",
+       "label": "Lonely Planet"
+      }
+     ]
+    },
+    {
+     "id": "palace",
+     "ill": "<svg class=\"ill\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"海邊高腳木造宮殿與長廊插圖\"><rect width=\"320\" height=\"170\" fill=\"var(--i-sky)\"/><circle cx=\"272\" cy=\"36\" r=\"17\" fill=\"var(--i-sun)\"/><rect y=\"122\" width=\"320\" height=\"48\" fill=\"var(--i-water)\"/><g fill=\"var(--i-wood)\"><rect x=\"38\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"62\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"86\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"110\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"134\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"158\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"182\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"206\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"230\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"254\" y=\"92\" width=\"5\" height=\"36\"/><rect x=\"278\" y=\"92\" width=\"5\" height=\"36\"/></g><rect x=\"30\" y=\"70\" width=\"260\" height=\"24\" fill=\"var(--i-cream)\"/><rect x=\"30\" y=\"92\" width=\"260\" height=\"5\" fill=\"var(--i-wood)\"/><path d=\"M22 72L58 50L94 72Z M108 72L160 40L212 72Z M226 72L262 50L298 72Z\" fill=\"var(--i-red)\"/><g fill=\"var(--i-dark)\" opacity=\".55\"><rect x=\"44\" y=\"76\" width=\"10\" height=\"12\"/><rect x=\"64\" y=\"76\" width=\"10\" height=\"12\"/><rect x=\"132\" y=\"76\" width=\"10\" height=\"12\"/><rect x=\"154\" y=\"76\" width=\"12\" height=\"14\"/><rect x=\"178\" y=\"76\" width=\"10\" height=\"12\"/><rect x=\"246\" y=\"76\" width=\"10\" height=\"12\"/><rect x=\"266\" y=\"76\" width=\"10\" height=\"12\"/></g></svg>",
+     "day": "01/01（五）15:00",
+     "title": "愛與希望之宮",
+     "sub": "Mrigadayavan Palace・พระราชนิเวศน์มฤคทายวัน",
+     "fee": "門票 ฿90／人（樓上導覽另購 ฿360）",
+     "free": false,
+     "origin": "1923 年拉瑪六世下令興建的海邊夏宮，位在華欣和七岩之間。整組建築架在成排的柱子上，用長長的有頂走廊串起來，讓海風穿過、通風涼爽；泰文名字的意思是「鹿園」，因為從前這一帶有很多鹿。",
+     "see": [
+      "架在柱子上、用長廊串起來的木造宮殿",
+      "面海的寢宮和海邊步道",
+      "介紹考古和建造技術的展示館"
+     ],
+     "howto": "開放日各家資料說法不一：多數寫週三休、08:30～16:30；華欣當地媒體寫只開週五至週日 09:00～16:00。1/1 是週五又是元旦，出發前一週再查一次；如果 16:00 就關門，15:00 到只剩一小時，可以考慮提早出發。王室場所要遮肩、遮膝，門口可以借或租紗籠。",
+     "warn": true,
+     "links": [
+      {
+       "cls": "",
+       "href": "https://www.google.com/search?tbm=isch&q=Mrigadayavan+Palace",
+       "label": "看照片"
+      },
+      {
+       "cls": "warm",
+       "href": "https://www.google.com/maps/search/?api=1&query=Mrigadayavan+Palace",
+       "label": "地圖"
+      }
+     ],
+     "sources": [
+      {
+       "href": "https://huahintoday.com/?p=76048",
+       "label": "Hua Hin Today"
+      },
+      {
+       "href": "https://www.lonelyplanet.com/thailand/hua-hin/attractions/mrigadayavan-palace/a/poi-sig/497242/357806",
+       "label": "Lonely Planet"
+      },
+      {
+       "href": "https://daytrip.com/discover/location/mrigadayavan-palace",
+       "label": "Daytrip"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "food": [
+  {
+   "when": "12/26 午餐",
+   "name": "大城河蝦",
+   "text": "Kung Phuean Praew。大城以炭烤大頭河蝦出名，蝦膏濃郁，週六建議訂位。"
+  },
+  {
+   "when": "12/27 午餐",
+   "name": "大城船麵",
+   "text": "Pa Lek Boat Noodle。從前在運河上划船賣的小碗湯麵，湯頭濃厚，一人通常吃好幾碗。傳統湯頭會加豬血或牛血，不吃可以先問。"
+  },
+  {
+   "when": "12/26 晚上・12/27 中午",
+   "name": "糖絲捲餅",
+   "text": "Roti Sai Mai Abeedeen，薄餅包彩色棉花糖絲，大城代表甜點，米其林必比登推介。只收現金，19:00 打烊。"
+  },
+  {
+   "when": "備選・目前不在行程中",
+   "name": "Nuttaporn 椰子冰淇淋",
+   "text": "老城區的家庭冰淇淋店，用飯勺盛冰，加花生、糯米等配料。週日公休。"
+  },
+  {
+   "when": "備選・目前不在行程中",
+   "name": "朱拉美食街",
+   "text": "Banthat Thong 路，朱拉隆功大學旁的宵夜街，傍晚才熱鬧，熱門店要排隊。"
+  },
+  {
+   "when": "01/01 晚餐",
+   "name": "正盛 Jek Pia",
+   "text": "Hannah 想吃的華欣老店，招牌是小陶鍋 jim jum。晚餐約 17:00～19:30，16:30 先去排隊。"
+  }
+ ]
+}

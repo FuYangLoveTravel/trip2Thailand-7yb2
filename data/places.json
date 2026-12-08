@@ -1,0 +1,427 @@
+{
+ "mapQuery": {
+  "Omo Maru Hua Hin": "12.712122,99.963245"
+ },
+ "photoTips": {
+  "CentralWorld：Toh-kim → P.S. I Love You by Pimara": "CentralWorld 前的廣場空間大，適合拍旅程最後一張合照。",
+  "Siam：吃吃喝喝、逛逛買買": "Siam Square 的天橋和招牌晚上最熱鬧，天橋上拍街景很有城市感。",
+  "愛與希望之宮 Mrigadayavan Palace": "整座宮殿架在成排的柚木柱子上，站在長廊中間讓柱子排在兩側，延伸感最好。",
+  "美美拍拍照": "黃色小屋配泳池藍很好拍，新年第一張合照就在這裡。",
+  "正盛 Jek Pia": "陶鍋上桌冒煙時先拍特寫，再開動。",
+  "華欣火車站 Hua Hin Railway Station": "站在紅白色的皇家候車亭前拍全身，月台和鐵軌一起入鏡；拍照時注意進站的火車。",
+  "黃色小屋 Tamago：泳池玩水": "黃色小屋配泳池藍很好拍，從高處往下拍漂浮照。",
+  "海邊散步": "日落前 15 分鐘拍側光，太陽落下後拍兩人的剪影。",
+  "睡飽吃起來・Air Space Hua Hin（午餐）": "玻璃屋裡光線柔和，適合拍半身照和餐點特寫。",
+  "海邊走走・Skoop Beach": "藍白色的店配藍白條紋衣服最搭；退後幾步把山邊佛像一起拍進去。",
+  "咖啡廳拍起來・Chaplu Cafe & Restaurant": "坐在海邊座位拍背影看海；等到 18:00 左右拍夕陽剪影。",
+  "韓式午餐・Korea Town": "Sukhumvit Plaza 滿滿的韓文招牌很有首爾感，可以在招牌下拍街拍。",
+  "Terminal 21・Mines Jewelry、Sabina": "每層樓是不同城市主題，手扶梯和樓層裝置都可以拍。",
+  "搭船前往 N5 Ratchawong 碼頭": "坐船尾拍河岸，經過鄭王廟一帶時記得拍。",
+  "崧越路 Song Wat Road：逛逛、拍拍、買買、吃吃": "找老鐵窗、木門和斑駁的牆當背景，邊走邊抓拍最自然。",
+  "泳池玩耍": "從高處往下拍泳池漂浮照，早上的光線最柔和。",
+  "拉嘉布拉那寺 Wat Ratchaburana": "爬上主塔往下拍整片遺跡；上下階梯先收好手機，注意安全。",
+  "船麵 Pa Lek Boat Noodle": "吃完把小碗疊起來拍，是船麵的經典照。",
+  "EX72 火車 → 曼谷（車程 58 分）": "靠窗拍側臉，窗外的稻田當背景。",
+  "曼谷小約會・MITR STREET": "打扮好了，進餐廳前在門口拍一張合照；頂樓看得到臥佛寺，可以拍夜景。",
+  "彎腰市集 Talat Kong Khong：吃在地小吃、逛市集": "蹲在攤位前假裝挑東西，剛好呼應「彎腰」的名字；泰式屋簷可以入鏡。",
+  "那空鑾古蹟 Prasat Nakhon Luang": "遊客少，可以拍石柱迴廊的對稱構圖。",
+  "夕陽咖啡廳 Mayura's House：休息、欣賞夕陽": "日落前 15 分鐘拍側光人像，太陽落下後改拍剪影。",
+  "糖絲捲餅 Roti Sai Mai Abeedeen-Pranom Sangaroon": "拿起一片薄餅把彩色糖絲捲起來拍特寫，店招牌當背景。",
+  "鱷魚頭百年市場 Hua Takhe Old Market": "找深色木屋和運河當背景，淺色衣服最跳；可以拍走在木棧道上的背影。",
+  "夕陽貓貓船（已訂，約 40 分）": "坐在船頭回頭看鏡頭；夕陽的暖光從側邊打過來最好看，逆光拍剪影也很美。",
+  "EX72 火車 → 曼谷（或 EX76 15:39–16:35）": "靠窗拍側臉，窗外的稻田當背景。",
+  "附近散步：拉瑪八世大橋夜景": "橋的鋼索晚上會打燈，手機開夜景模式，從河岸把整座橋拍進去。",
+  "波汶尼威寺 Wat Bowonniwet": "金色佛塔前拍全身，鏡頭放低把塔拍得更高；殿內先看有沒有禁止拍照的標示。",
+  "昭披耶河快船 → Ratchawong 碼頭": "坐船尾拍河岸，經過鄭王廟一帶時記得拍。",
+  "崧越路 Song Wat 自由逛街": "找老鐵窗、木門和斑駁的牆當背景，邊走邊抓拍最自然。",
+  "四面佛 Erawan Shrine": "以參拜為主，避開正在參拜的人，在神壇外側拍。",
+  "吉祥天女 Lakshmi Shrine": "兩人穿粉色在露台拍，金色神像和天空一起入鏡。",
+  "輝煌象神 Ganesha Shrine": "橘黃色花串和金色象神很亮，粉色衣服站旁邊很好拍；人多時拍半身就好。",
+  "Hua Takhe Old Market": "找深色木屋和運河當背景，淺色衣服最跳；可以拍走在木棧道上的背影。",
+  "貓咪划船（已訂，約 40 分）": "坐在船頭回頭看鏡頭；17:20 前後是傍晚暖光，逆光拍剪影也很好看。",
+  "彎腰市集 Talat Kong Khong：散步、逛市集": "蹲在攤位前假裝挑東西，剛好呼應「彎腰」的名字；泰式屋簷可以入鏡。",
+  "崖差蒙空寺 Wat Yai Chai Mongkhon": "站在佛像列側邊斜斜地拍，黃袍佛像排成一線很有延伸感；不要背對佛像。",
+  "Prasat Nakhon Luang": "遊客少，可以拍石柱迴廊的對稱構圖。",
+  "柴瓦塔那蘭寺 Wat Chaiwatthanaram": "站在主塔前，鏡頭放低把塔拍得更高；白色衣服在斜陽下最亮。不要攀爬古蹟。",
+  "Mayura's House：欣賞夕陽、休息": "日落前 15 分鐘拍側光人像，太陽落下後改拍剪影。",
+  "瑪哈泰寺（樹中佛頭）": "人要蹲低，請同伴把鏡頭放低平拍，頭不能高過佛頭。",
+  "Wat Ratchaburana": "爬上主塔往下拍整片遺跡；上下階梯先收好手機，注意安全。",
+  "EX76 二等冷氣火車 → 曼谷": "靠窗拍側臉，窗外的稻田當背景。",
+  "王朗市場 Wang Lang Market": "走到碼頭邊，可以拍到昭披耶河和來往的船。",
+  "水門寺 Wat Paknam": "站在綠色玻璃塔旁，鏡頭往上把天花板一起拍進去，白衣服會映出淡淡的綠光。",
+  "Terminal 21 Asok（Mines Jewelry 3F Soi 2）": "每層樓是不同城市主題，手扶梯和樓層裝置都可以拍。",
+  "安樂園 On Lok Yun": "兩人對坐拍吃早餐，再從桌面俯拍吐司、荷包蛋和奶茶。",
+  "Nuttaporn 椰子冰淇淋": "拿著冰淇淋在小店門口拍，要快，泰國的冰淇淋融得很快。",
+  "Song Wat 街區散步、選物店": "找老鐵窗、木門和斑駁的牆當背景，邊走邊抓拍最自然。",
+  "朱拉美食街（Banthat Thong）": "手機開夜景模式，用攤位招牌的燈光當背景。",
+  "拷龍穴 Tham Khao Luang": "站在光束正下方，等光最明顯時拍；曝光往下調一點，光束才會清楚。",
+  "Air Space Hua Hin：飲料、甜點、休息": "玻璃屋裡光線柔和，適合拍半身照和飲料特寫。",
+  "Skoop Beach Café 旁海灘：欣賞山邊佛像、拍照": "藍白色的店配藍白條紋衣服最搭；退後幾步把山邊佛像一起拍進去。",
+  "Chaplu Cafe & Restaurant：海邊飲料、休息": "坐在海邊座位拍背影看海；如果排在 17:00 後，可以等日落。",
+  "Villa 玩水、休息、跨年": "從高處往下拍泳池漂浮照；倒數時手機開夜景模式，煙火用連拍。",
+  "飯店早餐、海邊泳池放空": "新年第一張合照就在泳池邊拍；傍晚若經過海邊，日落後 15 分鐘的藍色天空很適合拍剪影。",
+  "Siam Square／Warrix": "在天橋上或招牌下拍街拍感；試穿 Warrix 可以在店外拍一張。",
+  "四面佛 Erawan Shrine 還願": "以參拜為主，避開正在參拜的人，在神壇外側拍。"
+ },
+ "spotOf": {
+  "Hua Hin Railway Station": "spot-huahinstation",
+  "Talat Kong Khong Bang Pa-In Ayutthaya": "spot-kongkhong",
+  "Wat Yai Chai Mongkhon": "spot-yaichai",
+  "Prasat Nakhon Luang": "spot-nakhonluang",
+  "Wat Chaiwatthanaram": "spot-chaiwat",
+  "Wat Mahathat Ayutthaya": "spot-mahathat",
+  "Wat Ratchaburana Ayutthaya": "spot-ratchaburana",
+  "Hua Takhe Old Market": "spot-huatakhe",
+  "Wat Paknam Bhasicharoen": "spot-paknam",
+  "On Lok Yun Bangkok": "spot-onlokyun",
+  "Song Wat Road Bangkok": "spot-songwat",
+  "Tham Khao Luang Phetchaburi": "spot-khaoluang",
+  "Skoop Beach Cafe Hua Hin": "spot-khaotakiab",
+  "Erawan Shrine": "spot-erawan",
+  "Lakshmi Shrine Gaysorn Village": "spot-erawan",
+  "Ganesha Shrine CentralWorld": "spot-erawan",
+  "Trimurti Shrine CentralWorld": "spot-erawan",
+  "Mrigadayavan Palace": "spot-palace"
+ },
+ "routeName": {
+  "Suvarnabhumi Airport": "素萬那普機場",
+  "Suvarnabhumi Airport Grab pick up Level 1 Gate 4": "素萬那普機場",
+  "GO Hotel Bangkok Suvarnabhumi Airport": "GO Hotel",
+  "Hua Takhe Old Market": "Hua Takhe 老市場",
+  "Si Yaek Huatakhe Cafe & Guesthouse": "貓貓船報到處",
+  "Robinson Lifestyle Lat Krabang": "Robinson 商場",
+  "Talat Kong Khong Bang Pa-In Ayutthaya": "彎腰市集",
+  "Wat Yai Chai Mongkhon": "崖差蒙空寺",
+  "Kung Phuean Praew Ayutthaya": "Kung Phuean Praew",
+  "Prasat Nakhon Luang": "那空鑾古蹟",
+  "Kunst Ayutthaya": "Kunst",
+  "Wat Chaiwatthanaram": "柴瓦塔那蘭寺",
+  "Mayura's House Ayutthaya": "Mayura's House",
+  "Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya": "糖絲捲餅",
+  "Wat Mahathat Ayutthaya": "瑪哈泰寺",
+  "Wat Ratchaburana Ayutthaya": "拉嘉布拉那寺",
+  "Pa Lek Boat Noodle Ayutthaya": "Pa Lek 船麵",
+  "Ayutthaya Railway Station": "大城火車站",
+  "The Moment Hotel Bangkok": "The Moment",
+  "Mitr Street by Ruay Mitr Tha Tien": "MITR STREET",
+  "Wang Lang Market": "王朗市場",
+  "Ratchawong Pier": "Ratchawong 碼頭",
+  "Song Wat Road Bangkok": "崧越路",
+  "restaurants Song Wat Road Bangkok": "崧越路",
+  "Z Wash laundry Thewet Bangkok": "Z Wash",
+  "Erawan Shrine": "四面佛",
+  "Lakshmi Shrine Gaysorn Village": "吉祥天女",
+  "Ganesha Shrine CentralWorld": "象神",
+  "Trimurti Shrine CentralWorld": "愛神",
+  "SuperRich Exchange @Ratchadamri": "SuperRich",
+  "Sukhumvit Plaza Korea Town Bangkok": "韓國城",
+  "Scholl Shoes Terminal 21 Asok": "Scholl",
+  "Terminal 21 Asok": "Terminal 21",
+  "Pier 21 food court Terminal 21": "Terminal 21",
+  "Tham Khao Luang Phetchaburi": "拷龍穴",
+  "Air Space Hua Hin": "Air Space",
+  "Skoop Beach Cafe Hua Hin": "Skoop Beach",
+  "Sombat Tour Hua Hin": "Sombat 巴士站",
+  "Kiang Haad Beach Hua Hin Hotel": "Kiang Haad",
+  "Chaplu Cafe Hua Hin": "Chaplu",
+  "Hua Hin Railway Station": "華欣火車站",
+  "Market Village Hua Hin": "Market Village",
+  "Omo Maru Hua Hin": "Omo Maru",
+  "Mrigadayavan Palace": "愛與希望之宮",
+  "Jek Pia Hua Hin": "Jek Pia",
+  "Kafak Sangkhaya Hua Hin": "Kafak",
+  "Southern Bus Terminal Sai Tai Mai Bangkok": "曼谷巴士站",
+  "Jace Siam Hotel Bangkok": "Jace Siam",
+  "Siam Square Bangkok": "Siam",
+  "Big C Ratchadamri": "Big C",
+  "Platinum POP Bangkok": "TOFU",
+  "CentralWorld Bangkok": "CentralWorld"
+ },
+ "routeQuery": {
+  "Z Wash laundry Thewet Bangkok": null,
+  "Si Yaek Huatakhe Cafe & Guesthouse": null,
+  "Omo Maru Hua Hin": "12.712122,99.963245",
+  "Suvarnabhumi Airport": "13.6900,100.7501",
+  "Suvarnabhumi Airport Grab pick up Level 1 Gate 4": "13.6900,100.7501",
+  "GO Hotel Bangkok Suvarnabhumi Airport": "GO Hotel Bangkok Suvarnabhumi Airport",
+  "Hua Takhe Old Market": "13.7239,100.7883",
+  "Robinson Lifestyle Lat Krabang": "Robinson Lifestyle Lat Krabang",
+  "Talat Kong Khong Bang Pa-In Ayutthaya": "ตลาดโก้งโค้ง บ้านแสงโสม",
+  "Wat Yai Chai Mongkhon": "14.3453,100.5925",
+  "Kung Phuean Praew Ayutthaya": "กุ้งเพื่อนแพรว ตลาดกลางอยุธยา",
+  "Prasat Nakhon Luang": "14.4653,100.6115",
+  "Kunst Ayutthaya": "Kunst Ayutthaya",
+  "Wat Chaiwatthanaram": "14.3430,100.5418",
+  "Mayura's House Ayutthaya": "14.3437,100.5433",
+  "Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya": "14.3429,100.5609",
+  "Wat Mahathat Ayutthaya": "14.3570,100.5675",
+  "Wat Ratchaburana Ayutthaya": "14.3588,100.5673",
+  "Pa Lek Boat Noodle Ayutthaya": "14.3570,100.5688",
+  "Ayutthaya Railway Station": "14.3562,100.5835",
+  "The Moment Hotel Bangkok": "13.7650,100.5060",
+  "Mitr Street by Ruay Mitr Tha Tien": "13.7462,100.4918",
+  "Wang Lang Market": "13.7563,100.4868",
+  "Ratchawong Pier": "13.7390,100.5030",
+  "Song Wat Road Bangkok": "13.7395,100.5065",
+  "restaurants Song Wat Road Bangkok": "13.7395,100.5065",
+  "Erawan Shrine": "13.7443,100.5404",
+  "Lakshmi Shrine Gaysorn Village": "13.7440,100.5427",
+  "Ganesha Shrine CentralWorld": "13.7468,100.5394",
+  "Trimurti Shrine CentralWorld": "13.7467,100.5397",
+  "SuperRich Exchange @Ratchadamri": "13.7492,100.5405",
+  "Sukhumvit Plaza Korea Town Bangkok": "13.7386,100.5566",
+  "Scholl Shoes Terminal 21 Asok": "13.7377,100.5603",
+  "Terminal 21 Asok": "13.7377,100.5603",
+  "Pier 21 food court Terminal 21": "13.7377,100.5603",
+  "Tham Khao Luang Phetchaburi": "13.1351,99.9329",
+  "Air Space Hua Hin": "Air Space Hua Hin",
+  "Skoop Beach Cafe Hua Hin": "Skoop Beach Cafe Hua Hin",
+  "Sombat Tour Hua Hin": "12.5505,99.9621",
+  "Kiang Haad Beach Hua Hin Hotel": "12.5566,99.9613",
+  "Chaplu Cafe Hua Hin": "Chaplu Cafe & Restaurant Hua Hin",
+  "Hua Hin Railway Station": "12.5674,99.9545",
+  "Market Village Hua Hin": "12.5553,99.9607",
+  "Mrigadayavan Palace": "12.6982,99.9632",
+  "Jek Pia Hua Hin": "12.5712,99.9585",
+  "Kafak Sangkhaya Hua Hin": "Kafak Hua Hin",
+  "Southern Bus Terminal Sai Tai Mai Bangkok": "13.7804,100.4228",
+  "Jace Siam Hotel Bangkok": "13.7466,100.5268",
+  "Siam Square Bangkok": "13.7450,100.5340",
+  "Big C Ratchadamri": "13.7476,100.5408",
+  "Platinum POP Bangkok": "13.7503,100.5406",
+  "CentralWorld Bangkok": "13.7469,100.5397"
+ },
+ "latlng": {
+  "Suvarnabhumi Airport": [
+   13.69,
+   100.7501
+  ],
+  "Suvarnabhumi Airport Grab pick up Level 1 Gate 4": [
+   13.69,
+   100.7501
+  ],
+  "GO Hotel Bangkok Suvarnabhumi Airport": [
+   13.7262,
+   100.7297
+  ],
+  "Hua Takhe Old Market": [
+   13.7239,
+   100.7883
+  ],
+  "Si Yaek Huatakhe Cafe & Guesthouse": [
+   13.7246,
+   100.7896,
+   1
+  ],
+  "Robinson Lifestyle Lat Krabang": [
+   13.7256,
+   100.73,
+   1
+  ],
+  "Talat Kong Khong Bang Pa-In Ayutthaya": [
+   14.2826,
+   100.5766
+  ],
+  "Wat Yai Chai Mongkhon": [
+   14.3453,
+   100.5925
+  ],
+  "Kung Phuean Praew Ayutthaya": [
+   14.3704,
+   100.6104
+  ],
+  "Prasat Nakhon Luang": [
+   14.4653,
+   100.6115
+  ],
+  "Kunst Ayutthaya": [
+   14.3425,
+   100.5612
+  ],
+  "Wat Chaiwatthanaram": [
+   14.343,
+   100.5418
+  ],
+  "Mayura's House Ayutthaya": [
+   14.3437,
+   100.5433,
+   1
+  ],
+  "Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya": [
+   14.3429,
+   100.5609
+  ],
+  "Wat Mahathat Ayutthaya": [
+   14.357,
+   100.5675
+  ],
+  "Wat Ratchaburana Ayutthaya": [
+   14.3588,
+   100.5673
+  ],
+  "Pa Lek Boat Noodle Ayutthaya": [
+   14.357,
+   100.5688,
+   1
+  ],
+  "Ayutthaya Railway Station": [
+   14.3562,
+   100.5835
+  ],
+  "The Moment Hotel Bangkok": [
+   13.765,
+   100.506,
+   1
+  ],
+  "Z Wash laundry Thewet Bangkok": [
+   13.7662,
+   100.5048,
+   1
+  ],
+  "Mitr Street by Ruay Mitr Tha Tien": [
+   13.7462,
+   100.4918
+  ],
+  "Wang Lang Market": [
+   13.7563,
+   100.4868
+  ],
+  "Ratchawong Pier": [
+   13.739,
+   100.503
+  ],
+  "Song Wat Road Bangkok": [
+   13.7395,
+   100.5065
+  ],
+  "restaurants Song Wat Road Bangkok": [
+   13.7395,
+   100.5065
+  ],
+  "Erawan Shrine": [
+   13.7443,
+   100.5404
+  ],
+  "Lakshmi Shrine Gaysorn Village": [
+   13.744,
+   100.5427
+  ],
+  "Ganesha Shrine CentralWorld": [
+   13.7468,
+   100.5392,
+   1
+  ],
+  "Trimurti Shrine CentralWorld": [
+   13.7467,
+   100.5398,
+   1
+  ],
+  "SuperRich Exchange @Ratchadamri": [
+   13.7492,
+   100.5405
+  ],
+  "Sukhumvit Plaza Korea Town Bangkok": [
+   13.7386,
+   100.5566
+  ],
+  "Scholl Shoes Terminal 21 Asok": [
+   13.7377,
+   100.5603
+  ],
+  "Terminal 21 Asok": [
+   13.7377,
+   100.5603
+  ],
+  "Pier 21 food court Terminal 21": [
+   13.7377,
+   100.5603
+  ],
+  "Tham Khao Luang Phetchaburi": [
+   13.1351,
+   99.9329
+  ],
+  "Air Space Hua Hin": [
+   12.533,
+   99.961,
+   1
+  ],
+  "Skoop Beach Cafe Hua Hin": [
+   12.5245,
+   99.9725,
+   1
+  ],
+  "Sombat Tour Hua Hin": [
+   12.5505,
+   99.9621
+  ],
+  "Kiang Haad Beach Hua Hin Hotel": [
+   12.5566,
+   99.9613
+  ],
+  "Chaplu Cafe Hua Hin": [
+   12.538,
+   99.969,
+   1
+  ],
+  "Hua Hin Railway Station": [
+   12.5674,
+   99.9545
+  ],
+  "Market Village Hua Hin": [
+   12.5553,
+   99.9607
+  ],
+  "Mrigadayavan Palace": [
+   12.6982,
+   99.9632
+  ],
+  "Omo Maru Hua Hin": [
+   12.7121,
+   99.9632
+  ],
+  "Jek Pia Hua Hin": [
+   12.5712,
+   99.9585,
+   1
+  ],
+  "Kafak Sangkhaya Hua Hin": [
+   12.569,
+   99.957,
+   1
+  ],
+  "Southern Bus Terminal Sai Tai Mai Bangkok": [
+   13.7804,
+   100.4228
+  ],
+  "Jace Siam Hotel Bangkok": [
+   13.7466,
+   100.5268
+  ],
+  "Siam Square Bangkok": [
+   13.745,
+   100.534
+  ],
+  "Big C Ratchadamri": [
+   13.7476,
+   100.5408
+  ],
+  "Platinum POP Bangkok": [
+   13.7503,
+   100.5406
+  ],
+  "CentralWorld Bangkok": [
+   13.7469,
+   100.5397
+  ]
+ },
+ "googleQuery": {
+  "Omo Maru Hua Hin": "12.712122,99.963245",
+  "Ganesha Shrine CentralWorld": "Ganesha Shrine, CentralWorld, Bangkok",
+  "Trimurti Shrine CentralWorld": "Trimurti Shrine, CentralWorld, Bangkok",
+  "Platinum POP Bangkok": "The Platinum Fashion Mall",
+  "Scholl Shoes Terminal 21 Asok": "Terminal 21 Asok",
+  "Pier 21 food court Terminal 21": "Terminal 21 Asok",
+  "Song Wat Road Bangkok": "Song Wat Road, Bangkok",
+  "restaurants Song Wat Road Bangkok": "Song Wat Road, Bangkok"
+ }
+}

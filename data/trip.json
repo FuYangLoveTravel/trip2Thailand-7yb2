@@ -1,0 +1,1699 @@
+{
+ "city": {
+  "bkkair": {
+   "name": "曼谷（機場）",
+   "lat": 13.69,
+   "lon": 100.75,
+   "hi": 32,
+   "lo": 23,
+   "rain": 5,
+   "q": "Bangkok weather"
+  },
+  "bkk": {
+   "name": "曼谷",
+   "lat": 13.75,
+   "lon": 100.5,
+   "hi": 32,
+   "lo": 22,
+   "rain": 5,
+   "q": "Bangkok weather"
+  },
+  "ayu": {
+   "name": "大城",
+   "lat": 14.35,
+   "lon": 100.57,
+   "hi": 32,
+   "lo": 20,
+   "rain": 5,
+   "q": "Ayutthaya weather"
+  },
+  "hh": {
+   "name": "華欣",
+   "lat": 12.57,
+   "lon": 99.96,
+   "hi": 30,
+   "lo": 22,
+   "rain": 10,
+   "q": "Hua Hin weather"
+  }
+ },
+ "hotels": {
+  "go": {
+   "name": "GO Hotel Bangkok Suvarnabhumi Airport",
+   "q": "GO Hotel Bangkok Suvarnabhumi Airport",
+   "st": "已訂"
+  },
+  "kunst": {
+   "name": "Kunst Ayutthaya",
+   "q": "Kunst Ayutthaya",
+   "st": "已訂"
+  },
+  "moment": {
+   "name": "The Moment Hotel",
+   "q": "The Moment Hotel Bangkok",
+   "st": "已訂"
+  },
+  "kiang": {
+   "name": "Kiang Haad Beach Hua Hin Hotel",
+   "q": "Kiang Haad Beach Hua Hin Hotel",
+   "st": "已訂"
+  },
+  "omo": {
+   "name": "Omo Maru（七岩 Cha-am）｜Tamago Villa",
+   "q": "Omo Maru Hua Hin",
+   "st": "已訂・988/9 ถนนไทรย้อย ซอยชะอำ 51 ชะอำ"
+  },
+  "vela": {
+   "name": "傑斯曼谷飯店 Jace Siam Hotel",
+   "q": "Jace Siam Hotel Bangkok",
+   "st": "已訂（入住 14:00、退房 12:00）"
+  }
+ },
+ "bookings": [
+  {
+   "id": "vela",
+   "t": "傑斯曼谷飯店 Jace Siam Hotel（01/02 一晚）",
+   "s": "已訂；BTS National Stadium 旁，01/03 退房後寄放行李請向櫃台確認",
+   "tag": "okay",
+   "btn": "飯店位置",
+   "url": "https://www.google.com/maps/search/?api=1&query=Jace%20Siam%20Hotel%20Bangkok"
+  },
+  {
+   "id": "ex76",
+   "t": "大城→曼谷火車（12/27，現場買票）",
+   "s": "不用事先訂：當天在大城車站買 13:57 的 EX72（二等或三等），或 15:00 Bangkok Connex（฿50）",
+   "tag": "chk",
+   "doneTxt": "已確認"
+  },
+  {
+   "id": "sombat",
+   "t": "Sombat Tour 華欣→曼谷（01/02 13:30，2 人）",
+   "s": "12:45 前報到；約 17:50 到南部巴士站或 Mo Chit 2，以車票為準",
+   "tag": "todo",
+   "btn": "Sombat Tour 官網",
+   "url": "https://www.sombattour.com/"
+  },
+  {
+   "id": "mitr",
+   "t": "MITR STREET 晚餐（12/27 17:00）",
+   "s": "17:00 訂位",
+   "tag": "todo",
+   "btn": "查詢訂位",
+   "url": "https://www.google.com/search?q=MITR%20STREET%20Bangkok%20reservation"
+  },
+  {
+   "id": "kpp",
+   "t": "Kung Phuean Praew 午餐（12/26 週六 12:30）",
+   "s": "週六中午人多，建議訂位",
+   "tag": "chk",
+   "btn": "查看店家",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kung%20Phuean%20Praew%20Ayutthaya"
+  },
+  {
+   "id": "car1",
+   "t": "包車 12/26（機場→大城）",
+   "s": "09:00 GO Hotel 出發，10 小時；超時費請向包車公司確認",
+   "tag": "okay"
+  },
+  {
+   "id": "car2",
+   "t": "包車 12/30（曼谷→華欣）",
+   "s": "08:00 The Moment 出發，10 小時，最後在 Chaplu 下車；行程順序已改，記得通知包車公司",
+   "tag": "okay"
+  },
+  {
+   "id": "cat",
+   "t": "夕陽貓貓船（12/25 17:20）",
+   "s": "17:00 到 Si Yaek Huatakhe Cafe & Guesthouse 報到，約 40 分鐘",
+   "tag": "okay"
+  },
+  {
+   "id": "stays",
+   "t": "住宿：GO Hotel、Kunst、The Moment、Kiang Haad、Omo Maru、Jace Siam",
+   "s": "6 間住宿全部已訂",
+   "tag": "okay"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-25",
+   "w": "五",
+   "title": "出發・抵達曼谷",
+   "city": "bkkair",
+   "leave": {
+    "time": "06:00",
+    "what": "從板橋出發，前往機場捷運 A8",
+    "extra": "07:25 要到桃園機場第二航廈"
+   },
+   "slogan": "搭上貓貓船，一起探險去！",
+   "side": "Watsons、Let's Relax 按摩",
+   "sideT": "19:30",
+   "items": [
+    {
+     "t": "06:00",
+     "tz": 8,
+     "p": "板橋出發 → 機場捷運 A8",
+     "tr": "—",
+     "tip": "前一晚把護照、TDAC 截圖和行李準備好"
+    },
+    {
+     "t": "07:07",
+     "e": "07:24",
+     "tz": 8,
+     "p": "機場捷運直達車 A8 → A13（機場第二航廈）",
+     "q": "Taoyuan Airport MRT Airport Terminal 2 Station",
+     "tr": "直達車約 17 分；前一班 06:52 → 07:09",
+     "tip": "兩班都來得及，搭 06:52 那班可以多一點緩衝"
+    },
+    {
+     "t": "07:25",
+     "tz": 8,
+     "p": "桃園機場第二航廈・星宇航空 JX741 報到",
+     "q": "Taoyuan International Airport Terminal 2",
+     "tr": "—",
+     "tip": "起飛前 2 小時到；可以先線上報到，現場只托運行李",
+     "key": 1
+    },
+    {
+     "t": "09:25",
+     "e": "12:35",
+     "tz": 8,
+     "p": "JX741 TPE → BKK",
+     "q": "Suvarnabhumi Airport",
+     "tr": "飛行約 4 小時（泰國比台灣慢 1 小時）",
+     "key": 1
+    },
+    {
+     "t": "12:35",
+     "p": "抵達 BKK：入境、領行李",
+     "q": "Suvarnabhumi Airport",
+     "tr": "預估約 60 分",
+     "tip": "TDAC 入境卡 QR code 先截圖；聖誕節週五人多"
+    },
+    {
+     "t": "13:35",
+     "p": "KBank 換匯 → Grab（1 樓 4 號出口）",
+     "q": "Suvarnabhumi Airport Grab pick up Level 1 Gate 4",
+     "tr": "Grab 到 GO Hotel 約 10～15 分",
+     "tip": "叫車時把上車點設在 1 樓 4 號門"
+    },
+    {
+     "t": "14:15",
+     "p": "GO Hotel 入住、放行李",
+     "q": "GO Hotel Bangkok Suvarnabhumi Airport",
+     "tr": "—",
+     "tip": "輕裝出門"
+    },
+    {
+     "t": "15:30",
+     "p": "鱷魚頭百年市場 Hua Takhe Old Market",
+     "q": "Hua Takhe Old Market",
+     "tr": "Grab 約 20～25 分",
+     "tip": "老市場店家傍晚陸續收攤，先逛再划船"
+    },
+    {
+     "t": "17:00",
+     "p": "Si Yaek Huatakhe Cafe & Guesthouse 報到",
+     "q": "Si Yaek Huatakhe Cafe & Guesthouse",
+     "tr": "步行",
+     "tip": "貓貓船在這裡報到"
+    },
+    {
+     "t": "17:20",
+     "p": "夕陽貓貓船（已訂，約 40 分）",
+     "q": "Si Yaek Huatakhe Cafe & Guesthouse",
+     "tr": "—",
+     "tip": "12/25 曼谷日落約 17:55，船上剛好看夕陽",
+     "key": 1
+    },
+    {
+     "t": "18:30",
+     "p": "回 GO Hotel，隔壁 Robinson Lifestyle 拉卡邦商場覓食",
+     "q": "Robinson Lifestyle Lat Krabang",
+     "tr": "Grab 約 15～20 分",
+     "tip": "GO Hotel 跟 Robinson Lifestyle 直接相連，餐廳、超市、藥妝都在裡面，吃完走回房間就好"
+    }
+   ],
+   "notes": [
+    "06:00 從板橋出發，機捷直達車搭 06:52 或 07:07 都可以。",
+    "聖誕節週五入境人潮多，入境時間多抓一點。",
+    "Hua Takhe 傍晚收攤，逛市場要排在划船之前。"
+   ],
+   "hotel": "go"
+  },
+  {
+   "date": "2026-12-26",
+   "w": "六",
+   "title": "曼谷 → 大城（包車）",
+   "city": "ayu",
+   "leave": {
+    "time": "09:00",
+    "what": "GO Hotel 退房，包車出發大城",
+    "extra": "08:00 開始收拾行李"
+   },
+   "slogan": "勇闖大城，上車續命！",
+   "side": "附近覓食、夜市走走",
+   "sideT": "19:30",
+   "items": [
+    {
+     "t": "08:00",
+     "p": "收拾行李",
+     "tr": "—"
+    },
+    {
+     "t": "09:00",
+     "p": "GO Hotel 退房 → 包車出發",
+     "q": "GO Hotel Bangkok Suvarnabhumi Airport",
+     "tr": "行李直接放車上",
+     "key": 1
+    },
+    {
+     "t": "09:00",
+     "e": "10:00",
+     "p": "前往大城彎腰市集",
+     "tr": "車程約 60～75 分（市集在挽巴茵附近，大城南邊）",
+     "move": 1
+    },
+    {
+     "t": "10:00",
+     "e": "10:45",
+     "p": "彎腰市集 Talat Kong Khong：吃在地小吃、逛市集",
+     "q": "Talat Kong Khong Bang Pa-In Ayutthaya",
+     "tr": "停留 45 分",
+     "tip": "週四至週日 09:00 開市（12/26 週六有開）；「彎腰」是指商品擺在地上要彎腰挑"
+    },
+    {
+     "t": "10:45",
+     "e": "11:15",
+     "p": "前往崖差蒙空寺",
+     "tr": "車程約 30 分",
+     "move": 1
+    },
+    {
+     "t": "11:15",
+     "e": "12:00",
+     "fee": 20,
+     "feeT": "฿20",
+     "p": "崖差蒙空寺 Wat Yai Chai Mongkhon",
+     "q": "Wat Yai Chai Mongkhon",
+     "tr": "停留 45 分",
+     "tip": "仍在使用的寺廟，要遮肩、遮膝；門票 20 泰銖"
+    },
+    {
+     "t": "12:00",
+     "e": "12:30",
+     "p": "前往爽吃蝦蝦",
+     "tr": "車程約 30 分",
+     "move": 1
+    },
+    {
+     "t": "12:30",
+     "e": "13:30",
+     "p": "爽吃蝦蝦・Kung Phuean Praew 大城河蝦料理",
+     "q": "Kung Phuean Praew Ayutthaya",
+     "tr": "停留 60 分",
+     "tip": "週六中午人多，建議訂位",
+     "warn": 1
+    },
+    {
+     "t": "13:30",
+     "e": "14:00",
+     "p": "前往那空鑾古蹟",
+     "tr": "車程約 30 分",
+     "move": 1
+    },
+    {
+     "t": "14:00",
+     "e": "14:45",
+     "p": "那空鑾古蹟 Prasat Nakhon Luang",
+     "q": "Prasat Nakhon Luang",
+     "tr": "停留 45 分"
+    },
+    {
+     "t": "14:45",
+     "e": "15:15",
+     "p": "前往飯店",
+     "tr": "車程約 30 分",
+     "move": 1
+    },
+    {
+     "t": "15:15",
+     "e": "15:45",
+     "p": "Kunst Ayutthaya 入住、放行李",
+     "q": "Kunst Ayutthaya",
+     "tr": "停留 30 分",
+     "tip": "先跟飯店確認 15:15 能不能入住，不行就先寄放行李"
+    },
+    {
+     "t": "15:45",
+     "e": "16:15",
+     "p": "前往柴瓦塔那蘭寺",
+     "tr": "車程約 30 分",
+     "move": 1
+    },
+    {
+     "t": "16:15",
+     "e": "17:00",
+     "fee": 50,
+     "feeT": "฿50",
+     "p": "柴瓦塔那蘭寺 Wat Chaiwatthanaram",
+     "q": "Wat Chaiwatthanaram",
+     "tr": "停留 45 分",
+     "tip": "約 18:00 關門"
+    },
+    {
+     "t": "17:00",
+     "e": "17:25",
+     "p": "前往夕陽咖啡廳",
+     "tr": "車程約 25 分",
+     "move": 1
+    },
+    {
+     "t": "17:25",
+     "e": "18:25",
+     "p": "夕陽咖啡廳 Mayura's House：休息、欣賞夕陽",
+     "q": "Mayura's House Ayutthaya",
+     "tr": "停留 60 分",
+     "tip": "12/26 大城日落約 17:57",
+     "key": 1
+    },
+    {
+     "t": "18:25",
+     "e": "18:35",
+     "p": "前往糖絲捲餅",
+     "tr": "車程約 10 分",
+     "move": 1
+    },
+    {
+     "t": "18:35",
+     "p": "糖絲捲餅 Roti Sai Mai Abeedeen-Pranom Sangaroon",
+     "q": "Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya",
+     "tr": "停留約 20 分",
+     "tip": "米其林必比登推介，只收現金；19:00 打烊，常要排隊，到了先買",
+     "warn": 1
+    },
+    {
+     "t": "19:00",
+     "p": "返回 Kunst Ayutthaya，包車結束",
+     "q": "Kunst Ayutthaya",
+     "tr": "包車共 10 小時",
+     "key": 1
+    }
+   ],
+   "notes": [
+    "想搶 EX72 的二等冷氣座，可以今天用 D-Ticket 再試一次；買不到也沒關係，明天到車站現場買。",
+    "糖絲捲餅是新加的一站，記得告訴包車公司；包車 09:00–19:00 剛好 10 小時，沒有緩衝。",
+    "糖絲捲餅 19:00 打烊、只收現金，晚到可能買不到，先準備好泰銖零錢。",
+    "彎腰市集只在週四至週日營業，12/26 週六有開。",
+    "寺廟參觀請穿遮肩、過膝的衣物。"
+   ],
+   "hotel": "kunst"
+  },
+  {
+   "date": "2026-12-27",
+   "w": "日",
+   "title": "古城最後巡禮 → 曼谷小約會",
+   "city": "ayu",
+   "leave": {
+    "time": "09:30",
+    "what": "Kunst 退房、寄放行李，出門逛古城",
+    "extra": "12:30 回飯店取行李，12:45 到大城火車站買 13:57 的 EX72"
+   },
+   "slogan": "火車初體驗，浪漫不誤點！",
+   "side": "曼谷老城散步、夜騎 MuvMi",
+   "sideT": "19:00",
+   "items": [
+    {
+     "t": "08:30",
+     "p": "早餐 → 整理行李",
+     "q": "Kunst Ayutthaya",
+     "tr": "—"
+    },
+    {
+     "t": "09:30",
+     "p": "Kunst 退房、寄放行李",
+     "q": "Kunst Ayutthaya",
+     "tr": "—",
+     "tip": "先跟飯店確認行李可以寄放到中午"
+    },
+    {
+     "t": "10:00",
+     "fee": 50,
+     "feeT": "฿50",
+     "p": "瑪哈泰寺（樹中佛頭）",
+     "q": "Wat Mahathat Ayutthaya",
+     "tr": "嘟嘟車／Grab 約 10 分",
+     "tip": "跟佛頭合照時要蹲低，頭不能高過佛頭"
+    },
+    {
+     "t": "10:45",
+     "fee": 50,
+     "feeT": "฿50",
+     "p": "拉嘉布拉那寺 Wat Ratchaburana",
+     "q": "Wat Ratchaburana Ayutthaya",
+     "tr": "步行約 5 分",
+     "tip": "就在瑪哈泰寺對面；主塔可以爬，階梯陡"
+    },
+    {
+     "t": "11:30",
+     "p": "船麵 Pa Lek Boat Noodle",
+     "q": "Pa Lek Boat Noodle Ayutthaya",
+     "tr": "嘟嘟車／Grab",
+     "tip": "一碗份量小，可以多點幾碗"
+    },
+    {
+     "t": "12:00",
+     "p": "糖絲捲餅 Roti Sai Mai Abeedeen-Pranom Sangaroon",
+     "q": "Roti Sai Mai Abeedeen Pranom Sangaroon Ayutthaya",
+     "tr": "嘟嘟車／Grab",
+     "tip": "只收現金；可以外帶上火車"
+    },
+    {
+     "t": "12:30",
+     "p": "回 Kunst 取行李",
+     "q": "Kunst Ayutthaya",
+     "tr": "—"
+    },
+    {
+     "t": "12:45",
+     "p": "前往大城火車站，窗口現場買票",
+     "q": "Ayutthaya Railway Station",
+     "tr": "嘟嘟車約 10～15 分",
+     "tip": "窗口說要 13:57 的 EX72 到 Krung Thep Aphiwat；有二等冷氣座就買，沒有就買三等（約 ฿20，不劃位）",
+     "key": 1
+    },
+    {
+     "t": "13:57",
+     "e": "14:55",
+     "p": "EX72 火車出發 → 14:55 抵達 Krung Thep Aphiwat 曼谷中央車站",
+     "q": "Ayutthaya Railway Station",
+     "tr": "火車約 1 小時",
+     "tip": "跨年期間可能誤點；搭不到就改 15:00 Bangkok Connex（冷氣、฿50、不劃位，約 16:15 到）",
+     "warn": 1
+    },
+    {
+     "t": "15:15",
+     "p": "Grab → The Moment Hotel",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "約 25～35 分",
+     "tip": "帶著行李搭 Grab 比較方便"
+    },
+    {
+     "t": "15:55",
+     "p": "The Moment Hotel 入住、放行李",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "—",
+     "tip": "如果改搭 15:00 Bangkok Connex，約 17:00 才能入住"
+    },
+    {
+     "t": "16:10",
+     "p": "休息充電 → 梳妝打扮",
+     "tr": "—"
+    },
+    {
+     "t": "16:20",
+     "p": "重新出發",
+     "tr": "—"
+    },
+    {
+     "t": "17:00",
+     "p": "曼谷小約會・MITR STREET",
+     "q": "Mitr Street by Ruay Mitr Tha Tien",
+     "tr": "Grab／計程車約 15～20 分",
+     "tip": "在 Tha Tien 臥佛寺旁，營業 11:00～22:00；17:00 訂位",
+     "key": 1
+    }
+   ],
+   "notes": [
+    "火車網路訂不到，改成當天在大城火車站窗口現場買：13:57 的 EX72，買不到就搭 15:00 的 Bangkok Connex。",
+    "準備好泰銖現金買車票；三等車廂和 Bangkok Connex 都不劃位，行李放腳邊。",
+    "如果改搭 15:00 的車，要跟 MITR STREET 說會晚到（17:00 訂位）。",
+    "糖絲捲餅只收現金，準備好泰銖零錢。"
+   ],
+   "hotel": "moment"
+  },
+  {
+   "date": "2026-12-28",
+   "w": "一",
+   "title": "早安曼谷・王朗市場 × 崧越路",
+   "city": "bkk",
+   "leave": {
+    "time": "12:00",
+    "what": "梳洗好出門，前往王朗市場",
+    "extra": "上午早餐、泳池玩耍"
+   },
+   "slogan": "曼谷逛不膩，彩蛋自己找！",
+   "side": "Song Wat 小店探索、咖啡甜點、自由覓食",
+   "sideT": "17:00",
+   "items": [
+    {
+     "t": "09:30",
+     "p": "早餐・The Moment Hotel",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "—"
+    },
+    {
+     "t": "10:30",
+     "p": "泳池玩耍",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "—",
+     "tip": "泳池開放 07:00～19:00"
+    },
+    {
+     "t": "12:00",
+     "p": "梳洗、出門",
+     "tr": "Thewet 碼頭搭昭披耶河快船（橘旗）到 Wang Lang 約 20 分，或計程車約 20 分"
+    },
+    {
+     "t": "13:00",
+     "p": "王朗市場 Wang Lang Market",
+     "q": "Wang Lang Market",
+     "tr": "在 Wang Lang 碼頭下船",
+     "tip": "午餐就在市場吃小吃；越晚攤位越少",
+     "key": 1
+    },
+    {
+     "t": "15:00",
+     "p": "搭船前往 N5 Ratchawong 碼頭",
+     "q": "Ratchawong Pier",
+     "tr": "昭披耶河快船約 15～20 分",
+     "tip": "沿途會經過鄭王廟一帶"
+    },
+    {
+     "t": "16:00",
+     "p": "崧越路 Song Wat Road：逛逛、拍拍、買買、吃吃",
+     "q": "Song Wat Road Bangkok",
+     "tr": "Ratchawong 碼頭下船就到",
+     "tip": "週一不少小店公休，想去的店先查營業時間",
+     "warn": 1,
+     "key": 1
+    }
+   ],
+   "notes": [
+    "12/28 是週一：Song Wat 不少小店和部分路邊攤公休，出發前查一下想去的店。",
+    "上午玩水，出門前換好當天的穿搭。"
+   ],
+   "hotel": "moment"
+  },
+  {
+   "date": "2026-12-29",
+   "w": "二",
+   "title": "早安曼谷・眾神路口 × Asok",
+   "city": "bkk",
+   "leave": {
+    "time": "11:15",
+    "what": "取回衣服後出門，搭計程車去 SuperRich 換錢",
+    "extra": "09:30 先把衣服送去 Z Wash"
+   },
+   "slogan": "誠心參拜，眾神加持",
+   "slogan2": "健康 +999・運氣 +999・財富 +999",
+   "side": "SW1 Market、按摩（Makkha Health & Spa）",
+   "sideT": "18:30",
+   "items": [
+    {
+     "t": "09:30",
+     "p": "自助洗衣・Z Wash",
+     "q": "Z Wash laundry Thewet Bangkok",
+     "tr": "飯店附近",
+     "tip": "洗＋烘約 1～1.5 小時；備好零錢或手機 QR 付款",
+     "key": 1
+    },
+    {
+     "t": "09:50",
+     "p": "早餐・The Moment Hotel",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "—"
+    },
+    {
+     "t": "10:30",
+     "p": "梳妝打扮",
+     "tr": "—",
+     "tip": "今天參拜，兩人都穿粉色"
+    },
+    {
+     "t": "11:00",
+     "p": "取回衣服・Z Wash",
+     "q": "Z Wash laundry Thewet Bangkok",
+     "tr": "—"
+    },
+    {
+     "t": "11:45",
+     "p": "換錢・SuperRich",
+     "q": "SuperRich Exchange @Ratchadamri",
+     "tr": "計程車約 25～30 分",
+     "tip": "記得帶護照，換匯要用"
+    },
+    {
+     "t": "12:00",
+     "p": "四大天王、吉祥天女・Lakshmi Shrine",
+     "q": "Lakshmi Shrine Gaysorn Village",
+     "tr": "步行約 5 分",
+     "tip": "吉祥天女在 Gaysorn 4F 露台"
+    },
+    {
+     "t": "12:30",
+     "p": "四面佛・Erawan Shrine",
+     "q": "Erawan Shrine",
+     "tr": "步行約 3 分",
+     "tip": "花串、香燭在旁邊攤位買；人多時排隊參拜",
+     "key": 1
+    },
+    {
+     "t": "13:00",
+     "p": "象神・Ganesha Shrine",
+     "q": "Ganesha Shrine CentralWorld",
+     "tr": "步行約 5 分",
+     "tip": "在 CentralWorld 前廣場；供品可用香蕉、甜點、紅色或黃色花"
+    },
+    {
+     "t": "13:30",
+     "p": "愛神・Trimurti Shrine",
+     "q": "Trimurti Shrine CentralWorld",
+     "tr": "步行 1 分",
+     "tip": "就在象神旁邊；求愛情可供紅玫瑰"
+    },
+    {
+     "t": "14:30",
+     "p": "韓式午餐・Korea Town",
+     "q": "Sukhumvit Plaza Korea Town Bangkok",
+     "tr": "BTS Chit Lom → Asok（3 站）約 10 分",
+     "tip": "韓國城在 Sukhumvit Soi 12 的 Sukhumvit Plaza"
+    },
+    {
+     "t": "15:30",
+     "p": "KAO 代言的鞋鞋・Scholl Shoes",
+     "q": "Scholl Shoes Terminal 21 Asok",
+     "tr": "Asok 一帶步行",
+     "tip": "出發前查一下最近的門市"
+    },
+    {
+     "t": "16:30",
+     "p": "Terminal 21・Mines Jewelry、Sabina",
+     "q": "Terminal 21 Asok",
+     "tr": "步行",
+     "tip": "Mines Jewelry 在 3F Soi 2；商場約 10:00～22:00",
+     "key": 1
+    }
+   ],
+   "notes": [
+    "眾神路口（四面佛、吉祥天女、象神、愛神）都在步行範圍內；參拜要遮肩過膝，供品在現場攤位買就好。",
+    "粉色是週二的幸運色，剛好配合吉祥天女。",
+    "早上洗好前 4 天的衣服，後半段行程的內搭、褲子和外套可以重複穿。"
+   ],
+   "hotel": "moment"
+  },
+  {
+   "date": "2026-12-30",
+   "w": "三",
+   "title": "今天要早起・曼谷 → 華欣（包車）",
+   "city": "hh",
+   "leave": {
+    "time": "08:00",
+    "what": "包車從 The Moment 出發華欣",
+    "extra": "06:30 收拾行李、退房；07:30 早餐"
+   },
+   "slogan": "早起上車，華欣我們來啦！",
+   "side": "Cicada Market、Tamarind Market（視營業情況）",
+   "sideT": "18:00",
+   "items": [
+    {
+     "t": "06:30",
+     "p": "收拾行李 → 退房",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "—"
+    },
+    {
+     "t": "07:30",
+     "p": "早餐・The Moment Hotel",
+     "q": "The Moment Hotel Bangkok",
+     "tr": "—",
+     "tip": "先確認早餐幾點開始，來不及可以請飯店準備外帶"
+    },
+    {
+     "t": "08:00",
+     "p": "包車出發華欣",
+     "tr": "行李直接放車上",
+     "key": 1
+    },
+    {
+     "t": "08:00",
+     "e": "10:15",
+     "p": "前往佛丕拷龍穴",
+     "tr": "車程約 2 小時 15 分；12/30 出城車多，可能要 2.5～3 小時",
+     "move": 1
+    },
+    {
+     "t": "10:15",
+     "e": "11:15",
+     "fee": 25,
+     "feeT": "約 ฿10＋接駁車 ฿15",
+     "p": "拷龍穴 Tham Khao Luang",
+     "q": "Tham Khao Luang Phetchaburi",
+     "tr": "停留 60 分",
+     "tip": "上午到中午光束最美；洞口有猴子，不要拿食物",
+     "key": 1
+    },
+    {
+     "t": "11:15",
+     "e": "12:45",
+     "p": "前往華欣筷子山一帶",
+     "tr": "車程約 1 小時 30 分",
+     "move": 1
+    },
+    {
+     "t": "12:45",
+     "e": "14:15",
+     "p": "睡飽吃起來・Air Space Hua Hin（午餐）",
+     "q": "Air Space Hua Hin",
+     "tr": "停留 90 分",
+     "tip": "泰式海鮮和西式餐點都有，11:00 開門；年底人多，建議先訂位",
+     "warn": 1
+    },
+    {
+     "t": "14:30",
+     "e": "15:15",
+     "p": "海邊走走・Skoop Beach",
+     "q": "Skoop Beach Cafe Hua Hin",
+     "tr": "車程約 10～15 分"
+    },
+    {
+     "t": "15:30",
+     "e": "16:00",
+     "p": "巴士站・Sombat Tour Hua Hin 順路換票",
+     "q": "Sombat Tour Hua Hin",
+     "tr": "車程約 15 分",
+     "tip": "先確認售票處能換 01/02 的票；順便看清楚 01/02 上車的地方"
+    },
+    {
+     "t": "16:15",
+     "e": "17:00",
+     "p": "Kiang Haad Beach 入住、放行李",
+     "q": "Kiang Haad Beach Hua Hin Hotel",
+     "tr": "車程約 10～15 分",
+     "tip": "14:00 起可入住"
+    },
+    {
+     "t": "17:15",
+     "p": "咖啡廳拍起來・Chaplu Cafe & Restaurant",
+     "q": "Chaplu Cafe Hua Hin",
+     "tr": "車程約 15 分",
+     "tip": "到這裡包車結束；營業到 19:30，12/30 華欣日落約 18:04，看完夕陽再叫 Grab",
+     "key": 1
+    }
+   ],
+   "notes": [
+    "華欣由北往南是 Kiang Haad → Sombat 巴士站 → 筷子山（Air Space、Skoop、Chaplu）；只有最後去 Chaplu 那段要往回開約 15 分。",
+    "包車 18:00 結束、日落 18:04：請司機最後在 Chaplu 放你們下車，或包車加 1 小時。",
+    "行程順序和最後下車地點都變了，記得更新給包車公司。"
+   ],
+   "hotel": "kiang"
+  },
+  {
+   "date": "2026-12-31",
+   "w": "四",
+   "title": "華欣・即將開啟耍廢模式",
+   "city": "hh",
+   "leave": {
+    "time": "10:15",
+    "what": "Kiang Haad 退房、寄放行李，出門去華欣火車站",
+    "extra": "13:00 回飯店取行李，14:00 入住 Omo Maru"
+   },
+   "slogan": "Check-in: Omo Maru",
+   "slogan2": "Check-out: 2026！",
+   "side": "外送食物、外出覓食",
+   "sideT": "19:30",
+   "items": [
+    {
+     "t": "09:00",
+     "p": "整理行李",
+     "q": "Kiang Haad Beach Hua Hin Hotel",
+     "tr": "—"
+    },
+    {
+     "t": "10:00",
+     "p": "Kiang Haad 退房、寄放行李",
+     "q": "Kiang Haad Beach Hua Hin Hotel",
+     "tr": "—",
+     "tip": "退房時請櫃台寄放到 13:00"
+    },
+    {
+     "t": "10:30",
+     "p": "華欣火車站 Hua Hin Railway Station",
+     "q": "Hua Hin Railway Station",
+     "tr": "Grab 約 10 分",
+     "tip": "紅白木造車站和皇家候車亭，參觀、拍照約 30～45 分"
+    },
+    {
+     "t": "11:30",
+     "p": "Market Village：午餐 → 糧食補給",
+     "q": "Market Village Hua Hin",
+     "tr": "Grab 約 10 分",
+     "tip": "跨年零食飲料一次買齊；泰國賣酒有時段限制，以現場為準",
+     "key": 1
+    },
+    {
+     "t": "13:00",
+     "p": "回 Kiang Haad 取行李",
+     "q": "Kiang Haad Beach Hua Hin Hotel",
+     "tr": "步行約 5 分（就在 Market Village 旁）"
+    },
+    {
+     "t": "13:15",
+     "p": "Grab → Omo Maru",
+     "q": "Omo Maru Hua Hin",
+     "tr": "Grab 約 25～30 分",
+     "tip": "Omo Maru 在七岩 Cha-am，華欣市區往北約 16 公里；就在愛與希望之宮北邊"
+    },
+    {
+     "t": "14:00",
+     "p": "Omo Maru 入住、放行李",
+     "q": "Omo Maru Hua Hin",
+     "tr": "—",
+     "key": 1
+    },
+    {
+     "t": "15:30",
+     "p": "黃色小屋 Tamago：泳池玩水",
+     "q": "Omo Maru Hua Hin",
+     "tr": "—"
+    },
+    {
+     "t": "17:30",
+     "p": "海邊散步",
+     "tr": "—",
+     "tip": "12/31 華欣日落約 18:05"
+    }
+   ],
+   "notes": [
+    "12/31 至 01/01 的重點是海邊放鬆，行程不排滿。",
+    "跨年零食飲料記得在 Market Village 先買好。"
+   ],
+   "hotel": "omo"
+  },
+  {
+   "date": "2027-01-01",
+   "w": "五",
+   "title": "早安華欣・愛與希望 × 小陶鍋",
+   "city": "hh",
+   "leave": {
+    "time": "14:50",
+    "what": "從 Omo Maru 出發去愛與希望之宮（車程約 5 分）",
+    "extra": "宮殿 16:00 停止售票；想多逛可以提早出門"
+   },
+   "slogan": "7th Anniversary",
+   "slogan2": "New Chapter Unlocked！",
+   "side": "華欣夜市、Chatsila Night Market、Patio Oldtown Market",
+   "sideT": "19:30",
+   "items": [
+    {
+     "t": "11:00",
+     "p": "早餐・Omo Maru",
+     "q": "Omo Maru Hua Hin",
+     "tr": "—"
+    },
+    {
+     "t": "12:00",
+     "p": "梳妝打扮",
+     "tr": "—",
+     "tip": "下午去皇宮，要遮肩、過膝"
+    },
+    {
+     "t": "13:00",
+     "p": "美美拍拍照",
+     "q": "Omo Maru Hua Hin",
+     "tr": "—",
+     "tip": "新年第一組合照就在黃色小屋拍"
+    },
+    {
+     "t": "15:00",
+     "fee": 90,
+     "feeT": "฿90",
+     "p": "愛與希望之宮 Mrigadayavan Palace",
+     "q": "Mrigadayavan Palace",
+     "tr": "Grab 約 5 分（在 Omo Maru 南邊約 1.6 公里）",
+     "tip": "約 08:30～16:30、16:00 停止售票，週三公休；遮肩過膝，現場可借衣服；建議帶護照",
+     "warn": 1,
+     "key": 1
+    },
+    {
+     "t": "16:30",
+     "p": "小陶鍋吃起來：提早排隊",
+     "q": "Jek Pia Hua Hin",
+     "tr": "Grab 約 25～30 分（往南回華欣市區）"
+    },
+    {
+     "t": "17:00",
+     "p": "正盛 Jek Pia",
+     "q": "Jek Pia Hua Hin",
+     "tr": "—",
+     "tip": "晚餐約 17:00～19:30，打烊前 30 分最後點餐；元旦是否照常營業要先確認",
+     "warn": 1,
+     "key": 1
+    },
+    {
+     "t": "18:30",
+     "p": "甜點是另一個胃・Kafak Hua Hin",
+     "q": "Kafak Sangkhaya Hua Hin",
+     "tr": "步行或 Grab，依店家位置",
+     "tip": "營業時間出發前確認"
+    }
+   ],
+   "notes": [
+    "愛與希望之宮離 Omo Maru 只要 5 分鐘車程；15:00 到、16:30 關門只能看約 1 小時，想看久一點可以 14:00 就出門。",
+    "宮殿和 Jek Pia 都可能因元旦調整營業時間，出發前再確認。",
+    "Jek Pia 是 Hannah 想吃的餐廳，排隊人多，16:30 先去排。"
+   ],
+   "hotel": "omo"
+  },
+  {
+   "date": "2027-01-02",
+   "w": "六",
+   "title": "華欣 → 曼谷（巴士）・Siam 夜晚",
+   "city": "bkk",
+   "leave": {
+    "time": "12:10",
+    "what": "從 Omo Maru 出發去 Sombat Tour 巴士站（Grab 約 25～30 分）",
+    "extra": "12:45 前報到，13:30 發車；Grab 提早 10 分鐘叫"
+   },
+   "slogan": "巴士向東北，快樂再翻倍！",
+   "side": "Warrix Shop、FRANK.、Super Daddy、LOFT EYES、ASAPBKK、TRES.、Ari Football",
+   "sideT": "20:15",
+   "items": [
+    {
+     "t": "09:30",
+     "p": "早餐・Omo Maru",
+     "q": "Omo Maru Hua Hin",
+     "tr": "—"
+    },
+    {
+     "t": "11:30",
+     "p": "收拾行李 → 退房",
+     "q": "Omo Maru Hua Hin",
+     "tr": "—",
+     "tip": "巴士上吃的零食飲料先準備好"
+    },
+    {
+     "t": "12:45",
+     "p": "巴士站・Sombat Tour Hua Hin 報到",
+     "q": "Sombat Tour Hua Hin",
+     "tr": "Grab 約 25～30 分",
+     "tip": "12:45 前報到",
+     "warn": 1,
+     "key": 1
+    },
+    {
+     "t": "13:30",
+     "e": "17:50",
+     "p": "Sombat Tour 巴士 → 曼谷（車程約 4 小時 20 分）",
+     "tr": "巴士",
+     "tip": "元旦收假返程潮，可能會晚到；巴士冷氣強，外套放隨身包",
+     "key": 1
+    },
+    {
+     "t": "17:50",
+     "p": "抵達 Southern 南部巴士站（Sai Tai Mai）／Chatuchak（Mo Chit 2）",
+     "q": "Southern Bus Terminal Sai Tai Mai Bangkok",
+     "tr": "—",
+     "tip": "在哪一站下車以車票為準"
+    },
+    {
+     "t": "18:00",
+     "p": "MuvMi／Grab → Jace Siam Hotel",
+     "q": "Jace Siam Hotel Bangkok",
+     "tr": "計程車約 30～45 分",
+     "tip": "帶著行李搭 Grab 比較方便"
+    },
+    {
+     "t": "18:30",
+     "p": "Jace Siam Hotel 入住、放行李",
+     "q": "Jace Siam Hotel Bangkok",
+     "tr": "—",
+     "tip": "入住時間 14:00～24:00，巴士晚到也沒關係"
+    },
+    {
+     "t": "19:00",
+     "p": "休息充電 → 重新出發",
+     "tr": "—"
+    },
+    {
+     "t": "19:15",
+     "p": "Siam：吃吃喝喝、逛逛買買",
+     "q": "Siam Square Bangkok",
+     "tr": "從飯店步行約 5 分",
+     "tip": "Warrix 約 21:00 關門，想去的話先逛",
+     "key": 1
+    }
+   ],
+   "notes": [
+    "巴士站到飯店抓 30～45 分，18:30 入住比較緊；巴士晚到的話，Siam 逛街就往後縮短。",
+    "下車站是南部巴士站或 Mo Chit 2，以車票為準，叫 Grab 前先確認位置。"
+   ],
+   "hotel": "vela"
+  },
+  {
+   "date": "2027-01-03",
+   "w": "日",
+   "title": "最後衝刺・再見曼谷",
+   "city": "bkk",
+   "leave": {
+    "time": "09:45",
+    "what": "Jace Siam 退房，帶行李搭 Grab 去 Big C",
+    "extra": "13:40 一定要出發往機場"
+   },
+   "slogan": "行李裝得滿，回憶數不完！",
+   "side": "機場貴賓室、Magic Food Point 奇蹟美食街",
+   "items": [
+    {
+     "t": "09:30",
+     "p": "整理行李 → 退房",
+     "q": "Jace Siam Hotel Bangkok",
+     "tr": "—",
+     "tip": "退房期限 12:00"
+    },
+    {
+     "t": "10:00",
+     "p": "Big C：寄放行李、買零食",
+     "q": "Big C Ratchadamri",
+     "tr": "帶行李搭 Grab 約 10～15 分",
+     "tip": "寄放處位置先問服務台；伴手禮、零食一次買齊",
+     "key": 1
+    },
+    {
+     "t": "11:00",
+     "p": "TOFU：保養、美妝",
+     "q": "Platinum POP Bangkok",
+     "tr": "步行約 10 分",
+     "tip": "在水門區 Platinum POP 百貨 1 樓"
+    },
+    {
+     "t": "12:00",
+     "p": "CentralWorld：Toh-kim → P.S. I Love You by Pimara",
+     "q": "CentralWorld Bangkok",
+     "tr": "步行約 10 分"
+    },
+    {
+     "t": "13:30",
+     "p": "回 Big C 取行李",
+     "q": "Big C Ratchadamri",
+     "tr": "CentralWorld 對面，過馬路就到"
+    },
+    {
+     "t": "13:40",
+     "p": "Grab → 素萬那普機場",
+     "q": "Suvarnabhumi Airport",
+     "tr": "約 45～60 分",
+     "tip": "週日下午車多，13:40 一定要出發",
+     "warn": 1,
+     "key": 1
+    },
+    {
+     "t": "14:40",
+     "p": "素萬那普機場・星宇航空 JX746 報到",
+     "q": "Suvarnabhumi Airport",
+     "tr": "—",
+     "tip": "有退稅單的話先辦退稅再報到"
+    },
+    {
+     "t": "17:40",
+     "p": "JX746 BKK 起飛",
+     "tr": "返台",
+     "key": 1
+    },
+    {
+     "t": "22:30",
+     "tz": 8,
+     "p": "抵達桃園機場 TPE",
+     "q": "Taoyuan International Airport Terminal 1",
+     "tr": "—",
+     "tip": "十日泰國旅行・圓滿完成！"
+    }
+   ],
+   "notes": [
+    "行李寄在 Big C，買完東西、吃完午餐再回來拿，不用回飯店。",
+    "有退稅的店記得索取退稅單，在機場辦理。",
+    "目標 14:40 前抵達 BKK。"
+   ],
+   "hotel": null
+  }
+ ],
+ "dresscode": [
+  {
+   "d": "12/25",
+   "w": "五",
+   "lucky": [
+    "藍",
+    "#4A86C8"
+   ],
+   "scene": "抵達日・Hua Takhe 木造老街＋運河划船",
+   "bg": "背景：深色木屋、綠色運河、傍晚暖光",
+   "sw": [
+    [
+     "奶油白",
+     "#F7F0E1"
+    ],
+    [
+     "天空藍",
+     "#8EC3E6"
+    ],
+    [
+     "芥末黃",
+     "#E0B13A"
+    ]
+   ],
+   "a": "奶油白亞麻襯衫＋天空藍寬褲＋草編包",
+   "b": "芥末黃洋裝，外搭白襯衫（飛機上保暖）",
+   "chips": [
+    [
+     "shoe",
+     "好走的平底鞋"
+    ],
+    [
+     "extra",
+     "飛機上穿得舒服"
+    ]
+   ],
+   "avoid": "避免深棕、墨綠：會跟木屋和河水融在一起。",
+   "short": [
+    "奶油白襯＋天空藍寬褲＋草編包",
+    "芥末黃洋裝＋白襯外搭"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "奶油白",
+     "#F7F0E1"
+    ],
+    [
+     "天空藍",
+     "#8EC3E6"
+    ]
+   ],
+   "rule": null
+  },
+  {
+   "d": "12/26",
+   "w": "六",
+   "lucky": [
+    "紫",
+    "#9B7BC4"
+   ],
+   "scene": "大城古蹟・彎腰市集、崖差蒙空寺、柴瓦塔那蘭寺夕陽",
+   "bg": "背景：磚紅遺跡、灰色石塔、一整排黃袍佛像",
+   "sw": [
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "薰衣草紫",
+     "#C9B6E4"
+    ],
+    [
+     "天空藍",
+     "#8EC3E6"
+    ]
+   ],
+   "a": "白色有袖長洋裝（過膝）＋草帽",
+   "b": "薰衣草紫襯衫＋白色長裙或寬褲",
+   "chips": [
+    [
+     "temple",
+     "寺廟日：遮肩過膝"
+    ],
+    [
+     "shoe",
+     "好穿脫的涼鞋"
+    ]
+   ],
+   "avoid": "避免磚紅、橘色、土黃：會跟遺跡和黃袍撞色。紫色剛好和橘黃色的佛袍互補。",
+   "short": [
+    "白色長洋裝＋草帽",
+    "薰衣草紫襯＋白長裙"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "薰衣草紫",
+     "#C9B6E4"
+    ]
+   ],
+   "rule": "崖差蒙空寺、柴瓦塔那蘭寺：遮肩、過膝，進殿脫鞋"
+  },
+  {
+   "d": "12/27",
+   "w": "日",
+   "lucky": [
+    "紅",
+    "#D6453D"
+   ],
+   "scene": "瑪哈泰寺、拉嘉布拉那寺、船麵和糖絲捲餅、火車回曼谷、MITR STREET 約會晚餐",
+   "bg": "背景：磚紅遺跡、火車車窗、夜晚的橋燈",
+   "sw": [
+    [
+     "寶藍",
+     "#3567B5"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "淺牛仔",
+     "#A9C1DA"
+    ]
+   ],
+   "a": "寶藍色襯衫洋裝（過膝）",
+   "b": "白 T＋寶藍寬褲＋薄針織外套",
+   "chips": [
+    [
+     "temple",
+     "進寺廟要遮肩過膝"
+    ],
+    [
+     "shoe",
+     "好走的鞋"
+    ],
+    [
+     "extra",
+     "火車冷氣強，帶外套"
+    ]
+   ],
+   "avoid": "避免綠色和磚紅：會被樹根和磚牆吃掉。寶藍在紅磚前最跳，晚上在橋燈下也很亮。",
+   "short": [
+    "寶藍襯衫洋裝",
+    "白T＋寶藍寬褲＋針織外套"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "寶藍",
+     "#3567B5"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "rule": "瑪哈泰寺、拉嘉布拉那寺：遮肩、過膝；和樹中佛頭合照要蹲低"
+  },
+  {
+   "d": "12/28",
+   "w": "一",
+   "lucky": [
+    "黃",
+    "#F2C230"
+   ],
+   "scene": "上午泳池、王朗市場、搭船遊昭披耶河、崧越路 Song Wat",
+   "bg": "背景：熱鬧市場、河景、老鐵窗和木門",
+   "sw": [
+    [
+     "櫻桃紅",
+     "#C8383F"
+    ],
+    [
+     "奶油白",
+     "#F7F0E1"
+    ],
+    [
+     "牛仔藍",
+     "#6F8FB8"
+    ]
+   ],
+   "a": "紅白格紋有袖洋裝（過膝）＋貝蕾帽",
+   "b": "奶油白襯衫＋牛仔長褲＋紅色小包",
+   "chips": [
+    [
+     "shoe",
+     "布鞋，今天走路最多"
+    ],
+    [
+     "extra",
+     "船上風大，帽子拿好"
+    ],
+    [
+     "extra",
+     "上午玩水，出門前再換裝"
+    ]
+   ],
+   "avoid": "避免全身土色：會跟老牆和木門混在一起。紅色在老街和河景前最跳。",
+   "short": [
+    "紅白格紋洋裝＋貝蕾帽",
+    "奶油白襯＋牛仔長褲＋紅小包"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "櫻桃紅",
+     "#C8383F"
+    ],
+    [
+     "奶油白",
+     "#F7F0E1"
+    ]
+   ],
+   "rule": null
+  },
+  {
+   "d": "12/29",
+   "w": "二",
+   "lucky": [
+    "粉",
+    "#F29BB0"
+   ],
+   "scene": "四面佛、吉祥天女、SuperRich 換錢、韓國城午餐、Terminal 21 逛街",
+   "bg": "背景：金色神壇、花串、韓文招牌、主題商場",
+   "sw": [
+    [
+     "粉色",
+     "#F2B8C6"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "金色（飾品）",
+     "#D4AF37"
+    ]
+   ],
+   "a": "粉色有袖洋裝（過膝）",
+   "b": "粉色上衣＋白色長褲",
+   "chips": [
+    [
+     "temple",
+     "參拜：遮肩過膝"
+    ],
+    [
+     "extra",
+     "吉祥天女這天兩人都穿粉色"
+    ],
+    [
+     "shoe",
+     "好走又好穿脫的鞋"
+    ],
+    [
+     "extra",
+     "早上先洗前 4 天的衣服"
+    ]
+   ],
+   "avoid": "避免短褲、短裙和黑色。粉色剛好也是週二的幸運色。",
+   "short": [
+    "粉色有袖洋裝",
+    "粉色上衣＋白長褲"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "粉色",
+     "#F2B8C6"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "rule": null
+  },
+  {
+   "d": "12/30",
+   "w": "三",
+   "lucky": [
+    "綠",
+    "#5BA56B"
+   ],
+   "scene": "拷龍穴光束、Air Space 午餐、Skoop 藍白海邊、Sombat 換票、Chaplu 夕陽",
+   "bg": "背景：昏暗洞穴裡的光束；藍白色海邊咖啡店",
+   "sw": [
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "海軍藍",
+     "#2E4A7D"
+    ],
+    [
+     "薄荷綠",
+     "#A8D8C2"
+    ]
+   ],
+   "a": "全白：白色寬鬆襯衫＋白色長褲（在光束裡最亮）",
+   "b": "藍白條紋襯衫＋白長褲＋薄荷綠小配件",
+   "chips": [
+    [
+     "temple",
+     "洞內有佛像：遮肩過膝"
+    ],
+    [
+     "shoe",
+     "洞穴穿防滑運動鞋，車上放涼鞋"
+    ]
+   ],
+   "avoid": "避免全身黑或深色：在洞裡會整個消失。",
+   "short": [
+    "白襯衫＋白長褲",
+    "藍白條紋襯＋白長褲"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "海軍藍",
+     "#2E4A7D"
+    ]
+   ],
+   "rule": "拷龍穴是佛教聖地：遮肩、過膝"
+  },
+  {
+   "d": "12/31",
+   "w": "四",
+   "lucky": [
+    "橘",
+    "#EE8A2B"
+   ],
+   "scene": "華欣火車站、Market Village、Villa 玩水、海邊散步、跨年夜",
+   "bg": "背景：紅白木造車站、泳池藍、海邊夕陽、倒數煙火",
+   "sw": [
+    [
+     "珊瑚橘",
+     "#F4A06B"
+    ],
+    [
+     "香檳金",
+     "#D4AF37"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "a": "白天珊瑚橘洋裝；跨年換金色亮片上衣＋白色寬褲",
+   "b": "白天白色洋裝＋橘色髮帶；跨年加金色飾品",
+   "chips": [
+    [
+     "extra",
+     "Villa 玩水：兩人同色系泳衣"
+    ],
+    [
+     "shoe",
+     "拖鞋"
+    ],
+    [
+     "extra",
+     "跨年夜換裝"
+    ]
+   ],
+   "avoid": "白天不要穿亮片，陽光下會反光；避免藍色，會融進泳池。橘色在藍色泳池前最跳。",
+   "short": [
+    "珊瑚橘洋裝 → 金亮片上衣＋白寬褲",
+    "白洋裝＋橘髮帶＋金飾"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "珊瑚橘",
+     "#F4A06B"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "rule": null
+  },
+  {
+   "d": "01/01",
+   "w": "五",
+   "lucky": [
+    "藍",
+    "#4A86C8"
+   ],
+   "scene": "新年第一天・Villa 拍照、愛與希望之宮、Jek Pia 小陶鍋、Kafak 甜點",
+   "bg": "背景：黃色小屋、柚木長廊和海、老街餐廳",
+   "sw": [
+    [
+     "向日葵黃",
+     "#F5C24B"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "寶藍（配件）",
+     "#3567B5"
+    ]
+   ],
+   "a": "向日葵黃有袖洋裝（過膝）",
+   "b": "白色有袖上衣＋寶藍長裙",
+   "chips": [
+    [
+     "temple",
+     "皇宮：遮肩過膝"
+    ],
+    [
+     "shoe",
+     "涼鞋"
+    ],
+    [
+     "extra",
+     "排隊吃 Jek Pia，帶把扇子"
+    ]
+   ],
+   "avoid": "全身藍站在海前會融進背景；黃色在藍天大海前最亮，幸運色藍用配件帶到就好。",
+   "short": [
+    "向日葵黃有袖洋裝",
+    "白色有袖上衣＋寶藍長裙"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "向日葵黃",
+     "#F5C24B"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "rule": "愛與希望之宮是王室場所：遮肩、過膝（門口可借或租紗籠）"
+  },
+  {
+   "d": "01/02",
+   "w": "六",
+   "lucky": [
+    "紫",
+    "#9B7BC4"
+   ],
+   "scene": "長途巴士回曼谷、Siam Square 逛街、Warrix",
+   "bg": "背景：都會街頭、天橋、招牌",
+   "sw": [
+    [
+     "薰衣草紫",
+     "#C9B6E4"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "淺卡其",
+     "#D9C7A8"
+    ]
+   ],
+   "a": "淡紫色 T 恤＋白色寬鬆運動長褲＋外套",
+   "b": "白 T＋淡紫運動外套＋淺卡其寬褲（可換上剛買的 Warrix）",
+   "chips": [
+    [
+     "shoe",
+     "布鞋"
+    ],
+    [
+     "extra",
+     "巴士坐 4 小時，冷氣強"
+    ]
+   ],
+   "avoid": "避免全身灰黑：會跟水泥街景混在一起；也避免短裙，巴士冷又要坐很久。",
+   "short": [
+    "淡紫T＋白運動長褲＋外套",
+    "白T＋淡紫運動外套＋卡其寬褲"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "薰衣草紫",
+     "#C9B6E4"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "rule": null
+  },
+  {
+   "d": "01/03",
+   "w": "日",
+   "lucky": [
+    "紅",
+    "#D6453D"
+   ],
+   "scene": "Big C、TOFU 採買、CentralWorld、搭機回台",
+   "bg": "背景：商場、機場",
+   "sw": [
+    [
+     "酒紅",
+     "#9E2F3A"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ],
+    [
+     "牛仔藍",
+     "#6F8FB8"
+    ]
+   ],
+   "a": "酒紅色針織上衣＋白色寬褲",
+   "b": "白 T＋酒紅運動外套＋牛仔寬褲",
+   "chips": [
+    [
+     "shoe",
+     "好走的布鞋"
+    ],
+    [
+     "extra",
+     "外套直接穿上飛機"
+    ],
+    [
+     "extra",
+     "行李預留採買空間"
+    ]
+   ],
+   "avoid": "避免太緊或太短的衣服，要提購物袋又要坐 4 小時飛機。酒紅色剛好呼應週日的幸運色紅色。",
+   "short": [
+    "酒紅針織上衣＋白寬褲",
+    "白T＋酒紅運動外套＋牛仔寬褲"
+   ],
+   "shot": "",
+   "dc": [
+    [
+     "酒紅",
+     "#9E2F3A"
+    ],
+    [
+     "純白",
+     "#FFFFFF"
+    ]
+   ],
+   "rule": null
+  }
+ ]
+}

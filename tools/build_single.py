@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""把分開的檔案打包成一個 handbook.html（給 Claude 預覽和離線備份用）
+   用法：python3 tools/build_single.py 輸出路徑"""
+import json, os, re, sys
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+def rd(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
+h = rd("index.html")
+h = h.replace('<link rel="stylesheet" href="css/style.css">', "<style>\n" + rd("css/style.css") + "</style>")
+data = {n: json.loads(rd("data/%s.json" % n)) for n in ["trip", "places", "lists", "content", "basemap"]}
+blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+js = "<script>window.__TRIP_DATA__=" + blob + ";</script>\n"
+for f in ["api", "logic", "ui"]:
+    tag = '<script src="js/%s.js"></script>' % f
+    assert tag in h, tag
+    h = h.replace(tag, (js if f == "api" else "") + "<script>\n" + rd("js/%s.js" % f).replace("</script", "<\\/script") + "</script>")
+out = sys.argv[1] if len(sys.argv) > 1 else "handbook.html"
+open(out, "w", encoding="utf-8").write(h)
+print("wrote", out, len(h))
