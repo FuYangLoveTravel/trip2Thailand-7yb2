@@ -631,7 +631,8 @@ ol.tl li.move .pl{font-size:14px;color:var(--muted)}
 .chead .scene{position:relative;height:104px;margin:12px -22px 0;overflow:hidden}
 .chead .scene svg{width:100%;height:100%;display:block;overflow:visible}
 .scene g,.scene path,.scene circle{transform-box:fill-box;transform-origin:center}
-@media (prefers-reduced-motion:no-preference){
+/* 貼紙小動畫：動作很小很慢，手機開了「減少動態效果」也照樣播放 */
+@media all{
   .chead.scn{animation:none}
   .s-drift-slow{animation:sDrift 18s linear infinite}
   .s-fly{animation:sFly 9s linear infinite}
@@ -729,7 +730,7 @@ body{font-variant-numeric:tabular-nums}
 .chead .sticker svg{width:100%;height:100%;display:block}
 @media (max-width:420px){.chead .sticker{width:88px;height:88px}}
 .en,.en .b{text-shadow:none!important}
-@media (prefers-reduced-motion:no-preference){.sticker .s-train,.sticker .s-takeoff{animation:sBob 2.6s ease-in-out infinite}}
+@media all{.sticker .s-train,.sticker .s-takeoff{animation:sBob 2.6s ease-in-out infinite}}
 
 /* 分類按鈕：固定一行，太窄時可左右滑 */
 .tlf{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:5px;padding-bottom:2px}
@@ -795,3 +796,15 @@ body.lbopen{overflow:hidden}
 .lightbox img{max-height:66vh}
 .shf{margin:4px 0 10px}
 .pack .pgroup[hidden],.pack label.sit[hidden]{display:none}
+
+/* phrase groups + tone chart */
+#phrases tr.phg th{background:var(--k-butter);color:var(--ink);text-align:left;font-size:14px;font-weight:700;padding:6px 10px;border-top:1.5px solid var(--ink)}
+.tones{margin-top:16px;border:1.5px solid var(--ink);border-radius:16px;background:#fff;padding:12px 14px}
+.tones h3{margin:0 0 4px;font-size:16px}
+.tones p{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.tg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.tg b{display:block;font-size:20px;color:var(--ink)}
+.tg svg{width:100%;max-width:64px;height:32px;display:block;margin:2px auto}
+.tg path{fill:none;stroke:#E07A6A;stroke-width:3.5;stroke-linecap:round}
+.tg span{display:block;font-size:13px;font-weight:700}
+.tg small{display:block;font-size:11px;color:var(--muted)}

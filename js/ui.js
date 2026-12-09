@@ -730,6 +730,7 @@ function startApp(D){
   var tbody=document.getElementById("phrases");
   function renderPH(){
     tbody.innerHTML=PH.map(function(p,i){
+      if(p.length===1) return '<tr class="phg"><th colspan="5" scope="colgroup">'+esc(p[0].slice(1))+'</th></tr>';
       var b=build(p);
       return '<tr><td class="zh">'+esc(p[0])+'</td><td class="th" lang="th">'+b.th+'</td><td class="rm">'+b.rm+'</td><td class="cn">'+b.cn+'</td>'+
         '<td><button class="say" type="button" data-i="'+i+'" aria-label="播放「'+esc(p[0])+'」的泰語發音">'+play+'</button></td></tr>';
