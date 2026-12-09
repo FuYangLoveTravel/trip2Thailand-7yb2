@@ -636,11 +636,12 @@ function startApp(D){
   var SHOPPIC=D.lists.shopPhoto;
   function shopThumb(name,mine){
     var p=SHOPPIC[name]||["gift",mine?name:""];
+    if(p[2]) return '<img class="sth sthimg" src="'+esc(p[2])+'" alt="" loading="lazy">';
     return '<svg class="sth" viewBox="0 0 48 48" aria-hidden="true">'+(SHOPICON[p[0]]||SHOPICON.gift)+'</svg>';
   }
   function shopPhoto(name,mine){
     var p=SHOPPIC[name], q=p?p[1]:(mine?name:"");
-    return q?'<a class="sph" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q='+encodeURIComponent(q)+'">📷 看實品照片 ↗</a>':'';
+    return q?'<a class="sph" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&amp;q='+encodeURIComponent(q)+'">📷 更多照片 ↗</a>':'';
   }
   var SHOP=D.lists.shopping;
   (function(){

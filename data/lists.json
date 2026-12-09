@@ -165,247 +165,77 @@
  ],
  "shopping": [
   {
-   "g": "🍪 零食伴手禮",
+   "g": "🛒 我們的採購清單",
    "items": [
     [
-     "小老闆海苔 Tao Kae Noi",
-     "小包分送最方便",
-     "Big C・7-11",
-     "約 ฿20"
-    ],
-    [
-     "Bento 魷魚片",
-     "照包裝顏色挑辣度：紅＝香辣、藍＝蒜辣、紫色最辣",
-     "Big C・7-11",
-     "฿19～30"
-    ],
-    [
-     "手標牌泰式奶茶粉 ChaTraMue",
-     "紅罐經典，回家自己沖",
-     "Big C",
-     "฿80～120"
-    ],
-    [
-     "皇家牛乳片",
-     "白色小包，很多人整箱買",
-     "Big C 皇家商品區",
-     "約 ฿18"
-    ],
-    [
-     "椰汁芒果乾／Doi Kham 皇家果乾",
-     "水果乾可以帶回台灣",
-     "Big C",
-     "฿50～150"
-    ],
-    [
-     "Pocky、Pretz、Lay's 泰國限定口味",
-     "⚠ 看成分：有豬、雞肉的別帶",
-     "Big C・7-11",
-     "฿15～50"
-    ],
-    [
-     "KOH-KAE 大哥花生",
-     "",
-     "Big C・7-11",
-     "฿40～60"
-    ],
-    [
-     "MAG MAG 還魂梅",
-     "",
-     "Big C・7-11",
-     "฿25～40"
-    ]
-   ]
-  },
-  {
-   "g": "💄 美妝保養",
-   "items": [
-    [
-     "Mistine 睫毛膏、眼線",
-     "泰國國民彩妝",
-     "TOFU・Watsons",
+     "泰國樂事 Lay's MAX 魔鬼辣椒",
+     "泰國限定口味，很辣；買別的口味時看成分，含豬肉、雞肉的別帶回台灣",
+     "7-11・Big C",
      ""
     ],
     [
-     "Mistine 防曬",
-     "海邊兩天也用得到",
-     "TOFU・Watsons",
+     "Clorets 西瓜涼糖",
+     "Watermelon Freeze 無糖薄荷糖，夾鏈袋好攜帶",
+     "7-11・Big C",
      ""
     ],
     [
-     "Srichand 控油蜜粉",
-     "",
-     "TOFU・Watsons",
+     "Poy-Sian 薄荷棒（鼻通）",
+     "顏色是不同香味；屬於藥品，每種最多帶 12 支",
+     "7-11・Big C・藥妝店",
      ""
     ],
     [
-     "TOFU 想買的保養",
-     "Day 10 11:00 先列好要買什麼",
-     "TOFU（Platinum POP 1F）",
-     ""
-    ]
-   ]
-  },
-  {
-   "g": "💊 藥品與舒緩",
-   "hl": 1,
-   "items": [
-    [
-     "Counterpain 痠痛軟膏",
-     "紅＝溫熱、藍＝清涼、金＝加強",
-     "Big C・Watsons",
-     "฿50～160"
-    ],
-    [
-     "POY-SIAN 薄荷鼻通",
-     "一頭聞、一頭可以擦",
-     "Big C・7-11",
+     "7-11 杜拜巧克力甜點",
+     "杜拜開心果馬卡龍、杜拜 Q 軟餅乾；冷藏甜點，在泰國吃完",
+     "7-11",
      ""
     ],
     [
-     "泰國青草膏",
-     "蚊蟲叮咬、提神",
-     "Big C・Watsons",
+     "7-11 奶油麵包 Butter Bun",
+     "泰文 ขนมปังเนยโสด，在冷藏櫃；保存期限短，旅途中吃",
+     "7-11",
      ""
     ],
     [
-     "藥品每種最多 12 盒",
-     "全部合計 36 盒以內",
-     "入境台灣規定",
-     ""
-    ]
-   ]
-  },
-  {
-   "g": "🛍️ 行程裡的店",
-   "items": [
-    [
-     "Scholl Shoes（KAO 代言）",
-     "Day 5 15:30",
-     "Terminal 21",
-     ""
-    ],
-    [
-     "Mines Jewelry、Sabina",
-     "Day 5 16:30，Mines 在 3F Soi 2",
-     "Terminal 21",
-     ""
-    ],
-    [
-     "跨年零食飲料",
-     "Day 7 11:30 一次買齊",
-     "Market Village",
-     ""
-    ],
-    [
-     "Warrix、FRANK.、Super Daddy、LOFT EYES、ASAPBKK、TRES.",
-     "Day 9 晚上，Warrix 約 21:00 關門",
-     "Siam 一帶",
-     ""
-    ],
-    [
-     "零食伴手禮大採買",
-     "Day 10 10:00，先寄放行李",
-     "Big C Ratchadamri",
-     ""
-    ],
-    [
-     "Toh-kim、P.S. I Love You by Pimara",
-     "Day 10 12:00",
-     "CentralWorld",
+     "大城糖絲捲餅 Roti Sai Mai",
+     "Day 2 19:00 到 Abeedeen 現買，只收現金；放久餅皮會變硬，帶回台灣前看一下保存期限",
+     "大城 Abeedeen（Day 2）",
      ""
     ]
    ]
   }
  ],
  "shopPhoto": {
-  "小老闆海苔 Tao Kae Noi": [
-   "seaweed",
-   "Tao Kae Noi seaweed snack"
-  ],
-  "Bento 魷魚片": [
-   "squid",
-   "Bento squid snack Thailand"
-  ],
-  "手標牌泰式奶茶粉 ChaTraMue": [
-   "tea",
-   "ChaTraMue Thai tea mix"
-  ],
-  "皇家牛乳片": [
-   "milk",
-   "Chitralada milk tablet"
-  ],
-  "椰汁芒果乾／Doi Kham 皇家果乾": [
-   "mango",
-   "Doi Kham dried mango"
-  ],
-  "Pocky、Pretz、Lay's 泰國限定口味": [
+  "泰國樂事 Lay's MAX 魔鬼辣椒": [
    "sticks",
-   "Pocky Pretz Thailand limited flavor"
+   "Lay's MAX พริกปีศาจ",
+   "img/shop/lays.jpg"
   ],
-  "KOH-KAE 大哥花生": [
-   "nuts",
-   "Koh-Kae peanuts"
-  ],
-  "MAG MAG 還魂梅": [
+  "Clorets 西瓜涼糖": [
    "plum",
-   "MAG MAG plum Thailand"
+   "Clorets Watermelon Freeze Thailand",
+   "img/shop/clorets.jpg"
   ],
-  "Mistine 睫毛膏、眼線": [
-   "mascara",
-   "Mistine mascara eyeliner"
-  ],
-  "Mistine 防曬": [
-   "sun",
-   "Mistine sunscreen"
-  ],
-  "Srichand 控油蜜粉": [
-   "powder",
-   "Srichand translucent powder"
-  ],
-  "TOFU 想買的保養": [
-   "bottle",
-   "TOFU skincare Platinum POP Bangkok"
-  ],
-  "Counterpain 痠痛軟膏": [
-   "balm",
-   "Counterpain cream"
-  ],
-  "POY-SIAN 薄荷鼻通": [
+  "Poy-Sian 薄荷棒（鼻通）": [
    "inhaler",
-   "Poy Sian inhaler"
+   "Poy Sian inhaler",
+   "img/shop/poysian.jpg"
   ],
-  "泰國青草膏": [
-   "jar",
-   "Thai green herbal balm"
+  "7-11 杜拜巧克力甜點": [
+   "gift",
+   "7-11 Thailand Dubai chocolate pistachio",
+   "img/shop/dubai.jpg"
   ],
-  "藥品每種最多 12 盒": [
-   "pills",
-   ""
-  ],
-  "Scholl Shoes（KAO 代言）": [
-   "shoe",
-   "Scholl Thailand shoes"
-  ],
-  "Mines Jewelry、Sabina": [
-   "gem",
-   "Mines Jewelry Bangkok"
-  ],
-  "跨年零食飲料": [
-   "basket",
-   ""
-  ],
-  "Warrix、FRANK.、Super Daddy、LOFT EYES、ASAPBKK、TRES.": [
-   "shirt",
-   "Warrix shop Siam"
-  ],
-  "零食伴手禮大採買": [
-   "basket",
-   "Big C Ratchadamri souvenir"
-  ],
-  "Toh-kim、P.S. I Love You by Pimara": [
+  "7-11 奶油麵包 Butter Bun": [
    "bag",
-   "P.S. I Love You by Pimara"
+   "ขนมปังเนยโสด 7-11",
+   "img/shop/butterbun.jpg"
+  ],
+  "大城糖絲捲餅 Roti Sai Mai": [
+   "gift",
+   "Roti Sai Mai Ayutthaya",
+   "img/shop/roti.jpg"
   ]
  },
  "phrases": [

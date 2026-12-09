@@ -1,7 +1,8 @@
 /* Offline support: page, code and data = network first (falls back to the saved copy); Leaflet/fonts = saved copy first. */
-const C = "trip-v15";
+const C = "trip-v16";
 const CORE = ["./", "./index.html", "./css/style.css", "./js/api.js", "./js/logic.js", "./js/ui.js",
   "./data/trip.json", "./data/places.json", "./data/lists.json", "./data/content.json", "./data/basemap.json",
+  "./img/shop/lays.jpg", "./img/shop/clorets.jpg", "./img/shop/poysian.jpg", "./img/shop/dubai.jpg", "./img/shop/butterbun.jpg", "./img/shop/roti.jpg",
   "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

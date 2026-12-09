@@ -7,6 +7,10 @@ def rd(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 h = rd("index.html")
 h = h.replace('<link rel="stylesheet" href="css/style.css">', "<style>\n" + rd("css/style.css") + "</style>")
 data = {n: json.loads(rd("data/%s.json" % n)) for n in ["trip", "places", "lists", "content", "basemap"]}
+import base64
+for k, v in data["lists"].get("shopPhoto", {}).items():   # 商品照片內嵌成 data URI，單檔版也看得到
+    if len(v) > 2 and v[2].startswith("img/"):
+        v[2] = "data:image/jpeg;base64," + base64.b64encode(open(os.path.join(ROOT, v[2]), "rb").read()).decode()
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 js = "<script>window.__TRIP_DATA__=" + blob + ";</script>\n"
 for f in ["api", "logic", "ui"]:

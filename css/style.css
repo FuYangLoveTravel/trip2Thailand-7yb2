@@ -770,3 +770,7 @@ ol.tl::before{left:56px} ol.tl li{gap:24px} ol.tl li.move::after{left:51px}
 .tabbar a.live::after{content:"";position:absolute;top:2px;left:calc(50% + 10px);width:8px;height:8px;border-radius:50%;background:var(--k-pink);border:1.5px solid var(--ink)}
 body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
 @media print{.tabbar{display:none}}
+
+.pgroup label.sit{grid-template-columns:22px 72px 1fr}
+.sth.sthimg{width:72px;height:72px;padding:0;object-fit:cover;border-radius:14px;border:1.5px solid var(--ink);background:#fff}
+.pgroup label.done .sthimg{opacity:.5}
