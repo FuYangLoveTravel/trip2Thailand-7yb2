@@ -286,8 +286,14 @@
      ""
     ],
     [
-     "PAO 洗衣精 Win Wash",
-     "粉色 Pink Soft、藍色 Blue Active Fresh，700ml 補充包；很重，放托運",
+     "PAO 洗衣精 粉色 Pink Soft",
+     "花香味，Stain Fighter 去漬；700ml 補充包，很重，放托運",
+     "7-11・Big C",
+     ""
+    ],
+    [
+     "PAO 洗衣精 藍色 Blue Active Fresh",
+     "清新味，主打去汗臭、室內晾乾不臭；700ml 補充包，放托運",
      "7-11・Big C",
      ""
     ]
@@ -298,97 +304,122 @@
   "泰國樂事 Lay's MAX 魔鬼辣椒": [
    "sticks",
    "Lay's MAX พริกปีศาจ",
-   "img/shop/lays.jpg"
+   "img/shop/lays.jpg",
+   "img/shop/big/lays.jpg"
   ],
   "Poy-Sian 薄荷棒（鼻通）": [
    "inhaler",
    "Poy Sian inhaler",
-   "img/shop/poysian.jpg"
+   "img/shop/poysian.jpg",
+   "img/shop/big/poysian.jpg"
   ],
   "7-11 杜拜巧克力甜點": [
    "gift",
    "7-11 Thailand Dubai chocolate pistachio",
-   "img/shop/dubai.jpg"
+   "img/shop/dubai.jpg",
+   "img/shop/big/dubai.jpg"
   ],
   "7-11 奶油麵包 Butter Bun": [
    "bag",
    "ขนมปังเนยโสด 7-11",
-   "img/shop/butterbun.jpg"
+   "img/shop/butterbun.jpg",
+   "img/shop/big/butterbun.jpg"
   ],
   "大城糖絲捲餅 Roti Sai Mai": [
    "gift",
    "Roti Sai Mai Ayutthaya",
-   "img/shop/roti.jpg"
+   "img/shop/roti.jpg",
+   "img/shop/big/roti.jpg"
   ],
   "Clorets 涼糖（西瓜／葡萄）": [
    "plum",
    "Clorets Watermelon Freeze Grape Freeze Thailand",
-   "img/shop/clorets2.jpg"
+   "img/shop/clorets2.jpg",
+   "img/shop/big/clorets2.jpg"
   ],
   "Tai Thai 芭樂梅粉糖": [
    "plum",
    "Tai thai Guava Plum Candy 7-11",
-   "img/shop/guava.jpg"
+   "img/shop/guava.jpg",
+   "img/shop/big/guava.jpg"
   ],
   "Play More 辣椒鹽軟糖": [
    "mango",
    "Play More กัมมี่ พริกเกลือ 7-11",
-   "img/shop/playmore.jpg"
+   "img/shop/playmore.jpg",
+   "img/shop/big/playmore.jpg"
   ],
   "Tawandang 脆海苔（烤魷魚／香辣）": [
    "seaweed",
    "สาหร่าย ตะวันแดง",
-   "img/shop/tawandang.jpg"
+   "img/shop/tawandang.jpg",
+   "img/shop/big/tawandang.jpg"
   ],
   "泰國香米餅 Khao Tan": [
    "nuts",
    "ข้าวแตน Khao Tan rice cracker",
-   "img/shop/ricecake.jpg"
+   "img/shop/ricecake.jpg",
+   "img/shop/big/ricecake.jpg"
   ],
   "Pennii × Karun 泰奶爆米花": [
    "tea",
    "Pennii Karun Thai Tea popcorn",
-   "img/shop/popcorn.jpg"
+   "img/shop/popcorn.jpg",
+   "img/shop/big/popcorn.jpg"
   ],
   "唐吉訶德 韓國調味海苔 104 枚": [
    "seaweed",
    "情熱価格 韓国海苔 104枚",
-   "img/shop/krseaweed.jpg"
+   "img/shop/krseaweed.jpg",
+   "img/shop/big/krseaweed.jpg"
   ],
   "味之素 RosDee 打拋粉": [
    "powder",
    "RosDee menu Ka Prao Ajinomoto",
-   "img/shop/rosdee.jpg"
+   "img/shop/rosdee.jpg",
+   "img/shop/big/rosdee.jpg"
   ],
   "Goodmate × Karun 泰奶燕麥奶": [
    "milk",
    "goodmate karun Thai Tea Oatmilk",
-   "img/shop/goodmate.jpg"
+   "img/shop/goodmate.jpg",
+   "img/shop/big/goodmate.jpg"
   ],
   "Mayalens 日拋隱眼": [
    "gem",
    "Mayalens Walnut Soft 1 day",
-   "img/shop/mayalens.jpg"
+   "img/shop/mayalens.jpg",
+   "img/shop/big/mayalens.jpg"
   ],
   "MizuMi 身體防曬乳": [
    "sun",
    "MizuMi UV Bright Body Serum",
-   "img/shop/mizumi.jpg"
+   "img/shop/mizumi.jpg",
+   "img/shop/big/mizumi.jpg"
   ],
   "Royal Beauty 膠原蛋白＋維C": [
    "bottle",
    "Royal Beauty Collagen Vit C 7-11",
-   "img/shop/royal.jpg"
+   "img/shop/royal.jpg",
+   "img/shop/big/royal.jpg"
   ],
   "Maithong 美白搓澡巾": [
    "gift",
    "Maithong Balancing Whitening Bath Mitt",
-   "img/shop/maithong.jpg"
+   "img/shop/maithong.jpg",
+   "img/shop/big/maithong.jpg"
   ],
-  "PAO 洗衣精 Win Wash": [
+  "PAO 洗衣精 粉色 Pink Soft": [
    "bottle",
-   "PAO Win Wash Liquid Pink Soft",
-   "img/shop/pao.jpg"
+   "PAO Win Wash Pink Soft",
+   "img/shop/pao.jpg",
+   "img/shop/big/pao.jpg"
+  ],
+  "PAO 洗衣精 藍色 Blue Active Fresh": [
+   "bottle",
+   "PAO Win Wash Blue Active Fresh",
+   "img/shop/paoblue.jpg",
+   "img/shop/big/paoblue.jpg"
   ]
  },
  "phrases": [

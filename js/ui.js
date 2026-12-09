@@ -636,7 +636,7 @@ function startApp(D){
   var SHOPPIC=D.lists.shopPhoto;
   function shopThumb(name,mine){
     var p=SHOPPIC[name]||["gift",mine?name:""];
-    if(p[2]) return '<img class="sth sthimg" src="'+esc(p[2])+'" alt="" loading="lazy">';
+    if(p[2]) return '<button type="button" class="sthw" data-zoom="'+esc(p[3]||p[2])+'" data-cap="'+esc(name)+'" aria-label="放大 '+esc(name)+' 的照片"><img class="sth sthimg" src="'+esc(p[2])+'" alt="" loading="lazy"><i aria-hidden="true">🔍</i></button>';
     return '<svg class="sth" viewBox="0 0 48 48" aria-hidden="true">'+(SHOPICON[p[0]]||SHOPICON.gift)+'</svg>';
   }
   function shopPhoto(name,mine){
@@ -672,7 +672,14 @@ function startApp(D){
       var cb=e.target; if(cb.type!=="checkbox") return;
       cb.parentNode.classList.toggle("done",cb.checked); store("sh-"+cb.getAttribute("data-k"),cb.checked?"1":"0"); upd();
     });
+    var lb=document.getElementById("lightbox");
+    function lbClose(){ lb.hidden=true; document.body.classList.remove("lbopen"); }
+    lb.addEventListener("click",function(e){ if(e.target===lb||e.target.closest(".lbx")) lbClose(); });
+    document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!lb.hidden) lbClose(); });
     box.addEventListener("click",function(e){
+      var z=e.target.closest&&e.target.closest("[data-zoom]");
+      if(z){ e.preventDefault(); lb.querySelector("img").src=z.getAttribute("data-zoom"); lb.querySelector("figcaption").textContent=z.getAttribute("data-cap");
+        lb.hidden=false; document.body.classList.add("lbopen"); lb.querySelector(".lbx").focus(); return; }
       var d=e.target.closest&&e.target.closest("[data-del]"); if(!d) return;
       e.preventDefault(); var cu=custom(); cu.splice(+d.getAttribute("data-del"),1); store("shop-custom",JSON.stringify(cu)); render();
     });
