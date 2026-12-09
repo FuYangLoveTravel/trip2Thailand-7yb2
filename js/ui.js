@@ -798,14 +798,7 @@ function startApp(D){
     }).join("")+'</div>';
   }).join("");
 
-  PAGES.forEach(function(p,k){
-    var el=document.getElementById("pg-"+p.v); if(!el) return;
-    var prev=PAGES[k-1], next=PAGES[k+1], h='<nav class="pager" aria-label="翻頁">';
-    if(prev) h+='<a class="prev" href="#'+prev.v+'"><small>← 上一頁 p.'+k+'</small><b>'+esc(prev.t)+'</b></a>';
-    if(next) h+='<a class="next" href="#'+next.v+'"><small>下一頁 p.'+(k+2)+' →</small><b>'+esc(next.t)+'</b></a>';
-    if(k>0) h+='<a class="home" href="#toc">回到目錄</a>';
-    el.insertAdjacentHTML("beforeend",h+'</nav>');
-  });
+  /* 頁底的上一頁／下一頁卡片已拿掉：上方列的 ‹ › 就能翻頁 */
 
   var curIdx=0;
   function defaultIdx(){
