@@ -647,6 +647,26 @@ function startApp(D){
   (function(){
     var box=document.getElementById("shopList"); if(!box) return;
     function custom(){ try{ return JSON.parse(store("shop-custom")||"[]")||[]; }catch(e){ return []; } }
+    /* 地點篩選：把「7-11・Big C」拆開，相近的店歸成同一類 */
+    var PLACES=[["7-11",/7-11/],["Big C",/Big C/],["藥妝店",/藥妝|Watsons|Boots/],["超市",/超市/],["伴手禮店",/伴手禮|OTOP/],["Donki",/Donki/],["King Power",/King Power/],["Mayalens",/Mayalens/],["大城",/大城/],["其他",/IG/]];
+    var shopF="all", fbar=document.getElementById("shopFilter");
+    function placesOf(w){ return PLACES.filter(function(p){ return p[1].test(w||""); }).map(function(p){ return p[0]; }); }
+    function paintFilter(){
+      if(!fbar) return; var cnt={}, all=0;
+      SHOP.forEach(function(gr){ gr.items.forEach(function(it){ all++; placesOf(it[2]).forEach(function(p){ cnt[p]=(cnt[p]||0)+1; }); }); });
+      fbar.innerHTML=[["all","全部",all]].concat(PLACES.filter(function(p){return cnt[p[0]];}).map(function(p){return [p[0],p[0],cnt[p[0]]];})).map(function(c){
+        return '<button type="button" data-sf="'+esc(c[0])+'" aria-pressed="'+(shopF===c[0])+'">'+esc(c[1])+' <small>'+c[2]+'</small></button>'; }).join("");
+    }
+    function applyFilter(){
+      box.querySelectorAll(".pgroup").forEach(function(g){
+        var any=0; g.querySelectorAll("label.sit").forEach(function(l){ var ok=shopF==="all"||(l.getAttribute("data-pl")||"").split("|").indexOf(shopF)>=0; l.hidden=!ok; if(ok) any=1; });
+        g.hidden=!any;
+      });
+    }
+    if(fbar) fbar.addEventListener("click",function(e){
+      var b=e.target.closest("button[data-sf]"); if(!b) return;
+      shopF=b.getAttribute("data-sf"); fbar.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); }); applyFilter();
+    });
     function render(){
       var html="", total=0, groups=SHOP.slice(), cu=custom();
       if(cu.length) groups.push({g:"🎁 自己加的",mine:1,items:cu.map(function(t){return [t,"","",""];})});
@@ -654,7 +674,7 @@ function startApp(D){
         html+='<div class="pgroup'+(gr.hl?' hl':'')+'"><h3>'+esc(gr.g)+'</h3>';
         gr.items.forEach(function(it,ii){
           var id=gr.mine?"sc-"+ii:"s"+gi+"-"+ii, on=store("sh-"+(gr.mine?"c:"+it[0]:id))==="1"; total++;
-          html+='<label class="sit'+(on?' done':'')+'" for="'+id+'"><input type="checkbox" id="'+id+'" data-k="'+esc(gr.mine?"c:"+it[0]:id)+'"'+(on?' checked':'')+'>'+shopThumb(it[0],gr.mine,it[1])+'<span>'+esc(it[0])+
+          html+='<label class="sit'+(on?' done':'')+'" for="'+id+'" data-pl="'+esc(placesOf(it[2]).join("|"))+'"><input type="checkbox" id="'+id+'" data-k="'+esc(gr.mine?"c:"+it[0]:id)+'"'+(on?' checked':'')+'>'+shopThumb(it[0],gr.mine,it[1])+'<span>'+esc(it[0])+
             (it[5]?'<span class="dg">'+esc(it[5])+'</span>':'')+
             (it[3]?'<span class="pr">'+esc(it[3])+'</span>':'')+(it[2]?'<span class="wh">'+esc(it[2])+'</span>':'')+(it[4]?'<span class="wh ck">'+esc(it[4])+'</span>':'')+
             (gr.mine?'<button type="button" class="del" data-del="'+ii+'" aria-label="刪除 '+esc(it[0])+'">✕</button>':'')+
@@ -662,7 +682,7 @@ function startApp(D){
         });
         html+='</div>';
       });
-      box.innerHTML=html; box._total=total; upd();
+      box.innerHTML=html; box._total=total; upd(); applyFilter();
     }
     function upd(){
       var n=box.querySelectorAll("input:checked").length, t=box._total||0;
@@ -691,7 +711,7 @@ function startApp(D){
     document.getElementById("shopReset").addEventListener("click",function(){
       box.querySelectorAll("input").forEach(function(cb){ store("sh-"+cb.getAttribute("data-k"),"0"); }); render();
     });
-    render();
+    paintFilter(); render();
   })();
 
   /* phrases: k = "s" 陳述句、"q" 問句、"" 不加句尾 */
@@ -944,7 +964,7 @@ function startApp(D){
   })();
   /* timeline filters + jump to "now" */
   document.addEventListener("click",function(e){
-    var b=e.target.closest&&e.target.closest(".tlf button");
+    var b=e.target.closest&&e.target.closest(".tlf:not(.shf) button");
     if(b){
       var bar=b.parentNode, f=b.getAttribute("data-f"), ol=bar.closest(".page").querySelector("ol.tl");
       bar.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });

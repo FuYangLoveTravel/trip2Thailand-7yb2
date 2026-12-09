@@ -793,3 +793,5 @@ body.lbopen{overflow:hidden}
 .lightbox figcaption b{display:block;font-size:16px}
 .lightbox figcaption span{display:block;margin-top:4px;font-weight:500;font-size:14px;line-height:1.6;opacity:.92}
 .lightbox img{max-height:66vh}
+.shf{margin:4px 0 10px}
+.pack .pgroup[hidden],.pack label.sit[hidden]{display:none}
