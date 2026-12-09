@@ -655,8 +655,8 @@ function startApp(D){
         gr.items.forEach(function(it,ii){
           var id=gr.mine?"sc-"+ii:"s"+gi+"-"+ii, on=store("sh-"+(gr.mine?"c:"+it[0]:id))==="1"; total++;
           html+='<label class="sit'+(on?' done':'')+'" for="'+id+'"><input type="checkbox" id="'+id+'" data-k="'+esc(gr.mine?"c:"+it[0]:id)+'"'+(on?' checked':'')+'>'+shopThumb(it[0],gr.mine,it[1])+'<span>'+esc(it[0])+
-            (it[4]?'<span class="dg">'+esc(it[4])+'</span>':'')+
-            (it[3]?'<span class="pr">'+esc(it[3])+'</span>':'')+(it[2]?'<span class="wh">'+esc(it[2])+'</span>':'')+(it[5]?'<span class="wh ck">'+esc(it[5])+'</span>':'')+
+            (it[5]?'<span class="dg">'+esc(it[5])+'</span>':'')+
+            (it[3]?'<span class="pr">'+esc(it[3])+'</span>':'')+(it[2]?'<span class="wh">'+esc(it[2])+'</span>':'')+(it[4]?'<span class="wh ck">'+esc(it[4])+'</span>':'')+
             (gr.mine?'<button type="button" class="del" data-del="'+ii+'" aria-label="刪除 '+esc(it[0])+'">✕</button>':'')+
             ((it[1]&&!SHOPPIC[it[0]])?'<small>'+esc(it[1])+'</small>':'')+shopPhoto(it[0],gr.mine)+'</span></label>';
         });
