@@ -204,6 +204,18 @@
      ""
     ],
     [
+     "南邦西瓜汁米餅 Khao Taen",
+     "泰文 ข้าวแต๋นน้ำแตงโม，用西瓜汁做的傳統米餅，淋糖漿，紫色是莓果米；OTOP 認證，一袋 240g，易碎",
+     "Big C・伴手禮店・OTOP 商店",
+     ""
+    ],
+    [
+     "SARN 堅果碎米餅",
+     "低糖的新式米餅，有開心果、花生口味，盒裝不怕壓",
+     "看 IG @sarn.thailand 的販售點",
+     ""
+    ],
+    [
      "Pennii × Karun 泰奶爆米花",
      "Karun 泰奶聯名口味，罐裝不怕壓",
      "King Power・百貨超市",
@@ -274,6 +286,18 @@
      ""
     ],
     [
+     "Gentle Colors AI 遮瑕／校色",
+     "AI Concealer 遮瑕、AI Corrector 校色（藍色修暗黃、桃色修黑眼圈），防水防汗；常有第二支優惠",
+     "Watsons",
+     ""
+    ],
+    [
+     "Gentle Colors 定妝噴霧 Dewy",
+     "Fixing Spray 水光款，小罐好帶，熱天持妝；噴霧罐放托運",
+     "Watsons",
+     ""
+    ],
+    [
      "Royal Beauty 膠原蛋白＋維C",
      "精華隨手包和香皂兩種，香皂附起泡網",
      "7-11",
@@ -287,7 +311,7 @@
     ],
     [
      "PAO 洗衣精 粉色 Pink Soft",
-     "花香味，Stain Fighter 去漬；700ml 補充包，很重，放托運",
+     "花香味，Stain Fighter 去漬；620ml 補充包，很重，放托運",
      "7-11・Big C",
      ""
     ],
@@ -420,6 +444,30 @@
    "PAO Win Wash Blue Active Fresh",
    "img/shop/paoblue.jpg",
    "img/shop/big/paoblue.jpg"
+  ],
+  "南邦西瓜汁米餅 Khao Taen": [
+   "nuts",
+   "ข้าวแต๋นน้ำแตงโม",
+   "img/shop/khaotaen.jpg",
+   "img/shop/big/khaotaen.jpg"
+  ],
+  "SARN 堅果碎米餅": [
+   "nuts",
+   "SARN ข้าวแต๋น",
+   "img/shop/sarn.jpg",
+   "img/shop/big/sarn.jpg"
+  ],
+  "Gentle Colors AI 遮瑕／校色": [
+   "mascara",
+   "Gentle Colors AI Corrector",
+   "img/shop/gcconc.jpg",
+   "img/shop/big/gcconc.jpg"
+  ],
+  "Gentle Colors 定妝噴霧 Dewy": [
+   "bottle",
+   "Gentle Colors Fixing Spray Dewy",
+   "img/shop/gcspray.jpg",
+   "img/shop/big/gcspray.jpg"
   ]
  },
  "phrases": [
