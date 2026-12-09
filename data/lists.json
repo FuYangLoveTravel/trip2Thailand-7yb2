@@ -165,7 +165,7 @@
  ],
  "shopping": [
   {
-   "g": "🛒 我們的採購清單",
+   "g": "🍬 零食・糖果",
    "items": [
     [
      "泰國樂事 Lay's MAX 魔鬼辣椒",
@@ -174,17 +174,58 @@
      ""
     ],
     [
-     "Clorets 西瓜涼糖",
-     "Watermelon Freeze 無糖薄荷糖，夾鏈袋好攜帶",
+     "Clorets 涼糖（西瓜／葡萄）",
+     "Watermelon Freeze、Grape Freeze 兩種無糖薄荷糖，夾鏈袋好攜帶",
      "7-11・Big C",
      ""
     ],
     [
-     "Poy-Sian 薄荷棒（鼻通）",
-     "顏色是不同香味；屬於藥品，每種最多帶 12 支",
-     "7-11・Big C・藥妝店",
+     "Tai Thai 芭樂梅粉糖",
+     "Guava & Plum Candy，芭樂果香加梅粉的酸甜；有袋裝和罐裝",
+     "7-11",
      ""
     ],
+    [
+     "Play More 辣椒鹽軟糖",
+     "芒果、青檸兩種口味，酸甜鹹辣；7-11 限定，一包約 35 銖",
+     "7-11",
+     ""
+    ],
+    [
+     "Tawandang 脆海苔（烤魷魚／香辣）",
+     "泰文 ตะวันแดง，大片烤海苔；跟樂事一樣看一下成分，含豬肉、雞肉的別帶",
+     "7-11・Big C",
+     ""
+    ],
+    [
+     "泰國香米餅 Khao Tan",
+     "泰文 ข้าวแตน，原味、芝麻、堅果三種；按摩店常招待的那款，易碎放箱子上層",
+     "Big C・超市・伴手禮店",
+     ""
+    ],
+    [
+     "Pennii × Karun 泰奶爆米花",
+     "Karun 泰奶聯名口味，罐裝不怕壓",
+     "King Power・百貨超市",
+     ""
+    ],
+    [
+     "唐吉訶德 韓國調味海苔 104 枚",
+     "「情熱價格」自有品牌，紫蘇油口味大包裝",
+     "Don Don Donki",
+     ""
+    ],
+    [
+     "味之素 RosDee 打拋粉",
+     "泰文 ผัดกะเพรา，回台灣炒打拋豬用；看成分有沒有肉類萃取，有的話別帶",
+     "7-11・Big C",
+     ""
+    ]
+   ]
+  },
+  {
+   "g": "🧋 在泰國吃喝",
+   "items": [
     [
      "7-11 杜拜巧克力甜點",
      "杜拜開心果馬卡龍、杜拜 Q 軟餅乾；冷藏甜點，在泰國吃完",
@@ -198,9 +239,56 @@
      ""
     ],
     [
+     "Goodmate × Karun 泰奶燕麥奶",
+     "7-11 限定聯名款，無乳糖；鋁箔包是液體，要帶回台灣得放托運",
+     "7-11",
+     ""
+    ],
+    [
      "大城糖絲捲餅 Roti Sai Mai",
      "Day 2 19:00 到 Abeedeen 現買，只收現金；放久餅皮會變硬，帶回台灣前看一下保存期限",
      "大城 Abeedeen（Day 2）",
+     ""
+    ]
+   ]
+  },
+  {
+   "g": "🧴 保養・生活",
+   "items": [
+    [
+     "Poy-Sian 薄荷棒（鼻通）",
+     "顏色是不同香味；屬於藥品，每種最多帶 12 支",
+     "7-11・Big C・藥妝店",
+     ""
+    ],
+    [
+     "Mayalens 日拋隱眼",
+     "Walnut Soft 等色號，矽水膠；屬醫療器材：每人限一個品牌、兩種度數，每種度數 60 片",
+     "商場內 Mayalens 門市",
+     ""
+    ],
+    [
+     "MizuMi 身體防曬乳",
+     "粉＝美白有香味、橘＝溫和、紫＝保濕、藍＝涼感，SPF50+；條狀液體放托運",
+     "7-11・Watsons・Boots",
+     ""
+    ],
+    [
+     "Royal Beauty 膠原蛋白＋維C",
+     "精華隨手包和香皂兩種，香皂附起泡網",
+     "7-11",
+     ""
+    ],
+    [
+     "Maithong 美白搓澡巾",
+     "Balancing Whitening Bath Mitt，天然纖維搓澡巾，輕巧好帶",
+     "7-11・藥妝店",
+     ""
+    ],
+    [
+     "PAO 洗衣精 Win Wash",
+     "粉色 Pink Soft、藍色 Blue Active Fresh，700ml 補充包；很重，放托運",
+     "7-11・Big C",
      ""
     ]
    ]
@@ -211,11 +299,6 @@
    "sticks",
    "Lay's MAX พริกปีศาจ",
    "img/shop/lays.jpg"
-  ],
-  "Clorets 西瓜涼糖": [
-   "plum",
-   "Clorets Watermelon Freeze Thailand",
-   "img/shop/clorets.jpg"
   ],
   "Poy-Sian 薄荷棒（鼻通）": [
    "inhaler",
@@ -236,6 +319,76 @@
    "gift",
    "Roti Sai Mai Ayutthaya",
    "img/shop/roti.jpg"
+  ],
+  "Clorets 涼糖（西瓜／葡萄）": [
+   "plum",
+   "Clorets Watermelon Freeze Grape Freeze Thailand",
+   "img/shop/clorets2.jpg"
+  ],
+  "Tai Thai 芭樂梅粉糖": [
+   "plum",
+   "Tai thai Guava Plum Candy 7-11",
+   "img/shop/guava.jpg"
+  ],
+  "Play More 辣椒鹽軟糖": [
+   "mango",
+   "Play More กัมมี่ พริกเกลือ 7-11",
+   "img/shop/playmore.jpg"
+  ],
+  "Tawandang 脆海苔（烤魷魚／香辣）": [
+   "seaweed",
+   "สาหร่าย ตะวันแดง",
+   "img/shop/tawandang.jpg"
+  ],
+  "泰國香米餅 Khao Tan": [
+   "nuts",
+   "ข้าวแตน Khao Tan rice cracker",
+   "img/shop/ricecake.jpg"
+  ],
+  "Pennii × Karun 泰奶爆米花": [
+   "tea",
+   "Pennii Karun Thai Tea popcorn",
+   "img/shop/popcorn.jpg"
+  ],
+  "唐吉訶德 韓國調味海苔 104 枚": [
+   "seaweed",
+   "情熱価格 韓国海苔 104枚",
+   "img/shop/krseaweed.jpg"
+  ],
+  "味之素 RosDee 打拋粉": [
+   "powder",
+   "RosDee menu Ka Prao Ajinomoto",
+   "img/shop/rosdee.jpg"
+  ],
+  "Goodmate × Karun 泰奶燕麥奶": [
+   "milk",
+   "goodmate karun Thai Tea Oatmilk",
+   "img/shop/goodmate.jpg"
+  ],
+  "Mayalens 日拋隱眼": [
+   "gem",
+   "Mayalens Walnut Soft 1 day",
+   "img/shop/mayalens.jpg"
+  ],
+  "MizuMi 身體防曬乳": [
+   "sun",
+   "MizuMi UV Bright Body Serum",
+   "img/shop/mizumi.jpg"
+  ],
+  "Royal Beauty 膠原蛋白＋維C": [
+   "bottle",
+   "Royal Beauty Collagen Vit C 7-11",
+   "img/shop/royal.jpg"
+  ],
+  "Maithong 美白搓澡巾": [
+   "gift",
+   "Maithong Balancing Whitening Bath Mitt",
+   "img/shop/maithong.jpg"
+  ],
+  "PAO 洗衣精 Win Wash": [
+   "bottle",
+   "PAO Win Wash Liquid Pink Soft",
+   "img/shop/pao.jpg"
   ]
  },
  "phrases": [
