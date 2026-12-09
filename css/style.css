@@ -741,3 +741,21 @@ body{font-variant-numeric:tabular-nums}
   .tlf .ce{display:none}
 }
 @media (max-width:380px){.tlf{gap:4px}.tlf button{font-size:12px;padding:3px 7px}}
+/* 時間欄縮窄 */
+ol.tl::before{left:54px}
+ol.tl li{grid-template-columns:46px 1fr;gap:18px}
+ol.tl li::after{left:48px}
+.tm{font-size:13px}
+.tm small{font-size:11px}
+ol.tl li .leg{margin-left:30px}
+ol.tl li.now .tm::after,ol.tl li.next .tm::after{font-size:10px;padding:0 5px}
+@media (max-width:680px){
+  ol.tl::before{left:49px}
+  ol.tl li{grid-template-columns:42px 1fr;gap:16px}
+  ol.tl li::after{left:43px}
+  ol.tl li .leg{margin-left:24px}
+}
+ol.tl li.move::after{left:50px}
+@media (max-width:680px){ol.tl li.move::after{left:45px}}
+ol.tl::before{left:56px} ol.tl li{gap:24px} ol.tl li.move::after{left:51px}
+@media (max-width:680px){ol.tl::before{left:51px} ol.tl li{gap:22px} ol.tl li.move::after{left:46px}}
