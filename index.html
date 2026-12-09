@@ -19,7 +19,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 </head>
 <body>
-<div class="bar"><div class="wrap"><a class="tocbtn" href="#toc"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3h12M2 8h12M2 13h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>目錄</a><span class="cur" id="curName">封面・目錄</span><span class="pno" id="curNo"></span><a class="nb" id="prevB" href="#toc" aria-label="上一頁">‹</a><a class="nb" id="nextB" href="#todo" aria-label="下一頁">›</a></div></div>
+<div class="bar"><div class="wrap"><span class="cur" id="curName">封面・目錄</span><span class="pno" id="curNo"></span><a class="nb" id="prevB" href="#toc" aria-label="上一頁">‹</a><a class="nb" id="nextB" href="#todo" aria-label="下一頁">›</a></div></div>
 <div class="loaderr" id="loadErr" role="alert" hidden></div>
 <main class="wrap" id="book">
 <section class="page" id="pg-toc" data-view="toc"><header class="cover">
@@ -166,6 +166,13 @@
 </section>
 </main>
 <footer class="wrap bf"><p><span class="en">WD &amp; BR</span></p><p>插圖為示意圖。天氣在行前 16 天內會自動顯示即時預報，更早之前為 12 月下旬氣候平均。營業時間、入境規定與法規可能變動，出發前請再確認。</p></footer>
+<nav class="tabbar" id="tabbar" aria-label="常用頁面"><div class="tabin">
+<a href="#toc" data-tab="toc"><span class="ic" aria-hidden="true">🏠</span>首頁</a>
+<a href="#day1" data-tab="today" id="tabToday"><span class="ic" aria-hidden="true">🗓️</span>今日</a>
+<a href="#shop" data-tab="shop"><span class="ic" aria-hidden="true">🛒</span>採購</a>
+<a href="#thai" data-tab="thai"><span class="ic" aria-hidden="true">💬</span>泰語</a>
+<a href="#help" data-tab="help"><span class="ic" aria-hidden="true">🆘</span>緊急</a>
+</div></nav>
 <script src="js/api.js"></script>
 <script src="js/logic.js"></script>
 <script src="js/ui.js"></script>

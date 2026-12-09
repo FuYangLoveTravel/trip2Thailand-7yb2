@@ -818,6 +818,7 @@ function startApp(D){
     var dm=/^day(\d+)$/.exec(PAGES[k].v);
     document.getElementById("curName").textContent=dm?DAYS[+dm[1]-1].title:PAGES[k].t;
     paintStrip(PAGES[k].v);
+    paintTabs(PAGES[k].v);
     document.getElementById("curNo").textContent="p."+(k+1)+" / "+PAGES.length;
     var pb=document.getElementById("prevB"), nb=document.getElementById("nextB");
     pb.classList.toggle("off",k===0); nb.classList.toggle("off",k===PAGES.length-1);
@@ -856,6 +857,21 @@ function startApp(D){
     nav.querySelectorAll("a").forEach(function(a){
       var k=+a.getAttribute("data-d"); a.classList.toggle("on",!!m&&k===+m[1]); a.classList.toggle("today",k===today);
       if(m&&k===+m[1]){ a.setAttribute("aria-current","page"); var w=nav.querySelector(".wrap"); w.scrollLeft=Math.max(0,a.offsetLeft-w.clientWidth/2+a.offsetWidth/2); } else a.removeAttribute("aria-current");
+    });
+  }
+  /* ---------- 底部導覽列 ---------- */
+  function paintTabs(v){
+    var bar=document.getElementById("tabbar"); if(!bar) return;
+    var n=nowInfo(), today=n.di>=0?n.di+1:0;
+    var t=document.getElementById("tabToday");
+    /* 旅途中跳到今天；出發前和回國後打開 Day 1 */
+    t.setAttribute("href","#day"+(today||1));
+    t.classList.toggle("live",!!today);
+    var key=/^day\d+$/.test(v||"")?"today":v;
+    bar.querySelectorAll("a").forEach(function(a){
+      var on=a.getAttribute("data-tab")===key;
+      a.classList.toggle("on",on);
+      if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
     });
   }
   /* ---------- now: what to do right now (Bangkok time) ---------- */
