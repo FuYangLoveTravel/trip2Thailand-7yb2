@@ -730,3 +730,14 @@ body{font-variant-numeric:tabular-nums}
 @media (max-width:420px){.chead .sticker{width:88px;height:88px}}
 .en,.en .b{text-shadow:none!important}
 @media (prefers-reduced-motion:no-preference){.sticker .s-train,.sticker .s-takeoff{animation:sBob 2.6s ease-in-out infinite}}
+
+/* 分類按鈕：固定一行，太窄時可左右滑 */
+.tlf{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:5px;padding-bottom:2px}
+.tlf::-webkit-scrollbar{display:none}
+.tlf button{flex:0 0 auto;display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.tlf button small{margin-left:2px}
+@media (max-width:520px){
+  .tlf button{font-size:12.5px;padding:3px 9px}
+  .tlf .ce{display:none}
+}
+@media (max-width:380px){.tlf{gap:4px}.tlf button{font-size:12px;padding:3px 7px}}

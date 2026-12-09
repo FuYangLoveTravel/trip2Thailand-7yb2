@@ -1,5 +1,5 @@
 /* Offline support: page, code and data = network first (falls back to the saved copy); Leaflet/fonts = saved copy first. */
-const C = "trip-v11";
+const C = "trip-v12";
 const CORE = ["./", "./index.html", "./css/style.css", "./js/api.js", "./js/logic.js", "./js/ui.js",
   "./data/trip.json", "./data/places.json", "./data/lists.json", "./data/content.json", "./data/basemap.json",
   "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];

@@ -514,7 +514,7 @@ function startApp(D){
         '</div>'+(legs[ii+1]||'')+'</li>';
     }).join("");
     var flt='<div class="tlf" role="group" aria-label="行程分類篩選">'+CATS.filter(function(c){return c[0]==="all"||cnt[c[0]];}).map(function(c){
-      return '<button type="button" data-f="'+c[0]+'" aria-pressed="'+(c[0]==="all")+'">'+c[1]+(c[0]!=="all"?' <small>'+cnt[c[0]]+'</small>':'')+'</button>';
+      return '<button type="button" data-f="'+c[0]+'" aria-pressed="'+(c[0]==="all")+'">'+c[1].replace(/^(\S+) /,'<span class="ce" aria-hidden="true">$1</span>')+(c[0]!=="all"?'<small>'+cnt[c[0]]+'</small>':'')+'</button>';
     }).join("")+'</div>';
     var ootd='<div class="dcline"><div class="dcrow"><span class="dclab">DRESS CODE</span>'+
       '<span class="dcs">'+o.dc.map(function(c){return '<span class="sw"><i style="background:'+c[1]+'"></i>'+esc(c[0])+'</span>';}).join('<span class="plus">＋</span>')+'</span></div>'+
