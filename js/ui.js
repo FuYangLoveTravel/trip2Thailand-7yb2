@@ -634,9 +634,9 @@ function startApp(D){
     gift:'<rect x="9" y="19" width="30" height="21" rx="3" fill="#E36A92"/><rect x="7" y="14" width="34" height="7" rx="2" fill="#F2B8C6"/><path d="M24 14v26" stroke="#F6C431" stroke-width="4"/><path d="M24 14c-4-6-10-6-9-1s9 1 9 1c4-6 10-6 9-1s-9 1-9 1" fill="none" stroke="#F6C431" stroke-width="2.5"/>'
   };
   var SHOPPIC=D.lists.shopPhoto;
-  function shopThumb(name,mine){
+  function shopThumb(name,mine,note){
     var p=SHOPPIC[name]||["gift",mine?name:""];
-    if(p[2]) return '<button type="button" class="sthw" data-zoom="'+esc(p[3]||p[2])+'" data-cap="'+esc(name)+'" aria-label="放大 '+esc(name)+' 的照片"><img class="sth sthimg" src="'+esc(p[2])+'" alt="" loading="lazy"><i aria-hidden="true">🔍</i></button>';
+    if(p[2]) return '<button type="button" class="sthw" data-zoom="'+esc(p[3]||p[2])+'" data-cap="'+esc(name)+'" data-note="'+esc(note||"")+'" aria-label="放大 '+esc(name)+' 的照片"><img class="sth sthimg" src="'+esc(p[2])+'" alt="" loading="lazy"><i aria-hidden="true">🔍</i></button>';
     return '<svg class="sth" viewBox="0 0 48 48" aria-hidden="true">'+(SHOPICON[p[0]]||SHOPICON.gift)+'</svg>';
   }
   function shopPhoto(name,mine){
@@ -654,11 +654,11 @@ function startApp(D){
         html+='<div class="pgroup'+(gr.hl?' hl':'')+'"><h3>'+esc(gr.g)+'</h3>';
         gr.items.forEach(function(it,ii){
           var id=gr.mine?"sc-"+ii:"s"+gi+"-"+ii, on=store("sh-"+(gr.mine?"c:"+it[0]:id))==="1"; total++;
-          html+='<label class="sit'+(on?' done':'')+'" for="'+id+'"><input type="checkbox" id="'+id+'" data-k="'+esc(gr.mine?"c:"+it[0]:id)+'"'+(on?' checked':'')+'>'+shopThumb(it[0],gr.mine)+'<span>'+esc(it[0])+
+          html+='<label class="sit'+(on?' done':'')+'" for="'+id+'"><input type="checkbox" id="'+id+'" data-k="'+esc(gr.mine?"c:"+it[0]:id)+'"'+(on?' checked':'')+'>'+shopThumb(it[0],gr.mine,it[1])+'<span>'+esc(it[0])+
             (it[4]?'<span class="dg">'+esc(it[4])+'</span>':'')+
-            (it[3]?'<span class="pr">'+esc(it[3])+'</span>':'')+(it[2]?'<span class="wh">'+esc(it[2])+'</span>':'')+
+            (it[3]?'<span class="pr">'+esc(it[3])+'</span>':'')+(it[2]?'<span class="wh">'+esc(it[2])+'</span>':'')+(it[5]?'<span class="wh ck">'+esc(it[5])+'</span>':'')+
             (gr.mine?'<button type="button" class="del" data-del="'+ii+'" aria-label="刪除 '+esc(it[0])+'">✕</button>':'')+
-            (it[1]?'<small>'+esc(it[1])+'</small>':'')+shopPhoto(it[0],gr.mine)+'</span></label>';
+            ((it[1]&&!SHOPPIC[it[0]])?'<small>'+esc(it[1])+'</small>':'')+shopPhoto(it[0],gr.mine)+'</span></label>';
         });
         html+='</div>';
       });
@@ -679,7 +679,7 @@ function startApp(D){
     document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!lb.hidden) lbClose(); });
     box.addEventListener("click",function(e){
       var z=e.target.closest&&e.target.closest("[data-zoom]");
-      if(z){ e.preventDefault(); lb.querySelector("img").src=z.getAttribute("data-zoom"); lb.querySelector("figcaption").textContent=z.getAttribute("data-cap");
+      if(z){ e.preventDefault(); lb.querySelector("img").src=z.getAttribute("data-zoom"); var fc=lb.querySelector("figcaption"), nt=z.getAttribute("data-note"); fc.innerHTML="<b>"+esc(z.getAttribute("data-cap"))+"</b>"+(nt?"<span>"+esc(nt)+"</span>":"");
         lb.hidden=false; document.body.classList.add("lbopen"); lb.querySelector(".lbx").focus(); return; }
       var d=e.target.closest&&e.target.closest("[data-del]"); if(!d) return;
       e.preventDefault(); var cu=custom(); cu.splice(+d.getAttribute("data-del"),1); store("shop-custom",JSON.stringify(cu)); render();

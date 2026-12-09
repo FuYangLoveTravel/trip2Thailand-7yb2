@@ -787,3 +787,9 @@ body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
 body.lbopen{overflow:hidden}
 
 .sit .dg{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--k-pink);color:#5A4636;border:1.5px solid var(--ink);font-size:12px;font-weight:700;line-height:1.5;vertical-align:2px}
+
+.sit .wh.ck{background:#FFF1E0;color:#A0561A;border-color:#F3C99A}
+.lightbox figcaption{max-width:min(92vw,720px);margin:10px auto 0;text-align:left}
+.lightbox figcaption b{display:block;font-size:16px}
+.lightbox figcaption span{display:block;margin-top:4px;font-weight:500;font-size:14px;line-height:1.6;opacity:.92}
+.lightbox img{max-height:66vh}
