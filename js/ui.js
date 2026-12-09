@@ -811,9 +811,9 @@ function startApp(D){
 
   var GROUPS=[
     {c:"g-before",zh:"行前準備",v:["todo","packing"],sub:{todo:"機票、住宿、交通預訂進度",packing:"打勾清單＋每日搭配"}},
-    {c:"g-know",zh:"出發預備",v:["culture","thai","help"],sub:{culture:"寺廟禮儀、買酒時段、小費",thai:"女生版／男生版，可聽發音",help:"TDAC 入境卡、緊急電話"}},
+    {c:"g-know",zh:"出發預備",v:["culture","thai","help"],sub:{culture:"寺廟禮儀、買酒時段、小費",thai:"女生版／男生版，可聽發音、五聲調",help:"TDAC 入境卡、緊急電話"}},
     {c:"g-daily",zh:"每日行程・穿搭・拍照",v:PAGES.filter(function(p){return p.day!=null;}).map(function(p){return p.v;})},
-    {c:"g-eat",zh:"景點・美食・購物",v:["spots","food","shop"],sub:{spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"伴手禮、藥妝、退稅、不能帶回台灣的東西"}}
+    {c:"g-eat",zh:"景點・美食・購物",v:["spots","food","shop"],sub:{spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"25 樣商品，可依購買地點篩選"}}
   ];
   document.getElementById("tocGrid").innerHTML=GROUPS.map(function(g){
     return '<div class="tg '+g.c+'"><h3>'+g.zh+'</h3>'+g.v.map(function(v){
