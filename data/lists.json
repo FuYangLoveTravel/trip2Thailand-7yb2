@@ -293,6 +293,14 @@
      "只能託運"
     ],
     [
+     "Jele Beautie 膠原蛋白果凍飲（草莓）",
+     "Collagen 700mg＋維他命C，草莓口味（混葡萄、檸檬汁），一包 140g；冰過更好喝",
+     "7-11・Big C",
+     "",
+     "",
+     "只能託運"
+    ],
+    [
      "大城糖絲捲餅 Roti Sai Mai",
      "Day 2 19:00 到 Abeedeen 現買，只收現金；放久餅皮會變硬，帶回台灣前看一下保存期限",
      "大城 Abeedeen（Day 2）",
@@ -310,7 +318,7 @@
      "顏色是不同香味；屬於藥品，每種最多帶 12 支",
      "7-11・Big C・藥妝店",
      "",
-     "",
+     "代購",
      ""
     ],
     [
@@ -530,6 +538,12 @@
    "ChaTraMue Instant Thai Tea 3in1",
    "img/shop/chatramue.jpg",
    "img/shop/big/chatramue.jpg"
+  ],
+  "Jele Beautie 膠原蛋白果凍飲（草莓）": [
+   "drink",
+   "Jele Beautie Collagen Strawberry",
+   "img/shop/jele.jpg",
+   "img/shop/big/jele.jpg"
   ]
  },
  "phrases": [
