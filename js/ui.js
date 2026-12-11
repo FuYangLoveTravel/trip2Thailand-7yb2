@@ -507,6 +507,7 @@ function startApp(D){
         (note?'<div class="trn">'+esc(note)+'</div>':'')+
         (must?'<div class="ib ib-must"><b>⭐ 必做 MUST-DO</b>'+esc(must)+'</div>':'')+
         (ph?'<div class="ib ib-photo"><b>📸 拍照 PHOTO TIPS</b>'+esc(ph)+'</div>':'')+
+        (it.loc?'<div class="ib ib-loc"><b>📍 櫃台位置 WHERE</b>'+esc(it.loc)+'</div>':'')+
         (it.tip?'<div class="ib '+(it.warn?'ib-warn"><b>⚠️ 注意 CAUTION</b>':'ib-tip"><b>💡 小提醒 TIP</b>')+esc(it.tip)+'</div>':'')+
         (it.planB?'<div class="ib ib-planb"><b>☂️ 備案 PLAN B</b>'+esc(it.planB)+'</div>':'')+
         ((it.q||sp||TL.isShopStop(it))?'<div class="acts">'+(it.q?'<a class="mapb" target="_blank" rel="noopener" href="'+mapUrl(it.q)+'">📍 地圖 ↗</a>':'')+

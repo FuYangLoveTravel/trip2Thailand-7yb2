@@ -192,16 +192,22 @@
     },
     {
      "t": "13:35",
-     "p": "KBank 換匯 → Grab（1 樓 4 號出口）",
+     "p": "KBank 換匯＋TAGTHAi Easy Pay 驗證",
+     "q": "KASIKORNBANK FX Booth Suvarnabhumi Airport arrival",
+     "loc": "綠色的開泰銀行（KASIKORNBANK）換匯櫃台，任何一個都能驗證。領行李時找：行李轉盤 4-5 號、9-10 號旁；出了海關找：出口 1 號、6 號、9 號門旁；2 樓入境大廳也有。",
+     "tip": "只有預先註冊的那個人要到櫃台：帶護照正本（影本、照片不行）＋要換的外幣現金，期限 2027/1/10。排太久也可以之後到市區開泰分行辦。"
+    },
+    {
+     "t": "13:55",
+     "p": "Grab（1 樓 4 號出口）",
      "q": "Suvarnabhumi Airport Grab pick up Level 1 Gate 4",
-     "tr": "Grab 到 GO Hotel 約 10～15 分",
      "tip": "叫車時把上車點設在 1 樓 4 號門"
     },
     {
      "t": "14:15",
      "p": "GO Hotel 入住、放行李",
      "q": "GO Hotel Bangkok Suvarnabhumi Airport",
-     "tr": "—",
+     "tr": "Grab 到 GO Hotel 約 10～15 分",
      "tip": "輕裝出門"
     },
     {
