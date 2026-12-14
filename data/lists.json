@@ -262,6 +262,14 @@
      "",
      "",
      ""
+    ],
+    [
+     "藍色蝦餅",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
     ]
    ]
   },
@@ -304,6 +312,30 @@
      "大城糖絲捲餅 Roti Sai Mai",
      "Day 2 19:00 到 Abeedeen 現買，只收現金；放久餅皮會變硬，帶回台灣前看一下保存期限",
      "大城 Abeedeen（Day 2）",
+     "",
+     "",
+     ""
+    ],
+    [
+     "麻辣鮮蝦雲吞",
+     "微波即食，在泰國吃",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "草莓冰沙",
+     "在泰國喝",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "維他命 B 水",
+     "",
+     "7-11・Big C",
      "",
      "",
      ""
@@ -384,6 +416,123 @@
      "",
      "",
      "只能託運"
+    ],
+    [
+     "口罩",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "藥草足貼",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "防曬（第二款）",
+     "",
+     "Watsons・Eveandboy",
+     "",
+     "",
+     ""
+    ],
+    [
+     "口紅",
+     "",
+     "Watsons・Eveandboy",
+     "",
+     "",
+     ""
+    ],
+    [
+     "面膜",
+     "",
+     "Watsons・Eveandboy",
+     "",
+     "",
+     ""
+    ],
+    [
+     "牙膏",
+     "",
+     "Watsons・Eveandboy",
+     "",
+     "",
+     ""
+    ],
+    [
+     "涼感噴霧",
+     "",
+     "Watsons・Eveandboy",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "g": "🛍️ 其他",
+   "items": [
+    [
+     "內衣",
+     "",
+     "其他",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Psiloveyou",
+     "",
+     "其他",
+     "",
+     "",
+     ""
+    ],
+    [
+     "街邊明信片",
+     "",
+     "其他",
+     "",
+     "",
+     ""
+    ],
+    [
+     "鞋子（Kao）",
+     "",
+     "其他",
+     "",
+     "",
+     ""
+    ],
+    [
+     "o 洗手泡泡",
+     "",
+     "其他",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Copenn 護手霜",
+     "",
+     "其他",
+     "",
+     "",
+     ""
+    ],
+    [
+     "戒指",
+     "",
+     "其他",
+     "",
+     "",
+     ""
     ]
    ]
   }
@@ -544,6 +693,78 @@
    "Jele Beautie Collagen Strawberry",
    "img/shop/jele.jpg",
    "img/shop/big/jele.jpg"
+  ],
+  "藍色蝦餅": [
+   "bag",
+   "Thai prawn crackers blue bag 7-11"
+  ],
+  "麻辣鮮蝦雲吞": [
+   "bag",
+   "7-11 Thailand mala shrimp wonton"
+  ],
+  "草莓冰沙": [
+   "milk",
+   "7-11 Thailand strawberry smoothie"
+  ],
+  "維他命 B 水": [
+   "bottle",
+   "7-11 Thailand vitamin B water"
+  ],
+  "口罩": [
+   "gift",
+   "Thailand face mask 7-11"
+  ],
+  "藥草足貼": [
+   "pills",
+   "Thai herbal foot patch"
+  ],
+  "防曬（第二款）": [
+   "sun",
+   "Watsons Thailand sunscreen"
+  ],
+  "口紅": [
+   "mascara",
+   "Thai lipstick Watsons Eveandboy"
+  ],
+  "面膜": [
+   "jar",
+   "Thai face mask sheet Watsons"
+  ],
+  "牙膏": [
+   "balm",
+   "Thai toothpaste Watsons"
+  ],
+  "涼感噴霧": [
+   "bottle",
+   "Thai cooling spray Watsons"
+  ],
+  "內衣": [
+   "shirt",
+   "Bangkok lingerie shop"
+  ],
+  "Psiloveyou": [
+   "bag",
+   "Psiloveyou Bangkok"
+  ],
+  "街邊明信片": [
+   "gift",
+   "Bangkok street postcards"
+  ],
+  "鞋子（Kao）": [
+   "shoe",
+   "Kao shoes Bangkok"
+  ],
+  "o 洗手泡泡": [
+   "bottle",
+   "foam hand wash Thailand"
+  ],
+  "Copenn 護手霜": [
+   "balm",
+   "Copenn hand cream"
+  ],
+  "戒指": [
+   "gem",
+   "Bangkok ring shop"
   ]
  },
  "phrases": [

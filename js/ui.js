@@ -649,7 +649,7 @@ function startApp(D){
     var box=document.getElementById("shopList"); if(!box) return;
     function custom(){ try{ return JSON.parse(store("shop-custom")||"[]")||[]; }catch(e){ return []; } }
     /* 地點篩選：把「7-11・Big C」拆開，相近的店歸成同一類 */
-    var PLACES=[["7-11",/7-11/],["Big C",/Big C/],["藥妝店",/藥妝|Watsons|Boots/],["超市",/超市/],["伴手禮店",/伴手禮|OTOP/],["Donki",/Donki/],["King Power",/King Power/],["Mayalens",/Mayalens/],["大城",/大城/],["其他",/IG/]];
+    var PLACES=[["7-11",/7-11/],["Big C",/Big C/],["藥妝店",/藥妝|Watsons|Boots|Eveandboy/],["超市",/超市/],["伴手禮店",/伴手禮|OTOP/],["Donki",/Donki/],["King Power",/King Power/],["Mayalens",/Mayalens/],["大城",/大城/],["其他",/IG|^其他$/]];
     var shopF="all", fbar=document.getElementById("shopFilter");
     function placesOf(w){ return PLACES.filter(function(p){ return p[1].test(w||""); }).map(function(p){ return p[0]; }); }
     function paintFilter(){
@@ -814,7 +814,7 @@ function startApp(D){
     {c:"g-before",zh:"行前準備",v:["todo","packing"],sub:{todo:"機票、住宿、交通預訂進度",packing:"打勾清單＋每日搭配"}},
     {c:"g-know",zh:"出發預備",v:["culture","thai","help"],sub:{culture:"寺廟禮儀、買酒時段、小費",thai:"女生版／男生版，可聽發音、五聲調",help:"TDAC 入境卡、緊急電話"}},
     {c:"g-daily",zh:"每日行程・穿搭・拍照",v:PAGES.filter(function(p){return p.day!=null;}).map(function(p){return p.v;})},
-    {c:"g-eat",zh:"景點・美食・購物",v:["spots","food","shop"],sub:{spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"26 樣商品，可依購買地點篩選"}}
+    {c:"g-eat",zh:"景點・美食・購物",v:["spots","food","shop"],sub:{spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"44 樣商品，可依購買地點篩選"}}
   ];
   document.getElementById("tocGrid").innerHTML=GROUPS.map(function(g){
     return '<div class="tg '+g.c+'"><h3>'+g.zh+'</h3>'+g.v.map(function(v){
