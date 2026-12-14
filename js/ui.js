@@ -807,14 +807,14 @@ function startApp(D){
   var PAGES=[{v:"toc",t:"封面・目錄"},{v:"todo",t:"航班與訂位"},{v:"packing",t:"行李清單"},
     {v:"culture",t:"泰國文化與禮儀"},{v:"thai",t:"常用泰語"},{v:"help",t:"入境與緊急資訊"}];
   DAYS.forEach(function(d,i){ PAGES.push({v:"day"+(i+1),t:"DAY "+(i+1)+"・"+md(d.date)+" "+d.title,day:i}); });
-  PAGES.push({v:"spots",t:"特色景點"},{v:"food",t:"必吃清單"},{v:"shop",t:"採購清單"});
+  PAGES.push({v:"spots",t:"特色景點"},{v:"food",t:"必吃清單"},{v:"shop",t:"採購清單"},{v:"pose",t:"拍照姿勢參考"});
   function idxOf(v){ for(var k=0;k<PAGES.length;k++){ if(PAGES[k].v===v) return k; } return -1; }
 
   var GROUPS=[
     {c:"g-before",zh:"行前準備",v:["todo","packing"],sub:{todo:"機票、住宿、交通預訂進度",packing:"打勾清單＋每日搭配"}},
     {c:"g-know",zh:"出發預備",v:["culture","thai","help"],sub:{culture:"寺廟禮儀、買酒時段、小費",thai:"女生版／男生版，可聽發音、五聲調",help:"TDAC 入境卡、緊急電話"}},
     {c:"g-daily",zh:"每日行程・穿搭・拍照",v:PAGES.filter(function(p){return p.day!=null;}).map(function(p){return p.v;})},
-    {c:"g-eat",zh:"景點・美食・購物",v:["spots","food","shop"],sub:{spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"49 樣商品，可依購買地點篩選"}}
+    {c:"g-eat",zh:"景點・美食・購物・拍照",v:["spots","food","shop","pose"],sub:{pose:"10 個雙人姿勢＋適合的景點",spots:"15 個景點的故事與插圖",food:"大城河蝦、船麵、Jek Pia",shop:"49 樣商品，可依購買地點篩選"}}
   ];
   document.getElementById("tocGrid").innerHTML=GROUPS.map(function(g){
     return '<div class="tg '+g.c+'"><h3>'+g.zh+'</h3>'+g.v.map(function(v){

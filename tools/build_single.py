@@ -12,6 +12,8 @@ for k, v in data["lists"].get("shopPhoto", {}).items():   # 商品照片內嵌�
     for j in range(2, len(v)):   # [2] 縮圖、[3] 放大圖
         if v[j].startswith("img/"):
             v[j] = "data:image/jpeg;base64," + base64.b64encode(open(os.path.join(ROOT, v[j]), "rb").read()).decode()
+# 頁面裡直接寫的圖片（例如拍照姿勢頁）也內嵌
+h = re.sub(r'src="(img/[^"]+\.jpg)"', lambda m: 'src="data:image/jpeg;base64,' + base64.b64encode(open(os.path.join(ROOT, m.group(1)), "rb").read()).decode() + '"', h)
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 js = "<script>window.__TRIP_DATA__=" + blob + ";</script>\n"
 for f in ["api", "logic", "ui"]:
