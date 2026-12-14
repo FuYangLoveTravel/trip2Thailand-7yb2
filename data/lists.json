@@ -264,7 +264,39 @@
      ""
     ],
     [
-     "藍色蝦餅",
+     "酸甜魷魚脆餅（藍色包裝）",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "香辣烤魷魚片",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Pejoy 泰式奶茶夾心餅乾棒",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Calbee 沾醬薯條",
+     "",
+     "7-11・Big C",
+     "",
+     "",
+     ""
+    ],
+    [
+     "奶油烤吐司 Butter Toast",
      "",
      "7-11・Big C",
      "",
@@ -285,8 +317,8 @@
      ""
     ],
     [
-     "7-11 奶油麵包 Butter Bun",
-     "泰文 ขนมปังเนยโสด，在冷藏櫃；保存期限短，旅途中吃",
+     "AFTER YOU 冰麵包",
+     "AFTER YOU 聯名冷藏麵包；冷藏、保存期限短，旅途中吃",
      "7-11",
      "",
      "",
@@ -317,7 +349,7 @@
      ""
     ],
     [
-     "麻辣鮮蝦雲吞",
+     "麻辣鮮蝦餛飩",
      "微波即食，在泰國吃",
      "7-11・Big C",
      "",
@@ -363,7 +395,7 @@
     ],
     [
      "MizuMi 身體防曬乳",
-     "粉＝美白有香味、橘＝溫和、紫＝保濕、藍＝涼感，SPF50+",
+     "冰感款（藍色 UV Cooling）涼涼的不黏膩，SPF50+；四色：粉＝美白有香味、橘＝溫和、紫＝保濕、藍＝涼感",
      "7-11・Watsons・Boots",
      "",
      "",
@@ -378,8 +410,8 @@
      ""
     ],
     [
-     "Gentle Colors 定妝噴霧 Dewy",
-     "Fixing Spray 水光款，小罐好帶，熱天持妝",
+     "Gentle Colors 定妝噴霧（粉 水光／黑 控油）",
+     "粉色 Dewy 水光、黑色控油，小罐好帶，熱天持妝",
      "Watsons",
      "",
      "",
@@ -418,7 +450,7 @@
      "只能託運"
     ],
     [
-     "口罩",
+     "醫療口罩",
      "",
      "7-11・Big C",
      "",
@@ -426,7 +458,7 @@
      ""
     ],
     [
-     "藥草足貼",
+     "泰國皇家草本足貼",
      "",
      "7-11・Big C",
      "",
@@ -434,7 +466,7 @@
      ""
     ],
     [
-     "防曬（第二款）",
+     "Clear Nose 水感防曬精華",
      "",
      "Watsons・Eveandboy",
      "",
@@ -450,7 +482,7 @@
      ""
     ],
     [
-     "面膜",
+     "玻尿酸保濕棉片",
      "",
      "Watsons・Eveandboy",
      "",
@@ -472,6 +504,14 @@
      "",
      "",
      ""
+    ],
+    [
+     "定妝噴霧（綠 水光／桃紅 控油）",
+     "",
+     "Watsons・Eveandboy",
+     "",
+     "",
+     ""
     ]
    ]
   },
@@ -487,7 +527,7 @@
      ""
     ],
     [
-     "Psiloveyou",
+     "P.S. I Love You 夏威夷果雪球餅乾",
      "",
      "其他",
      "",
@@ -495,7 +535,7 @@
      ""
     ],
     [
-     "街邊明信片",
+     "明信片扭蛋 AROUNDTOWN",
      "",
      "其他",
      "",
@@ -527,8 +567,8 @@
      ""
     ],
     [
-     "戒指",
-     "",
+     "MINES 戒指",
+     "Terminal 21 的 Mines Jewelry（Day 5）",
      "其他",
      "",
      "",
@@ -555,12 +595,6 @@
    "7-11 Thailand Dubai chocolate pistachio",
    "img/shop/dubai.jpg",
    "img/shop/big/dubai.jpg"
-  ],
-  "7-11 奶油麵包 Butter Bun": [
-   "bag",
-   "ขนมปังเนยโสด 7-11",
-   "img/shop/butterbun.jpg",
-   "img/shop/big/butterbun.jpg"
   ],
   "大城糖絲捲餅 Roti Sai Mai": [
    "gift",
@@ -676,12 +710,6 @@
    "img/shop/gcconc.jpg",
    "img/shop/big/gcconc.jpg"
   ],
-  "Gentle Colors 定妝噴霧 Dewy": [
-   "bottle",
-   "Gentle Colors Fixing Spray Dewy",
-   "img/shop/gcspray.jpg",
-   "img/shop/big/gcspray.jpg"
-  ],
   "手標泰奶 3 合 1 即溶包": [
    "tea",
    "ChaTraMue Instant Thai Tea 3in1",
@@ -694,45 +722,27 @@
    "img/shop/jele.jpg",
    "img/shop/big/jele.jpg"
   ],
-  "藍色蝦餅": [
-   "bag",
-   "Thai prawn crackers blue bag 7-11"
-  ],
-  "麻辣鮮蝦雲吞": [
-   "bag",
-   "7-11 Thailand mala shrimp wonton"
-  ],
   "草莓冰沙": [
    "milk",
-   "7-11 Thailand strawberry smoothie"
+   "7-11 Thailand strawberry smoothie",
+   "img/shop/p_smoothie.jpg",
+   "img/shop/p_smoothie.jpg"
   ],
   "維他命 B 水": [
    "bottle",
-   "7-11 Thailand vitamin B water"
-  ],
-  "口罩": [
-   "gift",
-   "Thailand face mask 7-11"
-  ],
-  "藥草足貼": [
-   "pills",
-   "Thai herbal foot patch"
-  ],
-  "防曬（第二款）": [
-   "sun",
-   "Watsons Thailand sunscreen"
+   "7-11 Thailand vitamin B water",
+   "img/shop/p_vitb.jpg",
+   "img/shop/p_vitb.jpg"
   ],
   "口紅": [
    "mascara",
    "Thai lipstick Watsons Eveandboy"
   ],
-  "面膜": [
-   "jar",
-   "Thai face mask sheet Watsons"
-  ],
   "牙膏": [
    "balm",
-   "Thai toothpaste Watsons"
+   "Thai toothpaste Watsons",
+   "img/shop/p_toothpaste.jpg",
+   "img/shop/p_toothpaste.jpg"
   ],
   "涼感噴霧": [
    "bottle",
@@ -741,14 +751,6 @@
   "內衣": [
    "shirt",
    "Bangkok lingerie shop"
-  ],
-  "Psiloveyou": [
-   "bag",
-   "Psiloveyou Bangkok"
-  ],
-  "街邊明信片": [
-   "gift",
-   "Bangkok street postcards"
   ],
   "鞋子（Kao）": [
    "shoe",
@@ -762,9 +764,101 @@
    "balm",
    "Copenn hand cream"
   ],
-  "戒指": [
+  "AFTER YOU 冰麵包": [
+   "bag",
+   "After You 7-11 cold bread",
+   "img/shop/p_afteryou.jpg",
+   "img/shop/p_afteryou.jpg"
+  ],
+  "麻辣鮮蝦餛飩": [
+   "bag",
+   "7-11 Thailand mala shrimp wonton",
+   "img/shop/p_wonton.jpg",
+   "img/shop/p_wonton.jpg"
+  ],
+  "酸甜魷魚脆餅（藍色包裝）": [
+   "bag",
+   "Thai prawn crackers blue bag 7-11",
+   "img/shop/p_squidcrisp.jpg",
+   "img/shop/p_squidcrisp.jpg"
+  ],
+  "醫療口罩": [
+   "gift",
+   "Thailand face mask 7-11",
+   "img/shop/p_mask.jpg",
+   "img/shop/p_mask.jpg"
+  ],
+  "泰國皇家草本足貼": [
+   "pills",
+   "Thai herbal foot patch",
+   "img/shop/p_footpatch.jpg",
+   "img/shop/p_footpatch.jpg"
+  ],
+  "香辣烤魷魚片": [
+   "gift",
+   "Bento squid snack Thailand",
+   "img/shop/p_squid.jpg",
+   "img/shop/p_squid.jpg"
+  ],
+  "Pejoy 泰式奶茶夾心餅乾棒": [
+   "gift",
+   "Pejoy Thai tea",
+   "img/shop/p_pejoy.jpg",
+   "img/shop/p_pejoy.jpg"
+  ],
+  "Calbee 沾醬薯條": [
+   "gift",
+   "Calbee Thailand fries dip snack",
+   "img/shop/p_calbee.jpg",
+   "img/shop/p_calbee.jpg"
+  ],
+  "奶油烤吐司 Butter Toast": [
+   "gift",
+   "Butter toast snack Thailand 7-11",
+   "img/shop/p_toast.jpg",
+   "img/shop/p_toast.jpg"
+  ],
+  "Clear Nose 水感防曬精華": [
+   "sun",
+   "Clear Nose UV sun serum",
+   "img/shop/p_clearnose.jpg",
+   "img/shop/p_clearnose.jpg"
+  ],
+  "玻尿酸保濕棉片": [
+   "jar",
+   "Thai face mask sheet Watsons",
+   "img/shop/p_hyapad.jpg",
+   "img/shop/p_hyapad.jpg"
+  ],
+  "Gentle Colors 定妝噴霧（粉 水光／黑 控油）": [
+   "bottle",
+   "Gentle Colors Fixing Spray Dewy",
+   "img/shop/gcspray.jpg",
+   "img/shop/big/gcspray.jpg"
+  ],
+  "定妝噴霧（綠 水光／桃紅 控油）": [
+   "bottle",
+   "setting spray Watsons Thailand",
+   "img/shop/p_spray2.jpg",
+   "img/shop/p_spray2.jpg"
+  ],
+  "MINES 戒指": [
    "gem",
-   "Bangkok ring shop"
+   "Bangkok ring shop",
+   "img/shop/p_mines.jpg",
+   "img/shop/p_mines.jpg"
+  ],
+  "P.S. I Love You 夏威夷果雪球餅乾": [
+   "bag",
+   "Psiloveyou Bangkok",
+   "img/shop/p_psily.jpg",
+   "img/shop/p_psily.jpg"
+  ],
+  "明信片扭蛋 AROUNDTOWN": [
+   "gift",
+   "Bangkok street postcards",
+   "img/shop/p_postcard.jpg",
+   "img/shop/p_postcard.jpg"
   ]
  },
  "phrases": [
