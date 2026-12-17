@@ -551,12 +551,12 @@
      ""
     ],
     [
-     "o 洗手泡泡",
-     "",
+     "onest 洗手泡泡",
+     "Hand Wash 泡泡款，香味有 Neroli Garden、Serene Tea、Charlene Rose；整瓶是液體，帶回台灣放托運",
      "其他",
      "",
      "",
-     ""
+     "只能託運"
     ],
     [
      "Copenn 護手霜",
@@ -756,10 +756,6 @@
    "shoe",
    "Kao shoes Bangkok"
   ],
-  "o 洗手泡泡": [
-   "bottle",
-   "foam hand wash Thailand"
-  ],
   "Copenn 護手霜": [
    "balm",
    "copenn perfume hand cream Plant Portrait",
@@ -861,6 +857,12 @@
    "setting spray Watsons Thailand",
    "img/shop/u_dazzle.jpg",
    "img/shop/big/u_dazzle.jpg"
+  ],
+  "onest 洗手泡泡": [
+   "bottle",
+   "onest hand wash Thailand",
+   "img/shop/u_onest.jpg",
+   "img/shop/big/u_onest.jpg"
   ]
  },
  "phrases": [
