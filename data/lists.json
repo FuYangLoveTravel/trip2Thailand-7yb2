@@ -498,8 +498,8 @@
      ""
     ],
     [
-     "涼感噴霧",
-     "",
+     "蛇牌涼感噴霧 Snake Brand Cooling Mist",
+     "四種香味：經典香氛（最涼）、海洋清新、紫薰衣草、粉紅櫻花；熱的時候噴在脖子和手臂",
      "Watsons・Eveandboy",
      "",
      "",
@@ -744,10 +744,6 @@
    "img/shop/p_toothpaste.jpg",
    "img/shop/p_toothpaste.jpg"
   ],
-  "涼感噴霧": [
-   "bottle",
-   "Thai cooling spray Watsons"
-  ],
   "內衣": [
    "shirt",
    "Bangkok lingerie shop"
@@ -765,8 +761,8 @@
   "AFTER YOU 冰麵包": [
    "bag",
    "After You 7-11 cold bread",
-   "img/shop/p_afteryou.jpg",
-   "img/shop/p_afteryou.jpg"
+   "img/shop/u_afteryou.jpg",
+   "img/shop/big/u_afteryou.jpg"
   ],
   "麻辣鮮蝦餛飩": [
    "bag",
@@ -863,6 +859,12 @@
    "onest Charlene Rose foaming hand wash",
    "img/shop/u_onest.jpg",
    "img/shop/big/u_onest.jpg"
+  ],
+  "蛇牌涼感噴霧 Snake Brand Cooling Mist": [
+   "bottle",
+   "Snake Brand Prickly Heat Cooling Mist",
+   "img/shop/u_snake.jpg",
+   "img/shop/big/u_snake.jpg"
   ]
  },
  "phrases": [
