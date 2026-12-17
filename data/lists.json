@@ -490,8 +490,8 @@
      ""
     ],
     [
-     "牙膏",
-     "",
+     "SKYNLAB+ 牙膏",
+     "三種：薄荷綠＝蜂膠薄荷清新、藍＝含鋅抑菌、粉＝喜馬拉雅粉鹽；擠壓式軟管好帶",
      "Watsons・Eveandboy",
      "",
      "",
@@ -519,8 +519,8 @@
    "g": "🛍️ 其他",
    "items": [
     [
-     "內衣",
-     "",
+     "Sabina 內衣",
+     "泰國內衣品牌，無鋼圈好穿；Terminal 21 有門市（Day 5）",
      "其他",
      "",
      "",
@@ -543,8 +543,8 @@
      ""
     ],
     [
-     "鞋子（Kao）",
-     "",
+     "Scholl 涼鞋（Kao 代言）",
+     "Kao 代言的 Scholl 舒適涼鞋；Day 5 行程有排 Scholl 門市",
      "其他",
      "",
      "",
@@ -738,20 +738,6 @@
    "mascara",
    "Thai lipstick Watsons Eveandboy"
   ],
-  "牙膏": [
-   "balm",
-   "Thai toothpaste Watsons",
-   "img/shop/p_toothpaste.jpg",
-   "img/shop/p_toothpaste.jpg"
-  ],
-  "內衣": [
-   "shirt",
-   "Bangkok lingerie shop"
-  ],
-  "鞋子（Kao）": [
-   "shoe",
-   "Kao shoes Bangkok"
-  ],
   "Copenn 護手霜": [
    "balm",
    "copenn perfume hand cream Plant Portrait",
@@ -865,6 +851,24 @@
    "Snake Brand Prickly Heat Cooling Mist",
    "img/shop/u_snake.jpg",
    "img/shop/big/u_snake.jpg"
+  ],
+  "SKYNLAB+ 牙膏": [
+   "balm",
+   "SKYNLAB+ toothpaste",
+   "img/shop/u_skynlab.jpg",
+   "img/shop/big/u_skynlab.jpg"
+  ],
+  "Sabina 內衣": [
+   "shirt",
+   "Sabina bra Thailand",
+   "img/shop/u_sabina.jpg",
+   "img/shop/big/u_sabina.jpg"
+  ],
+  "Scholl 涼鞋（Kao 代言）": [
+   "shoe",
+   "Scholl sandals Thailand Kao",
+   "img/shop/u_scholl.jpg",
+   "img/shop/big/u_scholl.jpg"
   ]
  },
  "phrases": [
