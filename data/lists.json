@@ -265,7 +265,7 @@
     ],
     [
      "酸甜魷魚脆餅（藍色包裝）",
-     "",
+     "Tawan 魷魚三味口味（รสหมึกสามรส），常有大包加量 20%",
      "7-11・Big C",
      "",
      "",
@@ -289,7 +289,7 @@
     ],
     [
      "Calbee 沾醬薯條",
-     "",
+     "JAXX 薯條餅乾，附番茄醬沾著吃",
      "7-11・Big C",
      "",
      "",
@@ -297,7 +297,7 @@
     ],
     [
      "奶油烤吐司 Butter Toast",
-     "",
+     "EZYBAKE 煉乳奶油吐司，7-11 店員可以幫忙烤熱再吃",
      "7-11・Big C",
      "",
      "",
@@ -350,7 +350,7 @@
     ],
     [
      "麻辣鮮蝦餛飩",
-     "微波即食，在泰國吃",
+     "CP 鮮蝦餛飩湯碗，7-11 冷凍櫃，請店員微波；在泰國吃",
      "7-11・Big C",
      "",
      "",
@@ -647,8 +647,8 @@
   "味之素 RosDee 打拋粉": [
    "powder",
    "RosDee menu Ka Prao Ajinomoto",
-   "img/shop/rosdee.jpg",
-   "img/shop/big/rosdee.jpg"
+   "img/shop/u_rosdee2.jpg",
+   "img/shop/big/u_rosdee2.jpg"
   ],
   "Goodmate × Karun 泰奶燕麥奶": [
    "milk",
@@ -773,14 +773,14 @@
   "麻辣鮮蝦餛飩": [
    "bag",
    "7-11 Thailand mala shrimp wonton",
-   "img/shop/p_wonton.jpg",
-   "img/shop/p_wonton.jpg"
+   "img/shop/u_cpwonton.jpg",
+   "img/shop/big/u_cpwonton.jpg"
   ],
   "酸甜魷魚脆餅（藍色包裝）": [
    "bag",
    "Thai prawn crackers blue bag 7-11",
-   "img/shop/p_squidcrisp.jpg",
-   "img/shop/p_squidcrisp.jpg"
+   "img/shop/u_tawan.jpg",
+   "img/shop/big/u_tawan.jpg"
   ],
   "醫療口罩": [
    "gift",
@@ -803,20 +803,20 @@
   "Pejoy 泰式奶茶夾心餅乾棒": [
    "gift",
    "Pejoy Thai tea",
-   "img/shop/p_pejoy.jpg",
-   "img/shop/p_pejoy.jpg"
+   "img/shop/u_pejoy.jpg",
+   "img/shop/big/u_pejoy.jpg"
   ],
   "Calbee 沾醬薯條": [
    "gift",
    "Calbee Thailand fries dip snack",
-   "img/shop/p_calbee.jpg",
-   "img/shop/p_calbee.jpg"
+   "img/shop/u_jaxx.jpg",
+   "img/shop/big/u_jaxx.jpg"
   ],
   "奶油烤吐司 Butter Toast": [
    "gift",
    "Butter toast snack Thailand 7-11",
-   "img/shop/p_toast.jpg",
-   "img/shop/p_toast.jpg"
+   "img/shop/u_toast.jpg",
+   "img/shop/big/u_toast.jpg"
   ],
   "Clear Nose 水感防曬精華": [
    "sun",
