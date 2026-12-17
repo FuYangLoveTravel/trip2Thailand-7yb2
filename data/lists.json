@@ -451,7 +451,7 @@
     ],
     [
      "醫療口罩",
-     "",
+     "eXta 口罩，7-11 有藍、白、黑外科口罩（6 入）和黑、白 3D 口罩（4 入）",
      "7-11・Big C",
      "",
      "",
@@ -467,7 +467,7 @@
     ],
     [
      "Clear Nose 水感防曬精華",
-     "",
+     "UV Sun Serum SPF50+ PA++++，隨身小包裝，無香料、無酒精",
      "Watsons・Eveandboy",
      "",
      "",
@@ -506,8 +506,8 @@
      ""
     ],
     [
-     "定妝噴霧（綠 水光／桃紅 控油）",
-     "",
+     "Dazzle Me Get a Grip 定妝噴霧（綠 水光／桃紅 控油）",
+     "綠色 Dewy Fix 水光（乾肌、一般肌）、桃紅 Matte Fix 控油（一般肌、油肌）；另有薄荷綠 Acne Soothing 給痘痘肌",
      "Watsons・Eveandboy",
      "",
      "",
@@ -787,14 +787,14 @@
   "醫療口罩": [
    "gift",
    "Thailand face mask 7-11",
-   "img/shop/p_mask.jpg",
-   "img/shop/p_mask.jpg"
+   "img/shop/u_mask.jpg",
+   "img/shop/big/u_mask.jpg"
   ],
   "泰國皇家草本足貼": [
    "pills",
    "Thai herbal foot patch",
-   "img/shop/p_footpatch.jpg",
-   "img/shop/p_footpatch.jpg"
+   "img/shop/u_footpatch.jpg",
+   "img/shop/big/u_footpatch.jpg"
   ],
   "香辣烤魷魚片": [
    "gift",
@@ -823,8 +823,8 @@
   "Clear Nose 水感防曬精華": [
    "sun",
    "Clear Nose UV sun serum",
-   "img/shop/p_clearnose.jpg",
-   "img/shop/p_clearnose.jpg"
+   "img/shop/u_clearnose.jpg",
+   "img/shop/big/u_clearnose.jpg"
   ],
   "玻尿酸保濕棉片": [
    "jar",
@@ -837,12 +837,6 @@
    "Gentle Colors Fixing Spray Dewy",
    "img/shop/gcspray.jpg",
    "img/shop/big/gcspray.jpg"
-  ],
-  "定妝噴霧（綠 水光／桃紅 控油）": [
-   "bottle",
-   "setting spray Watsons Thailand",
-   "img/shop/p_spray2.jpg",
-   "img/shop/p_spray2.jpg"
   ],
   "MINES 戒指": [
    "gem",
@@ -861,6 +855,12 @@
    "Bangkok street postcards",
    "img/shop/u_postcard.jpg",
    "img/shop/big/u_postcard.jpg"
+  ],
+  "Dazzle Me Get a Grip 定妝噴霧（綠 水光／桃紅 控油）": [
+   "bottle",
+   "setting spray Watsons Thailand",
+   "img/shop/u_dazzle.jpg",
+   "img/shop/big/u_dazzle.jpg"
   ]
  },
  "phrases": [
