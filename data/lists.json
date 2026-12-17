@@ -528,7 +528,7 @@
     ],
     [
      "P.S. I Love You 夏威夷果雪球餅乾",
-     "",
+     "夏威夷果雪球（奇亞籽海鹽等口味），鐵罐裝不怕壓；CentralWorld（Day 10）",
      "其他",
      "",
      "",
@@ -536,7 +536,7 @@
     ],
     [
      "明信片扭蛋 AROUNDTOWN",
-     "",
+     "Mini Mystery Thai Postcard，一次 40 銖，只收 10 銖硬幣，先準備好零錢",
      "其他",
      "",
      "",
@@ -845,20 +845,20 @@
   "MINES 戒指": [
    "gem",
    "Bangkok ring shop",
-   "img/shop/p_mines.jpg",
-   "img/shop/p_mines.jpg"
+   "img/shop/u_mines.jpg",
+   "img/shop/big/u_mines.jpg"
   ],
   "P.S. I Love You 夏威夷果雪球餅乾": [
    "bag",
    "Psiloveyou Bangkok",
-   "img/shop/p_psily.jpg",
-   "img/shop/p_psily.jpg"
+   "img/shop/u_psily.jpg",
+   "img/shop/big/u_psily.jpg"
   ],
   "明信片扭蛋 AROUNDTOWN": [
    "gift",
    "Bangkok street postcards",
-   "img/shop/p_postcard.jpg",
-   "img/shop/p_postcard.jpg"
+   "img/shop/u_postcard.jpg",
+   "img/shop/big/u_postcard.jpg"
   ]
  },
  "phrases": [
